@@ -1,4 +1,4 @@
-# Introduction #
+# CLI Introduction #
 
 This page will briefly tell, how to use the command line interface(CLI) downloader.
 
