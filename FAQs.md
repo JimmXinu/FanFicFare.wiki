@@ -7,21 +7,11 @@ Do let us have any new questions, or comments about current questions and answer
 
 For convenience, FanFictionDownloader is abbreviated to FFDL.
 
-### [Online version FAQs](FanFictionDownloaderOnlineversionFAQs) ###
+### [Online version FAQs](OnlineversionFAQs) ###
 
-### [Personal.ini FAQs](FanFictionDownloaderpersonaliniFAQs) ###
-
+### [Personal.ini FAQs](personaliniFAQs) ###
 
 ---
-
-
-
-
-
-> 
----
-
-
 
 ## Why am I having errors downloading from fanfiction.net? ##
 The site fanfiction.net has apparently implemented a throttling system that blocks  requests from users who make too many hits to their servers.  The value of 'too many' is not known, but appears to be around 12-15 downloads in short period of time.
@@ -35,14 +25,14 @@ The Calibre FFDL plugin can turn on images with the  _Include images in EPUBs_  
 
 Also, there are additional image options which can be set up in personal.ini.
 
-See [configuring personal.ini](FanFictionDownloaderpersonaliniFAQs#Image_options) for how to achieve this.
+See [configuring personal.ini](personaliniFAQs#Image_options) for how to achieve this.
 
 **Note:** The include\_images and related options are only available in EPUB and HTML output formats in Plugin and CLI.  Images cannot be included using the Web Service, or in MOBI or TXT.  I recommend that you use EPUB output in calibre and convert to get images in other formats.
 
 ## Can FFDL collect Series information? ##
 FFDL can collect series information  from sites that support it - many do not make this information available in a way that FFDL can use.
 
-See [configuring personal.ini](FanFictionDownloaderpersonaliniFAQs#Series_information) for how to do this.
+See [configuring personal.ini](personaliniFAQs#Series_information) for how to do this.
 
 ## Can FFDL download a story containing images? ##
 
@@ -50,7 +40,7 @@ Yes. You can choose whether to include the images or not, but only in the CLI an
 
 Review the option in FFDL's configuration to include images. Also there are additional image options which can be set in your personal.ini .
 
-See [configuring personal.ini](FanFictionDownloaderpersonaliniFAQs#covers) for these additional parameters.
+See [configuring personal.ini](personaliniFAQs#covers) for these additional parameters.
 
 ## Can FFDL download and set the downloaded books cover? ##
 Yes, but only for EPUB and only in the CLI and Calibre FFDL plugin versions.
@@ -68,7 +58,7 @@ Some sites require login (or login for some rated stories). The program can prom
 
 (In the commandline version, this should go in your personal.ini, not defaults.ini.)
 
-See [configuring personal.ini](FanFictionDownloaderpersonaliniFAQs) for how to do this.
+See [configuring personal.ini](personaliniFAQs) for how to do this.
 
 ## How can I edit stories after being downloaded? ##
 This is largely a matter of personal preference, but the following are some options:
@@ -86,7 +76,7 @@ Some sites also require the user to confirm they are adult for adult content. Yo
 
 In the commandline version, this should go in your personal.ini, not defaults.ini.
 
-See [configuring personal.ini](FanFictionDownloaderpersonaliniFAQs) for how to do this.
+See [configuring personal.ini](personaliniFAQs) for how to do this.
 
 ## How do I add a URL to an existing book? ##
 FFDL will search inside the existing EPUB for a URL embedded in the book (in the dc: source tag).
@@ -150,7 +140,7 @@ font-size: 12px;
 ## How do I update the metadata for an existing book in calibre that wasn't downloaded with FFDL? ##
 You need to find the URL of the story (book) and add it to the book's listing in Calibre.
 
-See  [How do I add a URL to an existing book?](FanFictionDownloaderFAQs#How_do_I_add_a_URL_to_an_existing_book) for how to do this.
+See  [How do I add a URL to an existing book?](FAQs#How_do_I_add_a_URL_to_an_existing_book) for how to do this.
 
 ## How to control what is sent to the Tags fields in Calibre ##
 What metadata gets included in the calibre tags is controlled by the personal.ini option include\_subject\_tags.
@@ -175,7 +165,7 @@ FFDL is completely free. The best way you can support is by joining the [discuss
 ## I used to be able to download from a website but it no longer works ##
 Fan fiction websites regularly modify their websites as they try to improve their service. To be fair, it is good that they respond to user requests, and also often will be driven to make changes when the underlying software that hosts their website is changed.
 
-Check the user forum to check if this has already been reported, and then notify us if it hasn't - see [Where do I find the discussion forum for FFDL?](FanFictionDownloaderFAQs#Where_do_I_find_the_discussion_forum_for_FFDL).
+Check the user forum to check if this has already been reported, and then notify us if it hasn't - see [Where do I find the discussion forum for FFDL?](FAQs#Where_do_I_find_the_discussion_forum_for_FFDL).
 
 ## Is it possible to automatically accept the 'Proceed with updating your library' dialog in calibre? ##
 
@@ -206,7 +196,7 @@ Note that this status can also be displayed on a book's cover if using the [Gene
 
 ## Is there guidance on settings for the personal.ini (configuration)? ##
 
-See [personal.ini FAQs](FanFictionDownloaderpersonaliniFAQs)
+See [personal.ini FAQs](personaliniFAQs)
 
 ## My settings in personal.ini disappeared after updating the calibre plugin - what happened? ##
 Every library in Calibre has its own settings and the FFDL configuration is therefore unique to each library. If you have more than one library, this might be what happened. If you only have one library and you still believe you have lost your FFDL configuration, then do let us know.
@@ -222,11 +212,11 @@ You also have the ability to generate lists based on the content of your device.
 
 Once you've created Reading Lists for sending to your devices, you can configure FFDL to automatically add new/updated stories to those lists.
 
-Reading Lists can also update custom columns automatically. Using that with a [Metadata Plugboard](FanFictionDownloaderFAQs#What_is_a_Calibre_Metadata_plugboard), you can put a notation in the title of new books to read when they're sent to your device.
+Reading Lists can also update custom columns automatically. Using that with a [Metadata Plugboard](FAQs#What_is_a_Calibre_Metadata_plugboard), you can put a notation in the title of new books to read when they're sent to your device.
 
 As a convenience, FFDL offers a menu option to remove stories from the _to read_ lists after you've read them and optionally add _read_ stories to the _send to device_ lists again.
 
-[This is an illustrated example](FanFictionDownLoaderPluginWithReadingList) of how it could be used.
+[This is an illustrated example](PluginWithReadingList) of how it could be used.
 
 Please let us know if you have a better way to do this.
 
@@ -251,9 +241,9 @@ Calibre plugin forum - [MobileRead forum for FanFictionDownLoader](http://www.mo
 http://fanfictiondownloader.appspot.com.
 
 ## Which fan fiction websites are supported by FFDL? ##
-You can see details of which websites are supported [here](FanFictionDownloaderSupportedsites).
+You can see details of which websites are supported [here](Supportedsites).
 
-New sites are regularly investigated and added. If you wish to request a new site then do let us know through the user forum  - see [Where do I find the discussion forum for FFDL?](FanFictionDownloaderFAQs#Where_do_I_find_the_discussion_forum_for_FFDL).
+New sites are regularly investigated and added. If you wish to request a new site then do let us know through the user forum  - see [Where do I find the discussion forum for FFDL?](FAQs#Where_do_I_find_the_discussion_forum_for_FFDL).
 
 ## Why do I need to login to Google to use the online (web) version of FFDL? ##
 This enables FFDL to store your customised [User Configuration](http://fanfictiondownloader.appspot.com/editconfig).
@@ -267,7 +257,7 @@ Google does not have access to your stored configuration information or details 
 ## Why doesn't FFDL support LiveJournal and many other popular fan fiction websites? ##
 Downloading stories from LiveJournal and several other fan fiction websites is potentially possible, but very difficult. Generally, the problem is picking the story out of the rest of the text. Some sites are just too complex - complex layout, embedded comments from readers, etc.
 
-See [Which fan fiction websites are supported by FFDL?](FanFictionDownloaderSupportedsites) for more information.
+See [Which fan fiction websites are supported by FFDL?](Supportedsites) for more information.
 
 ## Why has the online version of FFDL stopped working? ##
 The service (fanfictiondownloader.appspot.com) has a daily quota and it is likely this has been reached. It will usually start working again after a few hours.

@@ -33,7 +33,7 @@ The Configuration for this plugin lets you save your defaults for the options ab
 
 We'd love to hear from you at our [user group](http://groups.google.com/group/fanfic-downloader) with any problems or comments you may have.
 
-The latest feature in the plugin is the ability to update lists in the Reading List plugin automatically.  See http://code.google.com/p/fanficdownloader/wiki/FanFictionDownLoaderPluginWithReadingList
+The latest feature in the plugin is the ability to update lists in the Reading List plugin automatically.  See http://code.google.com/p/fanficdownloader/wiki/PluginWithReadingList
 
 # Mac User Crashes #
 

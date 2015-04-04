@@ -2,22 +2,13 @@
 
 Find a question similar to your query and click on the question - this will take you to an answer.
 
-Do let us have any new questions, or comments about current questions and answers. Please check [General FAQs](FanFictionDownloaderFAQs#FanFictionDownloader_FAQs) for other questions and answers.
+Do let us have any new questions, or comments about current questions and answers. Please check [General FAQs](FAQs#FanFictionDownloader_FAQs) for other questions and answers.
 
 For convenience, FanFictionDownloader is abbreviated to FFDL.
 
-### [General FAQs](FanFictionDownloaderFAQs#FanFictionDownloader_FAQs) ###
-
+### [General FAQs](FAQs#FanFictionDownloader_FAQs) ###
 
 ---
-
-
-
-
-
-> 
----
-
 
 ## Guidance on settings for personal.ini ##
 

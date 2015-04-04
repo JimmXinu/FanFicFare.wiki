@@ -6,17 +6,9 @@ Do let us have any new questions, or comments about current questions and answer
 
 For convenience, FanFictionDownloader is abbreviated to FFDL.
 
-#### [General FAQs](FanFictionDownloaderFAQs#FanFictionDownloader_FAQs) ####
-
-
----
-
-
-
-
+#### [General FAQs](FAQs#FanFictionDownloader_FAQs) ####
 
 ---
-
 
 ## Can FFDL remember my username and password for different sites? ##
 Some sites require login (or login for some rated stories). The program can prompt you, or you can save it in personal.ini.
@@ -52,10 +44,10 @@ Every library in Calibre has its own settings and the FFDL configuration is ther
 
 > Note: The first time you open the FFDL plugin config in a new library, it will copy the settings from the previously open library - if there was one.
 
-[Back to Questions](FanFictionDownloaderpersonaliniFAQs)
+[Back to Questions](personaliniFAQs)
 
 ## Why don't my CSS formatting changes in personal.ini work? ##
-This is often caused by something very minor. If you still have difficulty after checking the following, then do contact us - see [How do I report problems or ask questions?](FanFictionDownloaderFAQs#How_do_I_report_problems_or_ask_questions)
+This is often caused by something very minor. If you still have difficulty after checking the following, then do contact us - see [How do I report problems or ask questions?](FAQs#How_do_I_report_problems_or_ask_questions)
 
 > All CSS style sheets are case-insensitive, except for parts that are not under the control of CSS. For example, the case-sensitivity of values of the HTML attributes 'id' and 'class', of font names, and of URLs lies outside the scope of this specification. Note in particular that element names are case-insensitive in HTML, but case-sensitive in XML. (eg If your CSS uses `<p>` and the story contains `<P>`, then the formatting will not work).
 
@@ -86,7 +78,7 @@ There are three places cover images can come from.
 
 The first is an explicit cover image from the source site. Today, fimfiction.net is the only one - please let us know (with example URLs) if any of the other sites do.
 
-Second, the downloader can use the first image it finds in the story with this paramter. If keep\_summary\_html is also true (see [Summary](FanFictionDownloaderpersonaliniFAQs#Summary)), it can come from the summary.
+Second, the downloader can use the first image it finds in the story with this paramter. If keep\_summary\_html is also true (see [Summary](personaliniFAQs#Summary)), it can come from the summary.
 
 Code:
 ```

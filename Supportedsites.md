@@ -4,20 +4,11 @@ These are the websites supported by FanFictionDownloader.
 
 Also noted are some of the sites that are under consideration, and sites that are not supported.
 
-New sites are regularly investigated and added. If you wish to request a new site then do let us know through the user forum  - see [Where do I find the discussion forum for FFDL?](FanFictionDownloaderFAQs#Where_do_I_find_the_discussion_forum_for_FFDL)
+New sites are regularly investigated and added. If you wish to request a new site then do let us know through the user forum  - see [Where do I find the discussion forum for FFDL?](FAQs#Where_do_I_find_the_discussion_forum_for_FFDL)
 
-### [Frequently Asked Questions (FAQs)](FanFictionDownloaderFAQs#FanFictionDownloader_FAQs) ###
-
+### [Frequently Asked Questions (FAQs)](FAQs#FanFictionDownloader_FAQs) ###
 
 ---
-
-
-
-
-
-> 
----
-
 
 ## Supported sites ##
 #### archive.skyehawke.com ####
@@ -637,8 +628,6 @@ Example URLs:
 Example URLs:
   * http://www.wraithbait.com/viewstory.php?sid=1234
 
-[Back to top](FanFictionDownloaderSupportedsites)  -  [Comment](FanFictionDownloaderSupportedsites#Comments)
-
 
 ## Sites removed due to their disappearance or closing ##
 
@@ -657,8 +646,6 @@ asianfanfics.com - a large (261,384 stories?!) and active site.  But completely 
 www.fanfic-fr.net - A large (36,963 stories) and apparently active site, but completely it's own system.  And in French.
 
 www.rockfic.com - Fanfic about rock bands.  4.5k stories, appears active.  Appears to be eFiction, but uses odd URLs.
-
-[Back to top](FanFictionDownloaderSupportedsites)  -  [Comment](FanFictionDownloaderSupportedsites#Comments)
 
 ## Sites not supported ##
 Downloading stories from some fan fiction websites is potentially possible, but very difficult. Generally, the problem is picking the story out of the rest of the text. Some sites are just too complex - complex layout, embedded comments from readers, etc.
@@ -763,8 +750,6 @@ hermione.magical-worlds.us - 44 stories since 2009</blockquote>
 <blockquote>www.852prospect.org/archive/ - Migrated to AO3, see <a href='http://archiveofourown.org/collections/852_prospect_archive'>http://archiveofourown.org/collections/852_prospect_archive</a></blockquote>
 
 <blockquote>www.masterapprentice.org/html/archive.html - Migrated to AO3, see <a href='http://archiveofourown.org/collections/Master_Apprentice_Archive'>http://archiveofourown.org/collections/Master_Apprentice_Archive</a></blockquote>
-
-<a href='FanFictionDownloaderSupportedsites'>Back to top</a>  -  <a href='FanFictionDownloaderSupportedsites#Comments'>Comment</a>
 
 <h3>Comments</h3>
 Do let us have any new questions, or comments about current questions and answers at the<br>

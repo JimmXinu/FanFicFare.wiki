@@ -9,7 +9,7 @@ stories from various sites into ebook form.
 
 ### Download fanfiction stories from various sites into ebooks. ###
 
-See FanFictionDownloaderSupportedsites for the list of supported sites.
+See Supportedsites for the list of supported sites.
 
 ### Create various ebook formats. ###
 Currently supported formats are:
@@ -52,5 +52,5 @@ obtained from within calibre itself, or in the Mobile Read
   * Update calibre metadata from website.
   * Option to delete other formats on book update.  Handy if you have both a Nook(epub) and Kindle(mobi), for example.
   * Get original URLs from fanfiction stories in your library.
-  * Update [Reading List](http://www.mobileread.com/forums/showthread.php?t=134856) plugin lists as an aid to device sync and keeping a list of new books to read.  Requires Reading List plugin 1.4.1 or newer to use.  See FanFictionDownLoaderPluginWithReadingList.
+  * Update [Reading List](http://www.mobileread.com/forums/showthread.php?t=134856) plugin lists as an aid to device sync and keeping a list of new books to read.  Requires Reading List plugin 1.4.1 or newer to use.  See PluginWithReadingList.
   * Update calibre custom columns with story metadata.
