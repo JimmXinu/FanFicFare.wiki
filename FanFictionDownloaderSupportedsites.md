@@ -4,9 +4,9 @@ These are the websites supported by FanFictionDownloader.
 
 Also noted are some of the sites that are under consideration, and sites that are not supported.
 
-New sites are regularly investigated and added. If you wish to request a new site then do let us know through the user forum  - see [Where do I find the discussion forum for FFDL?](FanFictionDownloaderFAQs#Where_do_I_find_the_discussion_forum_for_FFDL.md)
+New sites are regularly investigated and added. If you wish to request a new site then do let us know through the user forum  - see [Where do I find the discussion forum for FFDL?](FanFictionDownloaderFAQs#Where_do_I_find_the_discussion_forum_for_FFDL)
 
-### [Frequently Asked Questions (FAQs)](FanFictionDownloaderFAQs#FanFictionDownloader_FAQs.md) ###
+### [Frequently Asked Questions (FAQs)](FanFictionDownloaderFAQs#FanFictionDownloader_FAQs) ###
 
 
 ---
@@ -637,7 +637,7 @@ Example URLs:
 Example URLs:
   * http://www.wraithbait.com/viewstory.php?sid=1234
 
-[Back to top](FanFictionDownloaderSupportedsites.md)  -  [Comment](FanFictionDownloaderSupportedsites#Comments.md)
+[Back to top](FanFictionDownloaderSupportedsites)  -  [Comment](FanFictionDownloaderSupportedsites#Comments)
 
 
 ## Sites removed due to their disappearance or closing ##
@@ -658,7 +658,7 @@ www.fanfic-fr.net - A large (36,963 stories) and apparently active site, but com
 
 www.rockfic.com - Fanfic about rock bands.  4.5k stories, appears active.  Appears to be eFiction, but uses odd URLs.
 
-[Back to top](FanFictionDownloaderSupportedsites.md)  -  [Comment](FanFictionDownloaderSupportedsites#Comments.md)
+[Back to top](FanFictionDownloaderSupportedsites)  -  [Comment](FanFictionDownloaderSupportedsites#Comments)
 
 ## Sites not supported ##
 Downloading stories from some fan fiction websites is potentially possible, but very difficult. Generally, the problem is picking the story out of the rest of the text. Some sites are just too complex - complex layout, embedded comments from readers, etc.
@@ -764,10 +764,8 @@ hermione.magical-worlds.us - 44 stories since 2009</blockquote>
 
 <blockquote>www.masterapprentice.org/html/archive.html - Migrated to AO3, see <a href='http://archiveofourown.org/collections/Master_Apprentice_Archive'>http://archiveofourown.org/collections/Master_Apprentice_Archive</a></blockquote>
 
-<a href='FanFictionDownloaderSupportedsites.md'>Back to top</a>  -  <a href='FanFictionDownloaderSupportedsites#Comments.md'>Comment</a>
+<a href='FanFictionDownloaderSupportedsites'>Back to top</a>  -  <a href='FanFictionDownloaderSupportedsites#Comments'>Comment</a>
 
 <h3>Comments</h3>
 Do let us have any new questions, or comments about current questions and answers at the<br>
 <a href='https://groups.google.com/forum/#!forum/fanfic-downloader'>user group</a> or the <a href='http://www.mobileread.com/forums/showthread.php?t=163261'>MobileRead forum for FanFictionDownLoader calibre plugin</a>
-
-(Comments on this page are now disabled because I couldn't reply to peoples' questions.)

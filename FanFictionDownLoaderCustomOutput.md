@@ -8,7 +8,7 @@ The option content shown in this document reflects the default values used the F
 
 # Details #
 
-Each format ([epub](#EPUB.md), [mobi](#MOBI.md), [html](#HTML.md) and [text](#TXT.md)), has a different set of customizable parameters; although some are common to some or all formats.
+Each format ([epub](#EPUB), [mobi](#MOBI), [html](#HTML) and [text](#TXT)), has a different set of customizable parameters; although some are common to some or all formats.
 
 ### INI format ###
 
