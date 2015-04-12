@@ -1,16 +1,16 @@
-# FanFictionDownloader personal.ini FAQs #
+# FanFicFare personal.ini FAQs #
 
 Find a question similar to your query and click on the question - this will take you to an answer.
 
 Do let us have any new questions, or comments about current questions and answers.
 
-For convenience, FanFictionDownloader is abbreviated to FFDL.
+For convenience, FanFicFare is abbreviated to FanFicFare.
 
-#### [General FAQs](FAQs#FanFictionDownloader_FAQs) ####
+#### [General FAQs](FAQs#FanFicFare_FAQs) ####
 
 ---
 
-## Can FFDL remember my username and password for different sites? ##
+## Can FanFicFare remember my username and password for different sites? ##
 Some sites require login (or login for some rated stories). The program can prompt you, or you can save it in personal.ini.
 
 In the commandline version, this should go in your personal.ini, not defaults.ini.
@@ -24,11 +24,11 @@ password:yourpassword
 
 ## Guidance on settings for personal.ini ##
 
-For the Calibre FFDL plugin, at the bottom of the personal.ini tab, there's a big button for _View Defaults_.  That shows the defaults (with all the comments).
+For the Calibre FanFicFare plugin, at the bottom of the personal.ini tab, there's a big button for _View Defaults_.  That shows the defaults (with all the comments).
 
 Guidance for the web service version (which is slightly different) can be found here - [see User Configuration](http://fanfictiondownloader.appspot.com/editconfig)
 
-## How can I keep FFDL from asking me if I am an adult all the time? ##
+## How can I keep FanFicFare from asking me if I am an adult all the time? ##
 Some sites also require the user to confirm they are adult for adult content.
 
 In the commandline version, this should go in your personal.ini, not defaults.ini.
@@ -40,9 +40,9 @@ is_adult:true
 ```
 
 ## My settings in personal.ini disappeared after updating the plugin - what happened? ##
-Every library in Calibre has its own settings and the FFDL configuration is therefore unique to each library. If you have more than one library, this might be what happened. If you only have one library and you still believe you have _lost_ your FFDL configuration, then do let us know.
+Every library in Calibre has its own settings and the FanFicFare configuration is therefore unique to each library. If you have more than one library, this might be what happened. If you only have one library and you still believe you have _lost_ your FanFicFare configuration, then do let us know.
 
-> Note: The first time you open the FFDL plugin config in a new library, it will copy the settings from the previously open library - if there was one.
+> Note: The first time you open the FanFicFare plugin config in a new library, it will copy the settings from the previously open library - if there was one.
 
 [Back to Questions](personaliniFAQs)
 
@@ -59,7 +59,7 @@ One common issue is that a story may not be using your CSS at all because you tr
 
 Unfortunately, CSS for exact appearance is always going to be an iffy proposition because the HTML entered by different authors varies wildly.
 
-That's why the FFDL strips out so much of it. For example, some stories use SPAN with style attributes for italics. The downloader strips out all the style attributes.
+That's why the FanFicFare strips out so much of it. For example, some stories use SPAN with style attributes for italics. The downloader strips out all the style attributes.
 
 This means you may need to experiment with different settings until you find one that works.
 
@@ -105,7 +105,7 @@ Code:
 never_make_cover:true
 ```
 
-Note also the option in FFDL's configuration to include images.
+Note also the option in FanFicFare's configuration to include images.
 
 ### Image options ###
 All images saved to EPUB are converted to jpeg to save size. Further, you can set what size to scale the images down to fit in. Aspect ratio is preserved and images are never scaled up, only down. You can also have them converted to grayscale for additional (minor) space savings.
@@ -141,4 +141,4 @@ option collect\_series defaults to true except for www.twilighted.net, www.twiwr
 
 #### Comments ####
 Do let us have any new questions, or comments about current questions and answers at the
-[user group](https://groups.google.com/forum/#!forum/fanfic-downloader) or the [MobileRead forum for FanFictionDownLoader calibre plugin](http://www.mobileread.com/forums/showthread.php?t=163261)
+[user group](https://groups.google.com/forum/#!forum/fanfic-downloader) or the [MobileRead forum for FanFicFare calibre plugin](http://www.mobileread.com/forums/showthread.php?t=163261)

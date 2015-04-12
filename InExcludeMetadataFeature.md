@@ -196,4 +196,4 @@ exclude_metadata_pre:
 ```
 
 And finally, if you need a trailing space in a string or regex, you can use `\s` and
-FFDL will convert it to a space.
+FanFicFare will convert it to a space.

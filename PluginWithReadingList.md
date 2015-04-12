@@ -1,8 +1,8 @@
-#Using FanFictionDownLoader plugin(1.2.0+) with the Reading List plugin to easily manage reading fanfic with a device.
+#Using FanFicFare plugin(1.2.0+) with the Reading List plugin to easily manage reading fanfic with a device.
 
 # Introduction #
 
-This is an illustrated example of how I thought the latest version(1.2.0) of the FanFictionDownLoader plugin could be used with the Reading List plugin to easily manage reading fanfic with a device (shown here as a Nook STR).  I assume you already have FanFictionDownLoader and Reading List installed.
+This is an illustrated example of how I thought the latest version(1.2.0) of the FanFicFare plugin could be used with the Reading List plugin to easily manage reading fanfic with a device (shown here as a Nook STR).  I assume you already have FanFicFare and Reading List installed.
 
 # Details #
 
@@ -32,7 +32,7 @@ First, there's a bit of set up.
 ![http://i.imgur.com/zGIFo.png](http://i.imgur.com/zGIFo.png)
 
 
-## Now you go into the FanFictionDownLoader configuration and tell it about the lists you've created. ##
+## Now you go into the FanFicFare configuration and tell it about the lists you've created. ##
 ![http://i.imgur.com/bo8eD.png](http://i.imgur.com/bo8eD.png)
 
 
@@ -60,7 +60,7 @@ First, there's a bit of set up.
 ![http://i.imgur.com/ZCREQ.png](http://i.imgur.com/ZCREQ.png)
 
 
-## After you've read it, you go back and use FanFictionDownLoader again to mark it read.  That will change the New column and put it back on the list to sync to the device.  It has to be written to the device again to replace the version with 000 with a version without. ##
+## After you've read it, you go back and use FanFicFare again to mark it read.  That will change the New column and put it back on the list to sync to the device.  It has to be written to the device again to replace the version with 000 with a version without. ##
 ![http://i.imgur.com/HKqKr.png](http://i.imgur.com/HKqKr.png)
 
 
