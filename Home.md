@@ -22,7 +22,7 @@ Currently supported formats are:
 
 Rather being delivered as a zip file with dependencies included, this
 is my first attempt to deliver the CLI as proper
-pip-installable. Currently, it's on the testpypi server only.
+pip-installable.
 
 ```
 pip install beautifulsoup4 html5lib chardet
