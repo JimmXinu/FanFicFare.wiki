@@ -307,7 +307,7 @@ it shows up on the official list of plugins that Calibre
 watches.
 
 Or you can download it from [the MobileRead forum for
-FanFicFare](http://www.mobileread.com/forums/showthread.php?t=3083296)
+FanFicFare](http://www.mobileread.com/forums/showthread.php?t=259221)
 and then go to Preferences -> Plug-ins -> Load plug-in from file.
 It's not uncommon for test versions to be posted in the forum before
 they are released for general update.
@@ -852,7 +852,7 @@ might for a CLI user, for example.
 [user group]: https://groups.google.com/forum/#!forum/fanfic-downloader
 
 [Reading List]: http://www.mobileread.com/forums/showthread.php?t=134856
-[plugin forum]: http://www.mobileread.com/forums/showthread.php?t=3083296
+[plugin forum]: http://www.mobileread.com/forums/showthread.php?t=259221
 [plugboards forum]: http://www.mobileread.com/forums/showthread.php?t=100949
 
 [defaults.ini]: https://github.com/JimmXinu/FanFicFare/blob/master/fanficfare/defaults.ini

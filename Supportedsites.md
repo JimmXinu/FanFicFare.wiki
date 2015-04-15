@@ -598,6 +598,6 @@ Another suggestion from a user is [Readability.com](http://readability.com/).  S
 
 [user group]: https://groups.google.com/forum/#!forum/fanfic-downloader
 
-[plugin forum]: http://www.mobileread.com/forums/showthread.php?t=3083296
+[plugin forum]: http://www.mobileread.com/forums/showthread.php?t=259221
 
 [FAQs]: FAQs

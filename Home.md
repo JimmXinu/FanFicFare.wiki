@@ -24,7 +24,7 @@ Currently supported formats are:
 
 The calibre plugin version is the most featured version.  It can be
 obtained from within calibre itself, or in the Mobile Read
-[FanFicFare plugin forum](http://www.mobileread.com/forums/showthread.php?t=3083296).
+[FanFicFare plugin forum](http://www.mobileread.com/forums/showthread.php?t=259221).
 
 ### Additional features of the calibre plugin
 

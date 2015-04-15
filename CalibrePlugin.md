@@ -100,5 +100,5 @@ plugin configuration and 'about'.  You can still configure it by
 drilling down via calibre's preferences > plugins > UI Plugins, search
 for FanFicFare.
 
-[FanFicFare plugin forum]: http://www.mobileread.com/forums/showthread.php?t=3083296
+[FanFicFare plugin forum]: http://www.mobileread.com/forums/showthread.php?t=259221
 
