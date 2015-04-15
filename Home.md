@@ -53,8 +53,11 @@ Most, but not all of the same features and options are available in the web vers
 Rather being delivered as a zip file with dependencies included, FanFicFare is now delivered as a proper `pip` Python package.  It's been tested on Python 2.6 and 2.7, but not on Python 3.
 
 `pip install FanFicFare`
+
 or
+
 `pip install --upgrade FanFicFare`
+
 ...to update.
 
 (pip will automatically install dependencies beautifulsoup4, html5lib, chardet and six.)
