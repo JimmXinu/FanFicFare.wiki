@@ -213,8 +213,9 @@ books, but the way FanFicFare creates Anthology books confuses it.  It
 appears to save Anthology EPUBs correctly, but it shows the file names
 strangely while editing.
 
-[Sigil](http://sigil-ebook.com/) used to have problems with Anthology
-EPUBs.  I haven't checked recent versions.
+[Sigil] is still reported to have problems with Anthology EPUBs.  See
+[Why can't I use Sigil to edit Anthology
+EPUBs?](#Why_can_t_I_use_Sigil_to_edit_Anthology_EPUBs)
 
 Another approach is:
 
@@ -232,6 +233,29 @@ create a new book in Calibre.
 Copy the modified story back into Calibre (or use Calibre's add books
 option), delete the original eBook, and convert the newly imported
 story to your desired eBook format.
+
+<a name="Why_can_t_I_use_Sigil_to_edit_Anthology_EPUBs"></a>
+#### Why can't I use Sigil to edit Anthology EPUBs?
+
+FanFicFare essentially downloads each story separately and uses the
+EpubMerge plugin to merge them together.  On Anthology update, it
+splits the stories back out again, updates each, and merges them
+again.
+
+EpubMerge, in order to touch the contents of each merged book as
+little as possible, stores each in a separate directory inside the
+EPUB zip file.  This is perfectly valid by the EPUB standard.
+
+[Sigil] makes the assumption that all files in the EPUB zip are
+uniquely named, and that the directory structure can be flattened
+without harm.  This is not true of EpubMerged EPUBs (and therefore
+FanFicFare Anthologies).
+
+This was reported to the Sigil team in 2013; they elected not to fix
+it as it would require too many changes to the way Sigil works.
+
+As of Apr 2015, there are reports that the problem persists, but I
+haven't tested it for myself.
 
 <a name="How_do_I_add_a_URL_to_an_existing_book"></a>
 #### How do I add a URL to an Calibre existing book?
@@ -283,7 +307,7 @@ it shows up on the official list of plugins that Calibre
 watches.
 
 Or you can download it from [the MobileRead forum for
-FanFicFare](http://www.mobileread.com/forums/showthread.php?t=163261)
+FanFicFare](http://www.mobileread.com/forums/showthread.php?t=3083296)
 and then go to Preferences -> Plug-ins -> Load plug-in from file.
 It's not uncommon for test versions to be posted in the forum before
 they are released for general update.
@@ -431,6 +455,11 @@ Check the user forum to check if this has already been reported, and
 then notify us if it hasn't - see [Where do I find the discussion
 forum for
 FanFicFare?](#Where_do_I_find_the_discussion_forum_for_FanFicFare).
+
+Another possibility is that you've changed your 'skin' preference on
+that site.  Many sites off several different appearances, or 'skins'.
+Generally, FanFicFare is only coded to work with the default skin.
+Try setting your skin back to the default.
 
 #### Is it possible to automatically accept the 'Proceed with updating your library' dialog in Calibre?
 
@@ -780,6 +809,41 @@ collect it, let us know through the user forums - see [Where do I find
 the discussion forum for
 FanFicFare?](#Where_do_I_find_the_discussion_forum_for_FanFicFare)
 
+#### What is an 'adapter'?  What is an 'eFiction Base adapter'?
+
+Internally, the code for a specific site in FanFicFare is called an
+_adapter_ and collected together into and _adapter file_.
+
+Many Fanfic sites use the [eFiction] story management system for
+hosting stories.  This is a very flexible system that can be
+customized in many ways.  That customization makes it harder for us
+because the metadata used and the HTML to show it can change
+significantly.
+
+Back in Aug 2014, developer `doe` noticed that most eFiction sites
+don't customize the 'print' page versions nearly as much.  `doe`
+contributed what we call the `eFiction Base adapter` code.  This
+allows an eFiction site to be supported with much less work if it
+hasn't customed the print page very much.
+
+As of Apr 2015, there are 8 sites that are supported using the
+`eFiction Base adapter`:
+
+* devianthearts.com
+* fannation.shades-of-moonlight.com
+* fhsarchive.com
+* libraryofmoria.com
+* lotrfanfiction.com
+* tgstorytime.com
+* thehookupzone.net
+* themaplebookshelf
+
+Unfortunately, while a great idea for more easily adding new sites,
+the eFiction Base code is a bit more limited in the metadata it
+collects.  For example, while it collects 'Series', it doesn't know
+what _number_ a story is in a series.  For Calibre users who collect
+the stories of a series in order, it probably doesn't matter.  But it
+might for a CLI user, for example.
 
 [Home]: Home
 [Supportedsites]: Supportedsites
@@ -788,10 +852,12 @@ FanFicFare?](#Where_do_I_find_the_discussion_forum_for_FanFicFare)
 [user group]: https://groups.google.com/forum/#!forum/fanfic-downloader
 
 [Reading List]: http://www.mobileread.com/forums/showthread.php?t=134856
-[plugin forum]: http://www.mobileread.com/forums/showthread.php?t=163261
+[plugin forum]: http://www.mobileread.com/forums/showthread.php?t=3083296
 [plugboards forum]: http://www.mobileread.com/forums/showthread.php?t=100949
 
 [defaults.ini]: https://github.com/JimmXinu/FanFicFare/blob/master/fanficfare/defaults.ini
 [editconfig]: http://fanficfare.appspot.com/editconfig
 [code.google project]: https://code.google.com/p/fanficdownloader/
 
+[Sigil]: http://sigil-ebook.com/
+[eFiction]: http://www.efiction.org/

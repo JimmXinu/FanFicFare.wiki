@@ -263,6 +263,11 @@ Example URLs:
 Example URLs:
   * http://test1.com?sid=1234
 
+#### tgstorytime.com
+Example URLs:
+  * http://tgstorytime.com/viewstory.php?sid=1234
+  * http://tgstorytime.com/viewstory.php?sid=1234&chapter=2
+
 #### thehexfiles.net
 Example URLs:
   * http://thehexfiles.net/viewstory.php?sid=1234
@@ -513,10 +518,8 @@ http://archiveofourown.org/collections/hasa"
 * asianfanfics.com - a large (261,384 stories?!) and active site.  But completely it's own system.
 * www.fanfic-fr.net - A large (36,963 stories) and apparently active site, but completely it's own system.  And in French.
 * www.rockfic.com - Fanfic about rock bands.  4.5k stories, appears active.  Appears to be eFiction, but uses odd URLs.
-* avia.silverbloom.net/mirror
-* mcstories.com
-* bigclosetr.us/topshelf
-* tgstorytime.com
+* www.it-could-happen.net/index.php
+* sebklaine.net
 
 #### Possible, but more difficult than usual
 (IE, Nobody's volunteered yet.)
@@ -536,6 +539,9 @@ Downloading stories from some fan fiction websites is potentially possible, but 
 * chromeandgunmetal.com/chrome - Looks like it is it's own story system.  Very little metadata available, plus already has PRC ebooks for download.
 * sofurry.com - It's own story system, which is only part of a larger site with many kinds of content.
 * trickyraven.ning.com - Site wants more personal info than seems reasonable.
+* avia.silverbloom.net/mirror - An eFiction variant, but minimal metadata.  Doesn't work with eFiction Base.
+* mcstories.com - It's own story system.
+* bigclosetr.us/topshelf - Again, it's own story system.
 
 #### Insufficient interest/updates
 * mvsfiction.com - 8 stories
@@ -592,6 +598,6 @@ Another suggestion from a user is [Readability.com](http://readability.com/).  S
 
 [user group]: https://groups.google.com/forum/#!forum/fanfic-downloader
 
-[plugin forum]: http://www.mobileread.com/forums/showthread.php?t=163261
+[plugin forum]: http://www.mobileread.com/forums/showthread.php?t=3083296
 
 [FAQs]: FAQs
