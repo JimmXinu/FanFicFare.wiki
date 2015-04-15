@@ -1,7 +1,5 @@
 # FanFicFare
 
-_**(Wiki updates are still in progress.)**_
-
 FanFicFare is a tool for downloading fanfiction and original
 stories from various sites into ebook form.
 
@@ -52,22 +50,16 @@ Most, but not all of the same features and options are available in the web vers
 
 ## Command Line Interface (CLI) version
 
-Rather being delivered as a zip file with dependencies included, in
-FanFicFare, the CLI as installed from `pip`.  `pip` is already
-included in Python 2.7.9+ and 3.4+.
+Rather being delivered as a zip file with dependencies included, FanFicFare is now delivered as a proper `pip` Python package.  It's been tested on Python 2.6 and 2.7, but not on Python 3.
 
-FanFicFare requires Python packages `beautifulsoup4` `html5lib`
-`chardet` and, indirectly, `six`.  `pip` will automatically install
-the dependencies for you:
+`pip install FanFicFare`
+or
+`pip install --upgrade FanFicFare`
+...to update.
 
-```
-pip install --pre FanFicFare
-```
+(pip will automatically install dependencies beautifulsoup4, html5lib, chardet and six.)
 
-(`--pre` is needed at the moment because FanFicFare is still marked as
-a 'pre-release' version.)
-
-Run `fanficfare -h` from command-line to see the options.
+Run `fanficfare -h` from command-line.
 
 ### Additional features of the CLI
 
