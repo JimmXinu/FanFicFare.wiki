@@ -215,7 +215,7 @@ strangely while editing.
 
 [Sigil] is still reported to have problems with Anthology EPUBs.  See
 [Why can't I use Sigil to edit Anthology
-EPUBs?](#Why_can_t_I_use_Sigil_to_edit_Anthology_EPUBs)
+EPUBs?](#why-cant-i-use-sigil-to-edit-anthology-epubs)
 
 Another approach is:
 
@@ -234,7 +234,6 @@ Copy the modified story back into Calibre (or use Calibre's add books
 option), delete the original eBook, and convert the newly imported
 story to your desired eBook format.
 
-<a name="Why_can_t_I_use_Sigil_to_edit_Anthology_EPUBs"></a>
 #### Why can't I use Sigil to edit Anthology EPUBs?
 
 FanFicFare essentially downloads each story separately and uses the
@@ -257,7 +256,6 @@ it as it would require too many changes to the way Sigil works.
 As of Apr 2015, there are reports that the problem persists, but I
 haven't tested it for myself.
 
-<a name="How_do_I_add_a_URL_to_an_existing_book"></a>
 #### How do I add a URL to an Calibre existing book?
 
 FanFicFare will search inside the existing EPUB for a URL embedded in
@@ -366,7 +364,7 @@ You need to find the URL of the story (book) and add it to the book's
 listing in Calibre.
 
 See [How do I add a URL to an existing
-book?](#How_do_I_add_a_URL_to_an_existing_book) for how to do this.
+book?](#how-do-i-add-a-url-to-an-calibre-existing-book) for how to do this.
 
 Then you can use FanFicFare's 'Update Calibre Metadata Only' feature.
 Update the book, but open 'Download Options' and change 'If Story
@@ -454,7 +452,7 @@ underlying software that hosts their website is changed.
 Check the user forum to check if this has already been reported, and
 then notify us if it hasn't - see [Where do I find the discussion
 forum for
-FanFicFare?](#Where_do_I_find_the_discussion_forum_for_FanFicFare).
+FanFicFare?](#where-do-i-find-the-discussion-forum-for-fanficfare).
 
 Another possibility is that you've changed your 'skin' preference on
 that site.  Many sites off several different appearances, or 'skins'.
@@ -620,7 +618,7 @@ configure FanFicFare to automatically add new/updated stories to those
 lists.
 
 Reading Lists can also update custom columns automatically. Using that
-with a [Metadata Plugboard](#What_is_a_Calibre_Metadata_plugboard),
+with a [Metadata Plugboard](#what-is-a-calibre-metadata-plugboard),
 you can put a notation in the title of new books to read when they're
 sent to your device.
 
@@ -633,7 +631,6 @@ could be used.
 
 Please let us know if you have a better way to do this.
 
-<a name="What_is_a_Calibre_Metadata_plugboard"></a>
 #### What is a Calibre Metadata plugboard?
 
 Plugboards allow you to use eBook metadata to change the metadata
@@ -659,7 +656,6 @@ FanFicFare tries several times, with longer waits between attempts,
 when there's a failure to retrieve story data, but sometimes it still
 fails. Sometimes, the only answer is to try again later.
 
-<a name="Where_do_I_find_the_discussion_forum_for_FanFicFare"></a>
 #### Where do I find the discussion forum for FanFicFare?
 
 If you use the Calibre plugin, it's best to use the [plugin forum].
@@ -681,7 +677,7 @@ supported, suggested and rejected sites.
 
 If you wish to request a new site let us know through the user forum -
 see [Where do I find the discussion forum for
-FanFicFare?](#Where_do_I_find_the_discussion_forum_for_FanFicFare)
+FanFicFare?](#where-do-i-find-the-discussion-forum-for-fanficfare)
 
 We welcome users who want to learn and add support for their favorite
 sites themselves, too.
@@ -807,7 +803,7 @@ it to `personal.ini` to enable it.
 If you've found a site that uses series, but FanFicFare doesn't
 collect it, let us know through the user forums - see [Where do I find
 the discussion forum for
-FanFicFare?](#Where_do_I_find_the_discussion_forum_for_FanFicFare)
+FanFicFare?](#where-do-i-find-the-discussion-forum-for-fanficfare)
 
 #### What is an 'adapter'?  What is an 'eFiction Base adapter'?
 

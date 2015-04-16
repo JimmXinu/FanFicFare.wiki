@@ -9,8 +9,8 @@ This document describes all the ways the output can customized.
 The option content shown in this document reflects the default values
 used the FanFicFare at the time of writing.
 
-Each format ([EPUB](#EPUB), [MOBI](#MOBI), [HTML](#HTML) AND
-[TXT](#TXT)), has a different set of customizable parameters;
+Each format ([EPUB](#epub), [MOBI](#mobi), [HTML](#html) AND
+[TXT](#txt)), has a different set of customizable parameters;
 although some are common to some or all formats.
 
 ### INI format
@@ -29,7 +29,6 @@ include them.
 Config options that mention that 'metadata' is available refer to all
 the same entries that can appear in titlepage\_entries.
 
-<a name="EPUB"></a>
 # EPUB
 
 As for all format-specific options, these options must appear in the
@@ -296,7 +295,6 @@ cover_content:
 ```
 
 
-<a name="MOBI"></a>
 # MOBI
 
 As for all format-specific options, these options must appear in the
@@ -427,7 +425,6 @@ chapter_end:
  </html>
 ```
 
-<a name="HTML"></a>
 # HTML
 
 As for all format-specific options, these options must appear in the
