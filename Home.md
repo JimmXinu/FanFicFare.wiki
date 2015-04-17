@@ -11,7 +11,7 @@ FFDL, AKA fanficdownloader) project previously hosted as a
 
 ### Download fanfiction stories from various sites into ebooks.
 
-See [Supportedsites] for the list of supported sites.
+See [SupportedSites] for the list of supported sites.
 
 ### Create various ebook formats.
 Currently supported formats are:
