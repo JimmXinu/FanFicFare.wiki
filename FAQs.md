@@ -396,8 +396,7 @@ replace_metadata:
  category=>Captain America \(Movies\)=>Captain America
 ```
 
-(This question is mostly a placeholder right now--it will get it's own
-page in future.)
+See the [ReplaceMetadata] page for more details.
 
 #### How can I limit or exclude the metadata values that FanFicFare keeps?
 
@@ -867,6 +866,7 @@ add_to_replace_metadata:
 [Home]: Home
 [Supportedsites]: Supportedsites
 [InExcludeMetadataFeature]: InExcludeMetadataFeature
+[ReplaceMetadata]: ReplaceMetadata
 
 [user group]: https://groups.google.com/forum/#!forum/fanfic-downloader
 
