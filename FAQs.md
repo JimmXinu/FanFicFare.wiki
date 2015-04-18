@@ -841,6 +841,29 @@ what _number_ a story is in a series.  For Calibre users who collect
 the stories of a series in order, it probably doesn't matter.  But it
 might for a CLI user, for example.
 
+#### Is there a way to add a tag 'Oneshot' to 1 chapter completed stories?
+
+This seems to work:
+
+```
+# defaults so is affects everything, but can be overridden by 
+# more specific sections.
+[defaults]
+# 'add_to_' concats on to existing param, thus the leading comma
+add_to_extra_valid_entries:,oneshot
+# oneshot is a copy of status because status itself isn't a list.
+include_in_oneshot:status
+# add oneshot to the tags that are included in epub & calibre.
+add_to_include_subject_tags:,oneshot
+
+# Change oneshot to ['Completed'] to ['Completed','Oneshot'] only when
+# numChapters is exactly 1.
+# with ',' instead of '\,' it would be ['Completed'] to 
+# ['Completed,Oneshot']--one string instead of two.
+add_to_replace_metadata:
+ oneshot=>Completed=>Completed\,Oneshot&&numChapters=>^1$
+ ```
+
 [Home]: Home
 [Supportedsites]: Supportedsites
 [InExcludeMetadataFeature]: InExcludeMetadataFeature
