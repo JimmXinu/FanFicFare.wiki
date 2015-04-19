@@ -101,3 +101,27 @@ replace_metadata:
  characters=>Harry P\.=>Harry Potter
 ```
 
+#### Why isn't my replacement working?
+
+Do you understand the regular expression you're trying to use?  This a
+good [regex quick start] guide.
+
+A couple common 'gotcha's:
+
+If regex special characters appear in the string you're trying to
+match, you need to escape them by putting a `\` before them.  Those
+characters are: `[\^$.|?*+()`
+
+So for example, if you want to match 'Harry P.' but not 'Harry Pa',
+your regex should be `Harry P\.`, not just `Harry P.` because the `.`
+is special and matches any character.
+
+Another is '&' (and less commonly '<' and '>').  Because FanFicFare
+keeps things internally as (X)HTML valid strings, while it _looks_
+like that string is just 'This & That', to match it you need the
+pattern `This &amp; That`.
+
+Similarly, `&lt;` and `&gt;` instead of '<' and '>'.
+
+[regex quick start]: http://www.regular-expressions.info/quickstart.html
+
