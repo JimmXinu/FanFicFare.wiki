@@ -162,6 +162,11 @@ Example URLs:
 Example URLs:
   * http://indeath.net/blog/archive/123-story-in-death/
 
+#### it-could-happen.net
+Example URLs:
+  * http://it-could-happen.net/viewstory.php?sid=1234
+  * http://it-could-happen.net/viewstory.php?sid=1234&chapter=2
+
 #### ksarchive.com
 Example URLs:
   * http://ksarchive.com/viewstory.php?sid=1234
@@ -518,7 +523,6 @@ http://archiveofourown.org/collections/hasa"
 * asianfanfics.com - a large (261,384 stories?!) and active site.  But completely it's own system.
 * www.fanfic-fr.net - A large (36,963 stories) and apparently active site, but completely it's own system.  And in French.
 * www.rockfic.com - Fanfic about rock bands.  4.5k stories, appears active.  Appears to be eFiction, but uses odd URLs.
-* www.it-could-happen.net/index.php
 * sebklaine.net
 
 #### Possible, but more difficult than usual
