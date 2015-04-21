@@ -56,6 +56,31 @@ and converting.
 
 I repeat, doing mass updates is not recommended. 
 
+#### How do I setup FanFicFare to read my story update notice emails for me?
+
+First, you have to go into FanFicFare config on the new Email Settings
+tab and set your IMAP server, user and folder.  The folder must
+already exist. Use INBOX for your... inbox.  Or the name of the label
+for a Gmail label.  Your email account must allow IMAPS (IMAP with
+SSL). (I've only tested with Gmail--a Google Apps account, actually).
+
+You can choose whether you want FanFicFare to automatically mark those
+emails read.  It will only mark read emails it found story URLs in.
+
+Then there will appear a new FanFicFare menu option for _Get Story
+URLs from Email_.  Errors are not handled terribly gracefully, nor is
+there a 'busy' indicator while it's working.
+
+If you didn't save it in config, FanFicFare asks for your email
+password.  If you checked _Remember password for session_ in config, it will only
+ask the first time you use it each session. The password is discarded
+when you quit calibre or when you switch libraries, since different
+libraries have different settings.
+
+***WARNING*** There's very little data protect in Python--once you've
+given FanFicFare your password, any plugin or other part of Calibre
+could potentially read it if it knows to look for it.
+
 #### Why am I having errors downloading from fanfiction.net?
 
 The site fanfiction.net has apparently implemented a throttling system
