@@ -77,7 +77,7 @@ ask the first time you use it each session. The password is discarded
 when you quit calibre or when you switch libraries, since different
 libraries have different settings.
 
-***WARNING*** There's very little data protect in Python--once you've
+***WARNING*** There's very little data protection in Python--once you've
 given FanFicFare your password, any plugin or other part of Calibre
 could potentially read it if it knows to look for it.
 
