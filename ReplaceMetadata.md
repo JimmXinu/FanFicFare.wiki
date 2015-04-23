@@ -121,7 +121,16 @@ keeps things internally as (X)HTML valid strings, while it _looks_
 like that string is just 'This & That', to match it you need the
 pattern `This &amp; That`.
 
-Similarly, `&lt;` and `&gt;` instead of '<' and '>'.
+Similarly, use `&lt;` and `&gt;` instead of '<' and '>'.
+
+For the same reason (FanFicFare keeps things internally as (X)HTML valid strings), 
+when you want & you should substitute *to* `&amp;` as well or there may be subtle problems with your
+files down the road.  Example:
+
+```
+replace_metadata:
+ category=>Starsky and Hutch=>Starsky &amp; Hutch
+```
+
 
 [regex quick start]: http://www.regular-expressions.info/quickstart.html
-
