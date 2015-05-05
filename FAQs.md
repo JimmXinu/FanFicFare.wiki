@@ -500,7 +500,25 @@ FanFicFare?](#where-do-i-find-the-discussion-forum-for-fanficfare).
 Another possibility is that you've changed your 'skin' preference on
 that site.  Many sites off several different appearances, or 'skins'.
 Generally, FanFicFare is only coded to work with the default skin.
-Try setting your skin back to the default.
+Try setting your skin back to the default.  See [Why can't I use a
+different skin on my favorite
+site?](#why-cant-i-use-a-different-skin-on-my-favorite-site)
+
+#### Why can't I use a different skin on my favorite site?
+
+Many sites support more than one 'skin' that changes the appearance of
+the site.  On many sites the changes are minor, different images and
+colors, but the same structure and labels.  Sometimes, however, the
+skin changes the layout of the site's pages enough that FanFicFare
+cannot parse it using the same code.
+
+For most sites, FanFicFare only supports the default skin.  Supporting
+additional skins would add a lot more coding and testing--comparable
+to the effort needed to add a new site, depending on the skin.
+
+('Default' is defined as the skin that appears to users who aren't
+logged in, or the skin that was first assigned to the developer's user
+when it was created.)
 
 #### Is it possible to automatically accept the 'Proceed with updating your library' dialog in Calibre?
 
