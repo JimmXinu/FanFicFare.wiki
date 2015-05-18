@@ -600,7 +600,7 @@ Another suggestion from a user is [Readability.com](http://readability.com/).  S
 * fictionhunt.com - No description is given of the site at all, but it appears to only contain stories copied from fanfiction.net.  Whether that's with permission or not isn't mentioned.  I'm not sure what to make of this one.
 * www.852prospect.org/archive/ - Migrated to AO3, see http://archiveofourown.org/collections/852_prospect_archive
 * www.masterapprentice.org/html/archive.html - Migrated to AO3, see http://archiveofourown.org/collections/Master_Apprentice_Archive
-* fluky.gossamer.org.gossamer.org (and other mirror domains) - web site of text files, not html.  Plus it's own FAQs says it's closed to updates.
+* fluky.gossamer.org (and other mirror domains) - web site of text files, not html.  Plus it's own FAQs says it's closed to updates.
 * ephemeralfic.org - web site of text files, not html.  Archive of a mail list.
 
 [user group]: https://groups.google.com/forum/#!forum/fanfic-downloader
