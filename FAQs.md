@@ -624,6 +624,35 @@ Note: The first time you open the FanFicFare plugin config in a new
 library, it will copy the settings from the previously open library -
 if there was one.
 
+#### Why doesn't the color / font / special formatting from the story appear in the eBook FanFicFare produces?
+
+FanFicFare, by default, strips out style attributes, ignores site/story specific CSS and converts some HTML (like `<i>` and `<b>` tags) to other forms.  It does these for three reasons:
+
+1. EPUB (the primary output format) only supports a subset of (X)HTML.
+1. eInk eBook Readers (the assumed target device) are gray scale and have additional limitations.
+1. To make FanFicFare output from any site and author more similar.  
+
+You can get part of the story formatting back, depending on how it was implemented in the story.
+
+You can add `keep_style_attr:true` to your personal.ini to enable HTML like `<span style="color:green;">` to be preserved.
+
+On the other hand, if the story uses CSS styles, such as `<span class="red">`, you would need to add those styles to FanFicFare's `output_css`.  For example (and it's only an example, not a panacea):
+```
+[storiesonline.net]
+add_to_output_css:
+ blockquote p{font-family:Courier, monospace;}
+ .right,.r{text-align:right;}
+ .in{text-indent:2em;}
+ .center,.c{text-align:center;}
+ .red{color:red;}
+ .blue{color:navy;}
+ .lblue{color:blue;}
+ .green{color:green;}
+ .i{font-style:italic;}
+ .b{font-weight:bold;}
+ .bi{font-weight:bold;font-style:italic;}
+```
+
 #### Why don't my CSS formatting changes in personal.ini work?
 
 This is often caused by something minor.  To quote from
