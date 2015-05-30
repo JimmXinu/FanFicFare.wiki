@@ -37,7 +37,7 @@ in touch with us.
 If you are a FanFicFare Calibre Plugin user, the [plugin forum] on
 MobileRead is the most active discussion.
 
-#### Why shouldn't I just select my entirely library and use FanFicFare plugin to check for updates?
+#### Why shouldn't I just select my entire library and use FanFicFare plugin to check for updates?
 
 I do _not_ recommend using FanFicFare that way. Checking for updates
 on dozens (or hundreds or thousands) of stories at once causes
