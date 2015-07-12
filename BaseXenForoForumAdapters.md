@@ -42,4 +42,6 @@ Other details:
  - Some fairly complex `replace_metadata` magic is included by default for `[base_xenforoforum]` to find 'tags' in the thread title and include them as subject/tags, but not in the title.  And remove 'Thread 5' etc.  This is instead of the usual `genre` and `category` metadata we collect from most sites.
     - Example: `Way of the Open Hand (Worm/D&D)` becomes Title: `Way of the Open Hand` with Tags: `Worm, D&D`
 
+ - `description` is set from the content of the first post or Index post.  `description_limit:500` is set by default for `[base_xenforoforum]` adapters because the first/Index post is often also the first chapter.
+
 I have yet to find an effective 'update notice' mechanism for these sites.  'Watching' a thread works for story threads that have fallen dormant, but it's common for discussion (and derailments) to continue for weeks after the last chapter update.
