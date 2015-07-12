@@ -31,10 +31,15 @@ In addition to the supported story forms, there are some common UNsupported stor
    - Example: https://forums.spacebattles.com/threads/wormverse-ideas-recs-and-fic-discussion-thread-35.305746/page-75#post-14833156
 
 Other details:
+ - Dates:
+  - `datePublished` is set to oldest Threadmark date, or posted date of the Index post.
+  - `dateUpdated` is set to newest Threadmark date, or updated date of the Index post.
+
+ - `status` (Completed/In-Progress) and `numWords` are not set.
 
  - `strip_chapter_numbers:false` is explicitly set for `[base_xenforoforum]` because of how many chapters labeled simply '1.1' etc I saw.
 
- - Some fairly complex `replace_metadata` magic is included by default for `[base_xenforoforum]` to find 'tags' in the thread title and include them as tags, but not in the title.  And remove 'Thread 5' etc.
+ - Some fairly complex `replace_metadata` magic is included by default for `[base_xenforoforum]` to find 'tags' in the thread title and include them as subject/tags, but not in the title.  And remove 'Thread 5' etc.  This is instead of the usual `genre` and `category` metadata we collect from most sites.
     - Example: `Way of the Open Hand (Worm/D&D)` becomes Title: `Way of the Open Hand` with Tags: `Worm, D&D`
 
 I have yet to find an effective 'update notice' mechanism for these sites.  'Watching' a thread works for story threads that have fallen dormant, but it's common for discussion (and derailments) to continue for weeks after the last chapter update.
