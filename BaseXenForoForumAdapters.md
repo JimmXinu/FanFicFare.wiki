@@ -1,6 +1,9 @@
 ### New sites forums.spacebattles.com and forums.sufficientvelocity.com 
-
 ...Both base_xenforoforum adapters sharing almost all their code.
+
+[SpaceBattles Creative Writing](https://forums.spacebattles.com/forums/creative-writing.18/)
+
+[SufficientVelocity User Fiction](https://forums.sufficientvelocity.com/forums/user-fiction.2/)
 
 Forums are not really designed to host story, but people use them that way anyway.  I recently started reading a fandom (the Worm web serial by Wildbow) and the largest collection of stories I found for it was on a couple of near identical forum sites.
 
