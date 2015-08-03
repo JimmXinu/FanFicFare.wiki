@@ -262,6 +262,10 @@ chapter_start:
  <head>
  <title>${chapter}</title>
  <link href="stylesheet.css" type="text/css" charset="UTF-8" rel="stylesheet"/>
+ <meta name="chapterurl" content="${url}"></meta>
+ <meta name="chapterorigtitle" content="${origchapter}"></meta>
+ <meta name="chaptertoctitle" content="${tocchapter}"></meta>
+ <meta name="chaptertitle" content="${chapter}"></meta>
  </head>
  <body>
  <h3>${chapter}</h3>
