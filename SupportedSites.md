@@ -13,6 +13,7 @@ For other questions, see [Frequently Asked Questions (FAQs)][FAQs].
 
 ## Supported sites
 
+
 #### archive.skyehawke.com
 Example URLs:
   * http://archive.skyehawke.com/story.php?no=1234
@@ -141,6 +142,14 @@ Example URLs:
   * http://finestories.com/s/1234:4010
   * http://finestories.com/library/storyInfo.php?id=1234
 
+#### forums.spacebattles.com
+Example URLs:
+  * https://forums.spacebattles.com/threads/some-story-name.123456/
+
+#### forums.sufficientvelocity.com
+Example URLs:
+  * https://forums.sufficientvelocity.com/threads/some-story-name.123456/
+
 #### grangerenchanted.com
 Example URLs:
   * http://grangerenchanted.com/enchant/viewstory.php?sid=1234
@@ -206,6 +215,12 @@ Example URLs:
 #### nha.magical-worlds.us
 Example URLs:
   * http://nha.magical-worlds.us/viewstory.php?sid=1234
+  * http://nha.magical-worlds.us/viewstory.php?sid=1234&chapter=2
+
+#### ninelives.dark-solace.org
+Example URLs:
+  * http://ninelives.dark-solace.org/viewstory.php?sid=1234
+  * http://ninelives.dark-solace.org/viewstory.php?sid=1234&chapter=2
 
 #### nocturnal-light.net
 Example URLs:
@@ -232,6 +247,10 @@ Example URLs:
 #### pretendercentre.com
 Example URLs:
   * http://pretendercentre.com/missingpieces/viewstory.php?sid=1234
+
+#### questionablequesting.com
+Example URLs:
+  * https://questionablequesting.com/threads/some-story-name.123456/
 
 #### samandjack.net
 Example URLs:
@@ -388,6 +407,11 @@ Example URLs:
 Example URLs:
   * http://www.libraryofmoria.com/a/viewstory.php?sid=1234
   * http://www.libraryofmoria.com/a/viewstory.php?sid=1234&chapter=2
+
+#### www.masseffect2.in
+Example URLs:
+  * http://www.masseffect2.in/publ/19-1-0-1234
+  * http://www.masseffect2.in/publ/24-1-0-4321
 
 #### www.mediaminer.org
 Example URLs:
