@@ -7,7 +7,7 @@ and later FanFictionDownLoader(FFDL).  Neither name was especially
 distinctive--There's a completely unrelated project out there called
 fanfictiondownloader.net.
 
-Then in March 2015, Google accounced that code.google.com was going to
+Then in March 2015, Google announced that code.google.com was going to
 be shutdown and all projects would have to move to other hosting.
 
 If we were going to have to move anyway, that seemed a good time to
@@ -36,6 +36,8 @@ in touch with us.
 
 If you are a FanFicFare Calibre Plugin user, the [plugin forum] on
 MobileRead is the most active discussion.
+
+We also have a Google [user group] for all versions.
 
 #### Why shouldn't I just select my entire library and use FanFicFare plugin to check for updates?
 
