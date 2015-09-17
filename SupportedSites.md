@@ -12,8 +12,6 @@ or the [MobileRead forum for the calibre plugin][plugin forum].
 For other questions, see [Frequently Asked Questions (FAQs)][FAQs].
 
 ## Supported sites
-
-
 #### archive.skyehawke.com
 Example URLs:
   * http://archive.skyehawke.com/story.php?no=1234
@@ -64,6 +62,7 @@ Example URLs:
 #### dark-solace.org
 Example URLs:
   * http://dark-solace.org/elysian/viewstory.php?sid=1234
+  * http://dark-solace.org/elysian/viewstory.php?sid=1234&chapter=2
 
 #### devianthearts.com
 Example URLs:
@@ -252,6 +251,10 @@ Example URLs:
 Example URLs:
   * https://questionablequesting.com/threads/some-story-name.123456/
 
+#### quotev.com
+Example URLs:
+  * http://www.quotev.com/story/1234
+
 #### samandjack.net
 Example URLs:
   * http://samandjack.net/fanfics/viewstory.php?sid=1234
@@ -415,8 +418,8 @@ Example URLs:
 
 #### www.mediaminer.org
 Example URLs:
-  * http://www.mediaminer.org/fanfic/view_st.php/123456
-  * http://www.mediaminer.org/fanfic/view_ch.php/1234123/123444#fic_c
+  * http://www.mediaminer.org/fanfic/s/story-title/123456
+  * http://www.mediaminer.org/fanfic/c/story-title/chapter-title/123456/987612
 
 #### www.midnightwhispers.ca
 Example URLs:
@@ -561,7 +564,6 @@ Downloading stories from some fan fiction websites is potentially possible, but 
 * www.academyofbards.org
 * www.shahrazad.net/~sgnovels/
 * www.xenafiction.net
-* quotev.com - Looks like it is it's own story system.  Doesn't give word counts.
 * spanderfiles.com - Again, it's own story system, this time it might just be HTML files with some conventions, but it appears to be consistent.  Very little metadata.
 * www.wolverineandrogue.com/fic/ - FanFicFare already supports www.wolverineandrogue.com/wrfa/, the 'new' version.  Supporting a second, different fanfic system on the same domain name (wolverineandrogue.com) is difficult for FanFicFare.  Between that, the fact it's the 'old' version, and that it lacks most of the metadata FanFicFare usually collects makes this a low priority.
 * chromeandgunmetal.com/chrome - Looks like it is it's own story system.  Very little metadata available, plus already has PRC ebooks for download.
