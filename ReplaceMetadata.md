@@ -132,5 +132,13 @@ replace_metadata:
  category=>Starsky and Hutch=>Starsky &amp; Hutch
 ```
 
+Another wrinkle is that you can split one list item into multiple list entries by using \' in the replacement string.  Example:
+
+```
+replace_metadata:
+ category=>Bitextual=>M/M\,F/M
+```
+
+If category previously contained `['A', 'Bitextual', 'Z']` it now contains `['A', 'M/M', 'F/M', 'Z']`.  (Remember lists will usually be de-duped and alphabetically ordered automatically.)
 
 [regex quick start]: http://www.regular-expressions.info/quickstart.html
