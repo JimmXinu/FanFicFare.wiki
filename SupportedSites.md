@@ -584,7 +584,7 @@ Downloading stories from some fan fiction websites is potentially possible, but 
 * hugosnebula.com/sgxover - 301 stories
 * ericnorthman.net/fanfic - 487 stories
 * bigblock.westwingstories.com - last updated 2005
-* adifferentforest.com - Not there anymore, it looks like.
+* adifferentforest.net - (adifferentforest.com is now a malware site) adifferentforest.net/Fiction does have stories, but it appears to be small (all stories fit on one page) and not very active.
 * ficsite.com - 508 stories - 6 updates in the last month
 * www.digital-quill.org - 342 stories, 3 updates in the last year
 * fanfiction.lucifael.com  - 153 stories, only 1 author.
