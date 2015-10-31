@@ -118,8 +118,7 @@ not have a visible label for description, for example.
 [epub]
 ## metadata ${title}, etc.  Make sure to keep at least one space
 ## at the start of each line and to escape % to %%.
-titlepage_start:
- <?xml version="1.0" encoding="UTF-8"?>
+titlepage_start:<?xml version="1.0" encoding="UTF-8"?>
  <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
  <html xmlns="http://www.w3.org/1999/xhtml">
  <head>
@@ -167,8 +166,7 @@ named.
 ```
 [epub]
 ## metadata
-tocpage_start:
- <?xml version="1.0" encoding="UTF-8"?>
+tocpage_start:<?xml version="1.0" encoding="UTF-8"?>
  <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
  <html xmlns="http://www.w3.org/1999/xhtml">
  <head>
@@ -208,8 +206,7 @@ what metadata you have listed in `logpage_entries` and what's changed.
 ```
 [epub]
 # metadata - only used when creating a new logpage from scratch
-logpage_start:
- <?xml version="1.0" encoding="UTF-8"?>
+logpage_start:<?xml version="1.0" encoding="UTF-8"?>
  <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
  <html xmlns="http://www.w3.org/1999/xhtml">
  <head>
@@ -255,8 +252,7 @@ named.
 ```
 [epub]
 ## ${number}, ${index}("%04d"%${number}), ${chapter}
-chapter_start:
- <?xml version="1.0" encoding="UTF-8"?>
+chapter_start:<?xml version="1.0" encoding="UTF-8"?>
  <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
  <html xmlns="http://www.w3.org/1999/xhtml">
  <head>
@@ -349,8 +345,7 @@ not have a visible label for description, for example.
 ```
 [mobi]
 # metadata ${title}, etc.
-titlepage_start:
- <?xml version="1.0" encoding="UTF-8"?>
+titlepage_start:<?xml version="1.0" encoding="UTF-8"?>
  <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
  <html xmlns="http://www.w3.org/1999/xhtml">
  <head>
@@ -413,8 +408,7 @@ named.
 ```
 [mobi]
 ## ${number}, ${index}("%04d"%${number}), ${chapter}
-chapter_start:
- <?xml version="1.0" encoding="UTF-8"?>
+chapter_start:<?xml version="1.0" encoding="UTF-8"?>
  <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
  <html xmlns="http://www.w3.org/1999/xhtml">
  <head>
@@ -480,8 +474,7 @@ HTML file.
 ```
 [html]
 # metadata
-file_start:
- <?xml version="1.0" encoding="UTF-8"?>
+file_start:<?xml version="1.0" encoding="UTF-8"?>
  <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
  <html xmlns="http://www.w3.org/1999/xhtml">
  <head>
@@ -529,8 +522,7 @@ not have a visible label for description, for example.
 ```
 [html]
 # metadata ${title}, etc.
-titlepage_start:
- <table class="full">
+titlepage_start:<table class="full">
 
 # ${id}, ${label}, ${value}
 titlepage_entry:
