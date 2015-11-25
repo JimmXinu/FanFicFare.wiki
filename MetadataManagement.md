@@ -47,18 +47,18 @@ I don't find AO3's non-warnings and 'Tags To Be Added' tag to be useful.  This r
 
 Normalizing the data a bit so that filtering actually works.
 
-  category=> (- All Media Types|- Fandom|\(Movies\)|\(Movie [0-9]+\)|\(Comics\)|\(TV\))$=>
-  characters=>\(mentions of\) =>
-  characters=> \([Ch]haracter\)=>
-  characters=> ?\((cameo|briefly|if you squint|sort of)\)=>
-  characters=> - Character=>
-  characters=>^Other mentions$=>
+    category=> (- All Media Types|- Fandom|\(Movies\)|\(Movie [0-9]+\)|\(Comics\)|\(TV\))$=>
+    characters=>\(mentions of\) =>
+    characters=> \([Ch]haracter\)=>
+    characters=> ?\((cameo|briefly|if you squint|sort of)\)=>
+    characters=> - Character=>
+    characters=>^Other mentions$=>
 
-  ships=>(.*)[/&](.*) \(?[Ff]riendship(?: only)\)?=>\1 & \2
-  ships=> - Relationship=>
+    ships=>(.*)[/&](.*) \(?[Ff]riendship(?: only)\)?=>\1 & \2
+    ships=> - Relationship=>
 
 No one has ever said 'I'm looking for a story with exactly one OC, but no more!'
-  ships_CHARS,characters=>^OC(s|)$=>Original Character
-  ships_CHARS,characters=>^OFC(s|)$=>Original Female Character
-  ships_CHARS,characters=>^OMC(s|)$=>Original Male Character
-  ships_CHARS,characters=>^Original (.*)Character(\(s\)|s|)$=>Original \1Character
+    ships_CHARS,characters=>^OC(s|)$=>Original Character
+    ships_CHARS,characters=>^OFC(s|)$=>Original Female Character
+    ships_CHARS,characters=>^OMC(s|)$=>Original Male Character
+    ships_CHARS,characters=>^Original (.*)Character(\(s\)|s|)$=>Original \1Character
