@@ -43,7 +43,7 @@ I don't find AO3's non-warnings and 'Tags To Be Added' tag to be useful.  This r
      warnings==Creator Chose Not To Use Archive Warnings
      warnings==No Archive Warnings Apply
 
-### Generic cleanup of qualifiers
+### Generic cleanup
 
 Normalizing the data a bit so that filtering actually works.
 
