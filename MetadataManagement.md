@@ -58,6 +58,7 @@ Normalizing the data a bit so that filtering actually works.
     ships=> - Relationship=>
 
 No one has ever said 'I'm looking for a story with exactly one OC, but no more!'
+
     ships_CHARS,characters=>^OC(s|)$=>Original Character
     ships_CHARS,characters=>^OFC(s|)$=>Original Female Character
     ships_CHARS,characters=>^OMC(s|)$=>Original Male Character
