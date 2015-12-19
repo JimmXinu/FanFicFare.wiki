@@ -64,11 +64,6 @@ Example URLs:
   * http://dark-solace.org/elysian/viewstory.php?sid=1234
   * http://dark-solace.org/elysian/viewstory.php?sid=1234&chapter=2
 
-#### devianthearts.com
-Example URLs:
-  * http://devianthearts.com/viewstory.php?sid=1234
-  * http://devianthearts.com/viewstory.php?sid=1234&chapter=2
-
 #### dramione.org
 Example URLs:
   * http://dramione.org/viewstory.php?sid=1234
@@ -141,13 +136,20 @@ Example URLs:
   * http://finestories.com/s/1234:4010
   * http://finestories.com/library/storyInfo.php?id=1234
 
+#### forum.questionablequesting.com
+Example URLs:
+  * https://forum.questionablequesting.com/threads/some-story-name.123456/
+  * https://forum.questionablequesting.com/posts/123456/
+
 #### forums.spacebattles.com
 Example URLs:
   * https://forums.spacebattles.com/threads/some-story-name.123456/
+  * https://forums.spacebattles.com/posts/123456/
 
 #### forums.sufficientvelocity.com
 Example URLs:
   * https://forums.sufficientvelocity.com/threads/some-story-name.123456/
+  * https://forums.sufficientvelocity.com/posts/123456/
 
 #### grangerenchanted.com
 Example URLs:
@@ -195,6 +197,12 @@ Example URLs:
 Example URLs:
   * http://lumos.sycophanthex.com/viewstory.php?sid=1234
 
+#### mcstories.com
+Example URLs:
+  * http://mcstories.com/StoryTitle
+  * http://mcstories.com/StoryTitle/index.html
+  * http://mcstories.com/StoryTitle/StoryTitle1.html
+
 #### merlinfic.dtwins.co.uk
 Example URLs:
   * http://merlinfic.dtwins.co.uk/viewstory.php?sid=1234
@@ -216,10 +224,9 @@ Example URLs:
   * http://nha.magical-worlds.us/viewstory.php?sid=1234
   * http://nha.magical-worlds.us/viewstory.php?sid=1234&chapter=2
 
-#### ninelives.dark-solace.org
+#### ninelivesarchive.com
 Example URLs:
-  * http://ninelives.dark-solace.org/viewstory.php?sid=1234
-  * http://ninelives.dark-solace.org/viewstory.php?sid=1234&chapter=2
+  * http://ninelivesarchive.com/viewstory.php?sid=1234
 
 #### nocturnal-light.net
 Example URLs:
@@ -246,10 +253,6 @@ Example URLs:
 #### pretendercentre.com
 Example URLs:
   * http://pretendercentre.com/missingpieces/viewstory.php?sid=1234
-
-#### questionablequesting.com
-Example URLs:
-  * https://questionablequesting.com/threads/some-story-name.123456/
 
 #### quotev.com
 Example URLs:
@@ -313,10 +316,6 @@ Example URLs:
 Example URLs:
   * http://themasque.net/wiktt/efiction/viewstory.php?sid=1234
   * http://themasque.net/efiction/viewstory.php?sid=1234
-
-#### thequidditchpitch.org
-Example URLs:
-  * http://thequidditchpitch.org/viewstory.php?sid=1234
 
 #### tokra.fandomnet.com
 Example URLs:
@@ -418,8 +417,8 @@ Example URLs:
 
 #### www.mediaminer.org
 Example URLs:
-  * http://www.mediaminer.org/fanfic/s/story-title/123456
-  * http://www.mediaminer.org/fanfic/c/story-title/chapter-title/123456/987612
+  * http://www.mediaminer.org/fanfic/s/category-name/story-title/123456
+  * http://www.mediaminer.org/fanfic/c/category-name/story-title/123456/987612
 
 #### www.midnightwhispers.ca
 Example URLs:
@@ -430,9 +429,9 @@ Example URLs:
   * http://www.ncisfiction.net/story.php?stid=01234
   * http://www.ncisfiction.net/chapters.php?stid=1234
 
-#### www.nickandgreg.net
+#### www.nickngreg.nl
 Example URLs:
-  * http://www.nickandgreg.net/desert_archive/viewstory.php?sid=1234
+  * http://www.nickngreg.nl/desert_archive/viewstory.php?sid=1234
 
 #### www.phoenixsong.net
 Example URLs:
