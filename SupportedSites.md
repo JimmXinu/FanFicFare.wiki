@@ -570,7 +570,6 @@ Downloading stories from some fan fiction websites is potentially possible, but 
 * sofurry.com - It's own story system, which is only part of a larger site with many kinds of content.
 * trickyraven.ning.com - Site wants more personal info than seems reasonable.
 * avia.silverbloom.net/mirror - An eFiction variant, but minimal metadata.  Doesn't work with eFiction Base.
-* mcstories.com - It's own story system.
 * bigclosetr.us/topshelf - It's own story system.
 * wolfpub.org - It's own story system.
 
