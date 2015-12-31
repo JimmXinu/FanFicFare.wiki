@@ -550,6 +550,7 @@ http://archiveofourown.org/collections/hasa"
 * www.fanfic-fr.net - A large (36,963 stories) and apparently active site, but completely it's own system.  And in French.
 * www.rockfic.com - Fanfic about rock bands.  4.5k stories, appears active.  Appears to be eFiction, but uses odd URLs.
 * sebklaine.net
+* firefly.populli.org
 
 #### Possible, but more difficult than usual
 (IE, Nobody's volunteered yet.)
