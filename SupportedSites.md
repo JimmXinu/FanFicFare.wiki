@@ -604,7 +604,7 @@ To make ebooks of LiveJournal stories, take a look at web->ebook tools such as S
 
 Another suggestion from a user is [Readability.com](http://readability.com/).  See the last part of [this post](http://www.mobileread.com/forums/showthread.php?p=2267145#post2267145) in the FanFicFare PI forum for details.
 
-#### Other Sites Never Likely to be Supported
+#### Other Sites Not Likely to be Supported
 * gayauthors.org - Site admins requested that we remove support.
 * www.eyrie-productions.com - just a web site, not a story system, of text files, not html.
 * www.dwiggie.com - doesn't have any chapter lists--would require loading all chapters every time and that breaks the adapter paradigm.
@@ -628,6 +628,7 @@ Another suggestion from a user is [Readability.com](http://readability.com/).  S
 * fluky.gossamer.org (and other mirror domains) - web site of text files, not html.  Plus it's own FAQs says it's closed to updates.
 * ephemeralfic.org - web site of text files, not html.  Archive of a mail list.
 * theheartofcamelot.com/forumdisplay.php?fid=189 - Forum
+* royalroadl.com - Forum based
 
 [user group]: https://groups.google.com/forum/#!forum/fanfic-downloader
 
