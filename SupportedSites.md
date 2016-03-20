@@ -45,6 +45,10 @@ Example URLs:
 Example URLs:
   * http://bloodties-fans.com/fiction/viewstory.php?sid=1234
 
+#### buffygiles.velocitygrass.com
+Example URLs:
+  * http://buffygiles.velocitygrass.com/efiction/viewstory.php?sid=1234
+
 #### buffynfaith.net
 Example URLs:
   * http://buffynfaith.net/fanfictions/index.php?act=vie&id=1234
@@ -96,9 +100,14 @@ Example URLs:
 Example URLs:
   * http://fanfiction.csodaidok.hu/viewstory.php?sid=1234
 
+#### fanfiction.lucifael.com
+Example URLs:
+  * http://fanfiction.lucifael.com/viewstory.php?sid=1234
+
 #### fanfiction.mugglenet.com
 Example URLs:
   * http://fanfiction.mugglenet.com/viewstory.php?sid=1234
+  * http://fanfiction.mugglenet.com/viewstory.php?sid=1234&chapter=2
 
 #### fanfiction.portkey.org
 Example URLs:
@@ -134,7 +143,6 @@ Example URLs:
 Example URLs:
   * http://finestories.com/s/1234
   * http://finestories.com/s/1234:4010
-  * http://finestories.com/library/storyInfo.php?id=1234
 
 #### forum.questionablequesting.com
 Example URLs:
@@ -270,12 +278,6 @@ Example URLs:
 Example URLs:
   * http://scarhead.net/viewstory.php?sid=1234
 
-#### sg1-heliopolis.com
-Example URLs:
-  * http://sg1-heliopolis.com/archive/viewstory.php?sid=1234
-  * http://sg1-heliopolis.com/adult/viewstory.php?sid=1234
-  * http://sg1-heliopolis.com/atlantis/viewstory.php?sid=1234
-
 #### sheppardweir.com
 Example URLs:
   * http://sheppardweir.com/fanfics/viewstory.php?sid=1234
@@ -338,6 +340,14 @@ Example URLs:
 #### www.adastrafanfic.com
 Example URLs:
   * http://www.adastrafanfic.com/viewstory.php?sid=1234
+
+#### www.andromeda-web.com
+Example URLs:
+  * http://www.andromeda-web.com/fiction/viewstory.php?sid=1234
+
+#### www.artemis-fowl.com
+Example URLs:
+  * http://www.artemis-fowl.com/fanfiction/viewstory.php?sid=1234
 
 #### www.destinysgateway.com
 Example URLs:
@@ -424,6 +434,11 @@ Example URLs:
 Example URLs:
   * http://www.midnightwhispers.ca/viewstory.php?sid=1234
 
+#### www.naiceanilme.net
+Example URLs:
+  * http://www.naiceanilme.net/viewstory.php?sid=1234
+  * http://www.naiceanilme.net/viewstory.php?sid=1234&chapter=2
+
 #### www.ncisfiction.net
 Example URLs:
   * http://www.ncisfiction.net/story.php?stid=01234
@@ -486,6 +501,11 @@ Example URLs:
 #### www.thepetulantpoetess.com
 Example URLs:
   * http://www.thepetulantpoetess.com/viewstory.php?sid=1234
+
+#### www.therabidreader.com
+Example URLs:
+  * http://www.therabidreader.com/viewstory.php?sid=1234
+  * http://www.therabidreader.com/viewstory.php?sid=1234&chapter=2
 
 #### www.tthfanfic.org
 Example URLs:
