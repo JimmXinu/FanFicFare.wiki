@@ -592,6 +592,7 @@ Downloading stories from some fan fiction websites is potentially possible, but 
 * avia.silverbloom.net/mirror - An eFiction variant, but minimal metadata.  Doesn't work with eFiction Base.
 * bigclosetr.us/topshelf - It's own story system.
 * wolfpub.org - It's own story system.
+* www.bdsmlibrary.com - It's own story system.
 
 #### Insufficient interest/updates
 * mvsfiction.com - 8 stories
