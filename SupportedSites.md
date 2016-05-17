@@ -12,6 +12,7 @@ or the [MobileRead forum for the calibre plugin][plugin forum].
 For other questions, see [Frequently Asked Questions (FAQs)][FAQs].
 
 ## Supported sites
+
 #### archive.skyehawke.com
 Example URLs:
   * http://archive.skyehawke.com/story.php?no=1234
@@ -32,11 +33,6 @@ Example URLs:
 Example URLs:
   * http://asr3.slashzone.org/archive/viewstory.php?sid=1234
 
-#### bdsm-geschichten.net
-Example URLs:
-  * http://www.bdsm-geschichten.net/title-of-story-1
-  * http://bdsm-geschichten.net/title-of-story-1
-
 #### bloodshedverse.com
 Example URLs:
   * http://bloodshedverse.com/stories.php?go=read&no=1234
@@ -48,12 +44,6 @@ Example URLs:
 #### buffygiles.velocitygrass.com
 Example URLs:
   * http://buffygiles.velocitygrass.com/efiction/viewstory.php?sid=1234
-
-#### buffynfaith.net
-Example URLs:
-  * http://buffynfaith.net/fanfictions/index.php?act=vie&id=1234
-  * http://buffynfaith.net/fanfictions/index.php?act=ovr&id=1234
-  * http://buffynfaith.net/fanfictions/index.php?act=vie&id=1234&ch=2
 
 #### chaos.sycophanthex.com
 Example URLs:
@@ -159,11 +149,6 @@ Example URLs:
   * https://forums.sufficientvelocity.com/threads/some-story-name.123456/
   * https://forums.sufficientvelocity.com/posts/123456/
 
-#### grangerenchanted.com
-Example URLs:
-  * http://grangerenchanted.com/enchant/viewstory.php?sid=1234
-  * http://malfoymanor.grangerenchanted.com/themanor/viewstory.php?sid=1234
-
 #### hlfiction.net
 Example URLs:
   * http://hlfiction.net/viewstory.php?sid=1234
@@ -223,6 +208,11 @@ Example URLs:
 Example URLs:
   * http://ncisfic.com/viewstory.php?storyid=1234
 
+#### ncisfiction.net
+Example URLs:
+  * http://ncisfiction.net/viewstory.php?sid=1234
+  * http://ncisfiction.net/viewstory.php?sid=1234&chapter=2
+
 #### nfacommunity.com
 Example URLs:
   * http://nfacommunity.com/viewstory.php?sid=1234
@@ -274,10 +264,6 @@ Example URLs:
 Example URLs:
   * http://samdean.archive.nu/viewstory.php?sid=1234
 
-#### scarhead.net
-Example URLs:
-  * http://scarhead.net/viewstory.php?sid=1234
-
 #### sheppardweir.com
 Example URLs:
   * http://sheppardweir.com/fanfics/viewstory.php?sid=1234
@@ -318,10 +304,6 @@ Example URLs:
 Example URLs:
   * http://themasque.net/wiktt/efiction/viewstory.php?sid=1234
   * http://themasque.net/efiction/viewstory.php?sid=1234
-
-#### tokra.fandomnet.com
-Example URLs:
-  * http://tokra.fandomnet.com/viewstory.php?sid=1234
 
 #### tolkienfanfiction.com
 Example URLs:
@@ -381,8 +363,8 @@ Example URLs:
 
 #### www.ficbook.net
 Example URLs:
-  * http://www.ficbook.net/readfic/12345
-  * http://www.ficbook.net/readfic/93626/246417#part_content
+  * https://www.ficbook.net/readfic/12345
+  * https://www.ficbook.net/readfic/93626/246417#part_content
 
 #### www.fictionalley.org
 Example URLs:
@@ -439,15 +421,6 @@ Example URLs:
   * http://www.naiceanilme.net/viewstory.php?sid=1234
   * http://www.naiceanilme.net/viewstory.php?sid=1234&chapter=2
 
-#### www.ncisfiction.net
-Example URLs:
-  * http://www.ncisfiction.net/story.php?stid=01234
-  * http://www.ncisfiction.net/chapters.php?stid=1234
-
-#### www.nickngreg.nl
-Example URLs:
-  * http://www.nickngreg.nl/desert_archive/viewstory.php?sid=1234
-
 #### www.phoenixsong.net
 Example URLs:
   * http://www.phoenixsong.net/fanfiction/story/1234/
@@ -502,11 +475,6 @@ Example URLs:
 Example URLs:
   * http://www.thepetulantpoetess.com/viewstory.php?sid=1234
 
-#### www.therabidreader.com
-Example URLs:
-  * http://www.therabidreader.com/viewstory.php?sid=1234
-  * http://www.therabidreader.com/viewstory.php?sid=1234&chapter=2
-
 #### www.tthfanfic.org
 Example URLs:
   * http://www.tthfanfic.org/Story-1234
@@ -541,7 +509,6 @@ Example URLs:
 #### www.wraithbait.com
 Example URLs:
   * http://www.wraithbait.com/viewstory.php?sid=1234
-
 ## Sites removed
 ...due to their disappearance or closing
 
@@ -552,17 +519,25 @@ Example URLs:
 
 Removed April 2015:
 
-* netraptor.org - "(Down indefinitely due to hack. Visit fanfiction.net!)"
-* stargate-atlantis.org - Domain name parked
-* checkmated.com - Domain name parked
-* dotmoon.net - Removed April 2015, switched to static only, index not built after 2
-month--no way to find stories if you don't already have the URL, and
-no new updates if you do have the URL.
+* netraptor.org
+* stargate-atlantis.org
+* checkmated.com
+* dotmoon.net
 * henneth-annun.net - "The new home of HASA is now available:
 http://archiveofourown.org/collections/hasa"
-* simplyundeniable.com - No connection
-* twilighted.net - all pages, including root show only "404 NotFound"
-* wizardtales.net - No connection
+* simplyundeniable.com
+* twilighted.net
+* wizardtales.net
+
+Removed May 2016:
+
+* bdsm-geschichten.net
+* scarhead.net
+* www.therabidreader.com
+* grangerenchanted.com
+* www.nickngreg.nl
+* tokra.fandomnet.com
+* buffynfaith.net
 
 ## Sites under consideration
 
