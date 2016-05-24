@@ -13,9 +13,6 @@ be shutdown and all projects would have to move to other hosting.
 If we were going to have to move anyway, that seemed a good time to
 also change the name to something a bit more unique.
 
-At the time of this writing (April 2015), FanFicFare is still some
-+90% identical to FanFictionDownLoader.  
-
 #### What is FanFicFare supposted to mean?
 
 'FanFic' is obvious.  While FanFicFare does support a few sites that
@@ -760,7 +757,7 @@ particularly those not interested in Calibre specifics.
 
 #### Where is the online Web Service version of FanFicFare?
 
-http://fanfictiondownloader.appspot.com.
+http://fanficfare.appspot.com.
 
 #### Which fan fiction websites are supported by FanFicFare?
 
