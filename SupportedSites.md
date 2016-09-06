@@ -94,6 +94,11 @@ Example URLs:
 Example URLs:
   * http://fanfiction.lucifael.com/viewstory.php?sid=1234
 
+#### fanfiction.lucifael.com
+Example URLs:
+  * http://fanfiction.lucifael.com/viewstory.php?sid=1234
+  * http://fanfiction.lucifael.com/viewstory.php?sid=1234&chapter=2
+
 #### fanfiction.mugglenet.com
 Example URLs:
   * http://fanfiction.mugglenet.com/viewstory.php?sid=1234
@@ -149,6 +154,11 @@ Example URLs:
   * https://forums.sufficientvelocity.com/threads/some-story-name.123456/
   * https://forums.sufficientvelocity.com/posts/123456/
 
+#### harem.lucifael.com
+Example URLs:
+  * http://harem.lucifael.com/viewstory.php?sid=1234
+  * http://harem.lucifael.com/viewstory.php?sid=1234&chapter=2
+
 #### hlfiction.net
 Example URLs:
   * http://hlfiction.net/viewstory.php?sid=1234
@@ -199,6 +209,10 @@ Example URLs:
 #### merlinfic.dtwins.co.uk
 Example URLs:
   * http://merlinfic.dtwins.co.uk/viewstory.php?sid=1234
+
+#### mujaji.net
+Example URLs:
+  * http://mujaji.net/repository/viewstory.php?sid=1234
 
 #### national-library.net
 Example URLs:
@@ -323,6 +337,31 @@ Example URLs:
 Example URLs:
   * http://www.adastrafanfic.com/viewstory.php?sid=1234
 
+#### www.adult-fanfiction.org
+Example URLs:
+  * http://anime.adult-fanfiction.org/story.php?no=123456789
+  * http://anime2.adult-fanfiction.org/story.php?no=123456789
+  * http://bleach.adult-fanfiction.org/story.php?no=123456789
+  * http://books.adult-fanfiction.org/story.php?no=123456789
+  * http://buffy.adult-fanfiction.org/story.php?no=123456789
+  * http://cartoon.adult-fanfiction.org/story.php?no=123456789
+  * http://celeb.adult-fanfiction.org/story.php?no=123456789
+  * http://comics.adult-fanfiction.org/story.php?no=123456789
+  * http://ff.adult-fanfiction.org/story.php?no=123456789
+  * http://games.adult-fanfiction.org/story.php?no=123456789
+  * http://hp.adult-fanfiction.org/story.php?no=123456789
+  * http://inu.adult-fanfiction.org/story.php?no=123456789
+  * http://lotr.adult-fanfiction.org/story.php?no=123456789
+  * http://manga.adult-fanfiction.org/story.php?no=123456789
+  * http://movies.adult-fanfiction.org/story.php?no=123456789
+  * http://naruto.adult-fanfiction.org/story.php?no=123456789
+  * http://ne.adult-fanfiction.org/story.php?no=123456789
+  * http://original.adult-fanfiction.org/story.php?no=123456789
+  * http://tv.adult-fanfiction.org/story.php?no=123456789
+  * http://xmen.adult-fanfiction.org/story.php?no=123456789
+  * http://ygo.adult-fanfiction.org/story.php?no=123456789
+  * http://yuyu.adult-fanfiction.org/story.php?no=123456789
+
 #### www.andromeda-web.com
 Example URLs:
   * http://www.andromeda-web.com/fiction/viewstory.php?sid=1234
@@ -330,6 +369,10 @@ Example URLs:
 #### www.artemis-fowl.com
 Example URLs:
   * http://www.artemis-fowl.com/fanfiction/viewstory.php?sid=1234
+
+#### www.deepinmysoul.net
+Example URLs:
+  * http://www.deepinmysoul.net/fiction/viewstory.php?sid=1234
 
 #### www.destinysgateway.com
 Example URLs:
@@ -509,6 +552,7 @@ Example URLs:
 #### www.wraithbait.com
 Example URLs:
   * http://www.wraithbait.com/viewstory.php?sid=1234
+
 ## Sites removed
 ...due to their disappearance or closing
 
@@ -568,6 +612,7 @@ Downloading stories from some fan fiction websites is potentially possible, but 
 * bigclosetr.us/topshelf - It's own story system.
 * wolfpub.org - It's own story system.
 * www.bdsmlibrary.com - It's own story system.
+* www.t-s-s-a.com - It's own story system, minimal metadata, no author pages.
 
 #### Insufficient interest/updates
 * mvsfiction.com - 8 stories
@@ -587,10 +632,6 @@ Downloading stories from some fan fiction websites is potentially possible, but 
 * hermione.magical-worlds.us - 44 stories since 2009
 
 ## Sites not supported
-
-#### adultfanfiction.net / adult-fanfiction.org
-
-None of the current developers are interested in writing code to support it because of the ominous legal warnings and requirements to access the site
 
 #### LiveJournal
 
