@@ -78,3 +78,7 @@ Run `fanficfare -h` from command-line.
 [http://fanficfare.appspot.com]: http://fanficfare.appspot.com
 
 [code.google project]: https://code.google.com/p/fanficdownloader/
+
+### AutomatedFanfic for FanFicFare CLI
+
+[MrTyton](https://github.com/MrTyton) has created a program called [AutomatedFanfic](https://github.com/MrTyton/AutomatedFanfic) to integrate FanFicFare CLI with Calibre's CLI to perform automated fanfiction updates.
