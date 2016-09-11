@@ -141,8 +141,8 @@ The Web service doesn't include images.
 
 The Calibre plugin includes an image processing library.
 
-However, the CLI can only do image processing if the PIL image
-processing package is installed.
+However, the CLI can only do image processing if the PIL or [Pillow](https://python-pillow.org/) image
+processing packages are installed.
 
 You can also explicitly disable all image processing by adding
 `no_image_processing:true` to your `personal.ini`.
