@@ -122,6 +122,10 @@ Example URLs:
   * http://fhsarchive.com/autoarchive/viewstory.php?sid=1234
   * http://fhsarchive.com/autoarchive/viewstory.php?sid=1234&chapter=2
 
+#### fictionhunt.com
+Example URLs:
+  * http://fictionhunt.com/read/1234/1
+
 #### fictionmania.tv
 Example URLs:
   * http://fictionmania.tv/stories/readtextstory.html?storyID=1234
@@ -659,7 +663,6 @@ Another suggestion from a user is [Readability.com](http://readability.com/).  S
 * www.asstr.org/~Kristen/ - Site is back, but my spot checks found only text files.  FanFicFare isn't equipped to deal with text input, only HTML.
 * dracobigbang.accio.nu - Very small and not an eFiction site.
 * perusingtheshelves.com - a forum site, not a story hosting system.  No metadata and no good way to tell the difference between story/chapter posts and comments.
-* fictionhunt.com - No description is given of the site at all, but it appears to only contain stories copied from fanfiction.net.  Whether that's with permission or not isn't mentioned.  I'm not sure what to make of this one.
 * www.852prospect.org/archive/ - Migrated to AO3, see http://archiveofourown.org/collections/852_prospect_archive
 * www.masterapprentice.org/html/archive.html - Migrated to AO3, see http://archiveofourown.org/collections/Master_Apprentice_Archive
 * fluky.gossamer.org (and other mirror domains) - web site of text files, not html.  Plus it's own FAQs says it's closed to updates.
