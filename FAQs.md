@@ -1,5 +1,17 @@
 # FanFicFare FAQs
 
+#### I'm having SSL certificate errors--help?
+
+SSL is becoming more and more common.  But SSL certificates don't last 
+forever.  Lately, we've seen several users and more than one site 
+that started getting errors, presumably after an SSL certificate was
+expired, renewed, or replaced.  
+
+So far, most of those users have been on Windows and the problem has
+been corrected by simply visiting the site giving problems using the
+Microsoft browser (IE or Edge) on your computer.  That seems to automatically
+update the operating system's certificate store and make things work again.
+
 #### Why rename the project?  What was wrong with FanFictionDownLoader(FFDL)?
 
 This project was first called [fanficdownloader][code.google project]
