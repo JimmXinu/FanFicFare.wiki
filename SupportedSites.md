@@ -617,6 +617,7 @@ Downloading stories from some fan fiction websites is potentially possible, but 
 * wolfpub.org - It's own story system.
 * www.bdsmlibrary.com - It's own story system.
 * www.t-s-s-a.com - It's own story system, minimal metadata, no author pages.
+* lotrgfic.com - An eFiction variant, but minimal metadata.  Doesn't work with eFiction Base.
 
 #### Insufficient interest/updates
 * mvsfiction.com - 8 stories
