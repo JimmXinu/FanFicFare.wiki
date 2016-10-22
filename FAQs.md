@@ -260,13 +260,14 @@ changes.
 
 If you _do_ plan to update an EPUB again using FanFicFare, you should
 use a tool that doesn't change the file layout inside the EPUB.
-Updating an EPUB use the chapter texts from your edited EPUB, but the
-title page, TOC, etc will be regenerated.
+Updating an EPUB use the previous chapter texts from your edited EPUB, 
+but the title page, TOC, etc will be regenerated.
 
-Calibre's Edit Book feature seems to go a good job on individual story
-books, but the way FanFicFare creates Anthology books confuses it.  It
-appears to save Anthology EPUBs correctly, but it shows the file names
-strangely while editing.
+Calibre's Edit Book feature does a good job, but the way FanFicFare creates 
+Anthology books (using EpubMerge) can be confusing because it creates directory 
+structured EPUBs.  To see the full path file names in Edit Book, go into Edit 
+Book's Preferences, Main Window, and enable 'Show full file paths in the Files 
+Browser'.
 
 [Sigil] is still reported to have problems with Anthology EPUBs.  See
 [Why can't I use Sigil to edit Anthology
