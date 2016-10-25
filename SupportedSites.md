@@ -494,6 +494,11 @@ Example URLs:
   * http://www.restrictedsection.org/story.php?story=1234
   * http://www.restrictedsection.org/file.php?file=1234
 
+#### www.royalroadl.com
+Example URLs:
+  * http://royalroadl.com/fiction/1234
+  * https://www.royalroadl.com/fiction/1234
+
 #### www.scarvesandcoffee.net
 Example URLs:
   * http://www.scarvesandcoffee.net/viewstory.php?sid=1234
@@ -669,7 +674,6 @@ Another suggestion from a user is [Readability.com](http://readability.com/).  S
 * fluky.gossamer.org (and other mirror domains) - web site of text files, not html.  Plus it's own FAQs says it's closed to updates.
 * ephemeralfic.org - web site of text files, not html.  Archive of a mail list.
 * theheartofcamelot.com/forumdisplay.php?fid=189 - Forum
-* royalroadl.com - Forum based
 
 [user group]: https://groups.google.com/forum/#!forum/fanfic-downloader
 
