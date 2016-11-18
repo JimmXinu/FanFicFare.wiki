@@ -49,6 +49,10 @@ Example URLs:
 Example URLs:
   * http://chaos.sycophanthex.com/viewstory.php?sid=1234
 
+#### chosentwofanfic.com
+Example URLs:
+  * http://chosentwofanfic.com/viewstory.php?sid=1234
+
 #### csi-forensics.com
 Example URLs:
   * http://csi-forensics.com/viewstory.php?sid=1234
@@ -89,10 +93,6 @@ Example URLs:
 #### fanfiction.csodaidok.hu
 Example URLs:
   * http://fanfiction.csodaidok.hu/viewstory.php?sid=1234
-
-#### fanfiction.lucifael.com
-Example URLs:
-  * http://fanfiction.lucifael.com/viewstory.php?sid=1234
 
 #### fanfiction.lucifael.com
 Example URLs:
@@ -274,6 +274,10 @@ Example URLs:
 Example URLs:
   * http://www.quotev.com/story/1234
 
+#### royalroadl.com
+Example URLs:
+  * https://royalroadl.com/fiction/3056
+
 #### samandjack.net
 Example URLs:
   * http://samandjack.net/fanfics/viewstory.php?sid=1234
@@ -374,6 +378,14 @@ Example URLs:
 Example URLs:
   * http://www.artemis-fowl.com/fanfiction/viewstory.php?sid=1234
 
+#### www.asexstories.com
+Example URLs:
+  * http://www.asexstories.com/StoryTitle/
+
+#### www.bdsmlibrary.com
+Example URLs:
+  * http://www.bdsmlibrary.com/stories/story.php?storyid=1234
+
 #### www.deepinmysoul.net
 Example URLs:
   * http://www.deepinmysoul.net/fiction/viewstory.php?sid=1234
@@ -412,6 +424,10 @@ Example URLs:
 Example URLs:
   * https://www.ficbook.net/readfic/12345
   * https://www.ficbook.net/readfic/93626/246417#part_content
+
+#### www.ficsite.com
+Example URLs:
+  * http://www.ficsite.com/viewstory.php?sid=1234
 
 #### www.fictionalley.org
 Example URLs:
@@ -493,11 +509,6 @@ Example URLs:
 Example URLs:
   * http://www.restrictedsection.org/story.php?story=1234
   * http://www.restrictedsection.org/file.php?file=1234
-
-#### www.royalroadl.com
-Example URLs:
-  * http://royalroadl.com/fiction/1234
-  * https://www.royalroadl.com/fiction/1234
 
 #### www.scarvesandcoffee.net
 Example URLs:
