@@ -4,8 +4,7 @@ FanFicFare is a tool for downloading fanfiction and original
 stories from various sites into ebook form.
 
 FanFicFare is the rename and move of the FanFictionDownLoader (AKA
-FFDL, AKA fanficdownloader) project previously hosted as a
-[code.google project].
+FFDL, AKA fanficdownloader) project.
 
 ## Main Features of FanFicFare
 
