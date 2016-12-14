@@ -90,10 +90,6 @@ Example URLs:
 Example URLs:
   * http://fanfiction-junkies.de/efiction/viewstory.php?sid=1234
 
-#### fanfiction.csodaidok.hu
-Example URLs:
-  * http://fanfiction.csodaidok.hu/viewstory.php?sid=1234
-
 #### fanfiction.lucifael.com
 Example URLs:
   * http://fanfiction.lucifael.com/viewstory.php?sid=1234
@@ -157,6 +153,11 @@ Example URLs:
 Example URLs:
   * https://forums.sufficientvelocity.com/threads/some-story-name.123456/
   * https://forums.sufficientvelocity.com/posts/123456/
+
+#### gluttonyfiction.com
+Example URLs:
+  * http://gluttonyfiction.com/viewstory.php?sid=1234
+  * http://gluttonyfiction.com/viewstory.php?sid=1234&chapter=2
 
 #### harem.lucifael.com
 Example URLs:
@@ -341,6 +342,10 @@ Example URLs:
 Example URLs:
   * http://voracity2.e-fic.com/viewstory.php?sid=1234
 
+#### writing.whimsicalwanderings.net
+Example URLs:
+  * http://writing.whimsicalwanderings.net/viewstory.php?sid=1234
+
 #### www.adastrafanfic.com
 Example URLs:
   * http://www.adastrafanfic.com/viewstory.php?sid=1234
@@ -373,6 +378,10 @@ Example URLs:
 #### www.andromeda-web.com
 Example URLs:
   * http://www.andromeda-web.com/fiction/viewstory.php?sid=1234
+
+#### www.area52hkh.net
+Example URLs:
+  * http://www.area52hkh.net/[folder]/[author]/[story].php
 
 #### www.artemis-fowl.com
 Example URLs:
@@ -448,6 +457,11 @@ Example URLs:
   * http://www.fimfiction.com/story/1234/1/
   * http://mobile.fimfiction.net/story/1234/1/story-title-here/chapter-title-here
 
+#### www.giantessworld.net
+Example URLs:
+  * http://www.giantessworld.net/viewstory.php?sid=1234
+  * http://www.giantessworld.net/viewstory.php?sid=1234&chapter=2
+
 #### www.harrypotterfanfiction.com
 Example URLs:
   * http://www.harrypotterfanfiction.com/viewstory.php?psid=1234
@@ -464,6 +478,15 @@ Example URLs:
 Example URLs:
   * http://www.libraryofmoria.com/a/viewstory.php?sid=1234
   * http://www.libraryofmoria.com/a/viewstory.php?sid=1234&chapter=2
+
+#### www.looselugs.com
+Example URLs:
+  * http://www.looselugs.com/viewstory.php?sid=1234
+  * http://www.looselugs.com/viewstory.php?sid=1234&chapter=2
+
+#### www.lotrgfic.com
+Example URLs:
+  * http://www.lotrgfic.com/viewstory.php?sid=1234
 
 #### www.masseffect2.in
 Example URLs:
@@ -530,6 +553,10 @@ Example URLs:
 Example URLs:
   * http://www.storiesofarda.com/chapterlistview.asp?SID=1234
 
+#### www.sugarquill.net
+Example URLs:
+  * http://www.sugarquill.net/read.php?storyid=1234
+
 #### www.thealphagate.com
 Example URLs:
   * http://www.thealphagate.com/viewstory.php?sid=1234
@@ -537,6 +564,10 @@ Example URLs:
 #### www.thepetulantpoetess.com
 Example URLs:
   * http://www.thepetulantpoetess.com/viewstory.php?sid=1234
+
+#### www.tomparisdorm.com
+Example URLs:
+  * http://www.tomparisdorm.com/viewstory.php?sid=1234
 
 #### www.tthfanfic.org
 Example URLs:
@@ -556,6 +587,11 @@ Example URLs:
 #### www.twilighted.net
 Example URLs:
   * http://www.twilighted.net/viewstory.php?sid=1234
+
+#### www.valentchamber.com
+Example URLs:
+  * http://www.valentchamber.com/viewstory.php?sid=1234
+  * http://www.valentchamber.com/viewstory.php?sid=1234&chapter=2
 
 #### www.walkingtheplank.org
 Example URLs:
@@ -603,6 +639,10 @@ Removed May 2016:
 * tokra.fandomnet.com
 * buffynfaith.net
 
+Removed Dec 2016:
+
+fanfiction.csodaidok.hu (It's been broken for a while and it's a difficult site in Hungarian language, which none of current devs can read.)
+
 ## Sites under consideration
 
 * asianfanfics.com - a large (261,384 stories?!) and active site.  But completely it's own system.
@@ -616,7 +656,6 @@ Removed May 2016:
 
 Downloading stories from some fan fiction websites is potentially possible, but very difficult. Generally, the problem is picking the story out of the rest of the text. Some sites are just too complex - complex layout, embedded comments from readers, etc.
 
-* www.area52hkh.net
 * www.thecircuitarchive.com
 * www.seventh-dimension.org
 * www.ateamfanfic.org
@@ -633,11 +672,9 @@ Downloading stories from some fan fiction websites is potentially possible, but 
 * wolfpub.org - It's own story system.
 * www.bdsmlibrary.com - It's own story system.
 * www.t-s-s-a.com - It's own story system, minimal metadata, no author pages.
-* lotrgfic.com - An eFiction variant, but minimal metadata.  Doesn't work with eFiction Base.
 
 #### Insufficient interest/updates
 * mvsfiction.com - 8 stories
-* sugarquill.net - last update Nov 2008
 * fanficauthors.net - (small, and has ebooks)
 * priscellie.com - 312 stories - 2 updates in the last month
 * labyrinth.retrogression.org - 99 stories
