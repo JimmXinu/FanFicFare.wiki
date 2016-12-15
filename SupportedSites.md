@@ -641,7 +641,7 @@ Removed May 2016:
 
 Removed Dec 2016:
 
-fanfiction.csodaidok.hu (It's been broken for a while and it's a difficult site in Hungarian language, which none of current devs can read.)
+* fanfiction.csodaidok.hu (It's been broken for a while and it's a difficult site in Hungarian language, which none of current devs can read.)
 
 ## Sites under consideration
 
