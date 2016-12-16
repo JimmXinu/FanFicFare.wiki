@@ -650,6 +650,10 @@ Removed Dec 2016:
 * www.rockfic.com - Fanfic about rock bands.  4.5k stories, appears active.  Appears to be eFiction, but uses odd URLs.
 * sebklaine.net
 * firefly.populli.org
+* www.faramirfiction.com
+* www.ultimatehpfanfiction.com
+* unknowableroom.org
+* www.nickandgreg.net/desert_archive/index.php
 
 #### Possible, but more difficult than usual
 (IE, Nobody's volunteered yet.)
@@ -657,37 +661,27 @@ Removed Dec 2016:
 Downloading stories from some fan fiction websites is potentially possible, but very difficult. Generally, the problem is picking the story out of the rest of the text. Some sites are just too complex - complex layout, embedded comments from readers, etc.
 
 * www.thecircuitarchive.com
-* www.seventh-dimension.org
 * www.ateamfanfic.org
 * www.academyofbards.org
-* www.shahrazad.net/~sgnovels/
 * www.xenafiction.net
 * spanderfiles.com - Again, it's own story system, this time it might just be HTML files with some conventions, but it appears to be consistent.  Very little metadata.
 * www.wolverineandrogue.com/fic/ - FanFicFare already supports www.wolverineandrogue.com/wrfa/, the 'new' version.  Supporting a second, different fanfic system on the same domain name (wolverineandrogue.com) is difficult for FanFicFare.  Between that, the fact it's the 'old' version, and that it lacks most of the metadata FanFicFare usually collects makes this a low priority.
 * chromeandgunmetal.com/chrome - Looks like it is it's own story system.  Very little metadata available, plus already has PRC ebooks for download.
 * sofurry.com - It's own story system, which is only part of a larger site with many kinds of content.
-* trickyraven.ning.com - Site wants more personal info than seems reasonable.
-* avia.silverbloom.net/mirror - An eFiction variant, but minimal metadata.  Doesn't work with eFiction Base.
 * bigclosetr.us/topshelf - It's own story system.
 * wolfpub.org - It's own story system.
-* www.bdsmlibrary.com - It's own story system.
 * www.t-s-s-a.com - It's own story system, minimal metadata, no author pages.
 
 #### Insufficient interest/updates
 * mvsfiction.com - 8 stories
 * fanficauthors.net - (small, and has ebooks)
-* priscellie.com - 312 stories - 2 updates in the last month
 * labyrinth.retrogression.org - 99 stories
 * shriftweb.org/leviathan - Last update 2009
-* hugosnebula.com/sgxover - 301 stories
 * ericnorthman.net/fanfic - 487 stories
 * bigblock.westwingstories.com - last updated 2005
 * adifferentforest.net - (adifferentforest.com is now a malware site) adifferentforest.net/Fiction does have stories, but it appears to be small (all stories fit on one page) and not very active.
-* ficsite.com - 508 stories - 6 updates in the last month
 * www.digital-quill.org - 342 stories, 3 updates in the last year
-* fanfiction.lucifael.com  - 153 stories, only 1 author.
 * snarry.net - 272 stories, 2 updates in the last 9 months
-* hermione.magical-worlds.us - 44 stories since 2009
 
 ## Sites not supported
 
@@ -705,15 +699,11 @@ Another suggestion from a user is [Readability.com](http://readability.com/).  S
 * www.dwiggie.com - doesn't have any chapter lists--would require loading all chapters every time and that breaks the adapter paradigm.
 * www.shifti.org - A wiki site hosting stories.  Looks like it's all one-page per story.
 * www.nifty.org - has (mostly) text (ASCII) instead of html, does not appear to have most of the metadata FanFicFare usually collects.  And while it's not a firm requirement for FanFicFare, nifty.org appears to be mainly original content, not fanfic.
-* inkstain.inkquill.net - does not appear to have most of the metadata FanFicFare usually collects, nor is there any differentiation between stories and images.  Last update was 09/30/2011.
 * triptpolers.houseoftucker.com - no metadata or story system, just a web site
-* www.ellenceleste.com/MissionImp/index.html - Again, no metadata or story system, just a web site
 * www.ralst.com - Again, no metadata or story system, just a web site
 * forums.naughty-seduction.net - A forum, not a story hosting system.  No metadata and no good way to tell the difference between story/chapter posts and comments.
 * www.peephut.org/fics.html - No metadata or story system, just a web site
-* www.witchfics.org - No metadata or story system, just a web site
 * wattpad.com - Javascript page loading makes it particularly difficult. (Was previously "Entirely too much copyright.")  As of Jul 9, 2013 wattpad.com has already requested another fanfic ebook generator (flagfic.com) stop using their content.
-* www.obscurusbooks.org - no metadata or story system, just a web site--and last updated November 2007
 * www.asstr.org/~Kristen/ - Site is back, but my spot checks found only text files.  FanFicFare isn't equipped to deal with text input, only HTML.
 * dracobigbang.accio.nu - Very small and not an eFiction site.
 * perusingtheshelves.com - a forum site, not a story hosting system.  No metadata and no good way to tell the difference between story/chapter posts and comments.
@@ -721,7 +711,6 @@ Another suggestion from a user is [Readability.com](http://readability.com/).  S
 * www.masterapprentice.org/html/archive.html - Migrated to AO3, see http://archiveofourown.org/collections/Master_Apprentice_Archive
 * fluky.gossamer.org (and other mirror domains) - web site of text files, not html.  Plus it's own FAQs says it's closed to updates.
 * ephemeralfic.org - web site of text files, not html.  Archive of a mail list.
-* theheartofcamelot.com/forumdisplay.php?fid=189 - Forum
 
 [user group]: https://groups.google.com/forum/#!forum/fanfic-downloader
 
