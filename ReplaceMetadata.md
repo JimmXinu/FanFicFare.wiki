@@ -132,7 +132,7 @@ replace_metadata:
  category=>Starsky and Hutch=>Starsky &amp; Hutch
 ```
 
-Another wrinkle is that you can split one list item into multiple list entries by using \' in the replacement string.  Example:
+Another wrinkle is that you can split one list item into multiple list entries by using \, in the replacement string.  Example:
 
 ```
 replace_metadata:
