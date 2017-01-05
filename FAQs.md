@@ -966,6 +966,10 @@ add_to_replace_metadata:
  oneshot=>Completed=>Completed\,Oneshot&&numChapters=>^1$
  ```
 
+#### How do I fix the error `'utf8' codec can't decode byte 0xXX in position XX: invalid start byte`?
+
+At least [one user has reported](http://www.mobileread.com/forums/showthread.php?p=3453483#post3453483) receiving this error due to their software firewall blocking the outgoing connections from FanFicFare.  Disabling the firewall or white listing the calibre and calibre background processes cleared it.
+
 [Home]: Home
 [Supportedsites]: Supportedsites
 [InExcludeMetadataFeature]: InExcludeMetadataFeature
