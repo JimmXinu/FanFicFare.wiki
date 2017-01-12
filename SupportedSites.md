@@ -13,6 +13,10 @@ For other questions, see [Frequently Asked Questions (FAQs)][FAQs].
 
 ## Supported sites
 
+#### archive.shriftweb.org
+Example URLs:
+  * http://archive.shriftweb.org/archive/#/[storyId].html
+
 #### archive.skyehawke.com
 Example URLs:
   * http://archive.skyehawke.com/story.php?no=1234
@@ -138,6 +142,10 @@ Example URLs:
 Example URLs:
   * http://finestories.com/s/1234
   * http://finestories.com/s/1234:4010
+
+#### firefly.populli.org
+Example URLs:
+  * http://firefly.populli.org/archive/#/[storyId].shtml
 
 #### forum.questionablequesting.com
 Example URLs:
@@ -287,13 +295,38 @@ Example URLs:
 Example URLs:
   * http://samdean.archive.nu/viewstory.php?sid=1234
 
+#### sebklaine.net
+Example URLs:
+  * http://sebklaine.net/viewstory.php?sid=1234
+  * http://sebklaine.net/viewstory.php?sid=1234&chapter=2
+
 #### sheppardweir.com
 Example URLs:
   * http://sheppardweir.com/fanfics/viewstory.php?sid=1234
 
+#### sinful-dreams.com/unicorn/fic
+Example URLs:
+  * http://sinful-dreams.com/unicorn/fic/viewstory.php?sid=1234
+  * http://sinful-dreams.com/unicorn/fic/viewstory.php?sid=1234&chapter=2
+
+#### sinful-dreams.com/whispered/muse
+Example URLs:
+  * http://sinful-dreams.com/whispered/muse/viewstory.php?sid=1234
+  * http://sinful-dreams.com/whispered/muse/viewstory.php?sid=1234&chapter=2
+
+#### sinful-dreams.com/wicked/temptation
+Example URLs:
+  * http://sinful-dreams.com/wicked/temptation/viewstory.php?sid=1234
+  * http://sinful-dreams.com/wicked/temptation/viewstory.php?sid=1234&chapter=2
+
 #### spikeluver.com
 Example URLs:
   * http://spikeluver.com/SpuffyRealm/viewstory.php?sid=1234
+
+#### starslibrary.net
+Example URLs:
+  * http://starslibrary.net/viewstory.php?sid=1234
+  * http://starslibrary.net/viewstory.php?sid=1234&chapter=2
 
 #### storiesonline.net
 Example URLs:
@@ -332,6 +365,10 @@ Example URLs:
 Example URLs:
   * http://www.tolkienfanfiction.com/Story_Read_Head.php?STid=1034
   * http://www.tolkienfanfiction.com/Story_Read_Chapter.php?CHid=4945
+
+#### trekfanfiction.net
+Example URLs:
+  * https://trekfanfiction.net[category]/[author]/[storyId]/
 
 #### trekiverse.org
 Example URLs:
@@ -416,6 +453,34 @@ Example URLs:
 Example URLs:
   * http://www.efpfanfic.net/viewstory.php?sid=1234
 
+#### www.fanficauthors.net
+Example URLs:
+  * http://aaran-st-vines.nsns.fanficauthors.net/[StoryId]/
+  * http://abraxan.fanficauthors.net/[StoryId]/
+  * http://bobmin.fanficauthors.net/[StoryId]/
+  * http://canoncansodoff.fanficauthors.net/[StoryId]/
+  * http://chemprof.fanficauthors.net/[StoryId]/
+  * http://copperbadge.fanficauthors.net/[StoryId]/
+  * http://crys.fanficauthors.net/[StoryId]/
+  * http://deluded-musings.fanficauthors.net/[StoryId]/
+  * http://draco664.fanficauthors.net/[StoryId]/
+  * http://fp.fanficauthors.net/[StoryId]/
+  * http://frenchsession.fanficauthors.net/[StoryId]/
+  * http://ishtar.fanficauthors.net/[StoryId]/
+  * http://jbern.fanficauthors.net/[StoryId]/
+  * http://jeconais.fanficauthors.net/[StoryId]/
+  * http://kinsfire.fanficauthors.net/[StoryId]/
+  * http://kokopelli.nsns.fanficauthors.net/[StoryId]/
+  * http://ladya.nsns.fanficauthors.net/[StoryId]/
+  * http://lorddwar.fanficauthors.net/[StoryId]/
+  * http://mrintel.nsns.fanficauthors.net/[StoryId]/
+  * http://musings-of-apathy.fanficauthors.net/[StoryId]/
+  * http://ruskbyte.fanficauthors.net/[StoryId]/
+  * http://seelvor.fanficauthors.net/[StoryId]/
+  * http://tenhawk.fanficauthors.net/[StoryId]/
+  * http://viridian.fanficauthors.net/[StoryId]/
+  * http://whydoyouneedtoknow.fanficauthors.net/[StoryId]/
+
 #### www.fanfiction.net
 Example URLs:
   * https://www.fanfiction.net/s/1234/1/
@@ -457,6 +522,10 @@ Example URLs:
   * http://www.fimfiction.com/story/1234/1/
   * http://mobile.fimfiction.net/story/1234/1/story-title-here/chapter-title-here
 
+#### www.fireflyfans.net
+Example URLs:
+  * http://www.fireflyfans.net/bluesun.aspx?bid=1234
+
 #### www.giantessworld.net
 Example URLs:
   * http://www.giantessworld.net/viewstory.php?sid=1234
@@ -487,6 +556,10 @@ Example URLs:
 #### www.lotrgfic.com
 Example URLs:
   * http://www.lotrgfic.com/viewstory.php?sid=1234
+
+#### www.lushstories.com
+Example URLs:
+  * https://www.lushstories.com/stories/[category]/[storyid].aspx
 
 #### www.masseffect2.in
 Example URLs:
@@ -571,14 +644,10 @@ Example URLs:
 
 #### www.tthfanfic.org
 Example URLs:
-  * http://www.tthfanfic.org/Story-1234
-  * http://www.tthfanfic.org/Story-1234/Author+Story+Title.htm
-  * http://www.tthfanfic.org/T-99999999/Story-1234-1/Author+Story+Title.htm
-  * http://www.tthfanfic.org/story.php?no=12345
-
-#### www.twcslibrary.net
-Example URLs:
-  * http://www.twcslibrary.net/viewstory.php?sid=1234
+  * https://www.tthfanfic.org/Story-1234
+  * https://www.tthfanfic.org/Story-1234/Author+Story+Title.htm
+  * https://www.tthfanfic.org/T-99999999/Story-1234-1/Author+Story+Title.htm
+  * https://www.tthfanfic.org/story.php?no=12345
 
 #### www.twilightarchives.com
 Example URLs:
@@ -587,6 +656,10 @@ Example URLs:
 #### www.twilighted.net
 Example URLs:
   * http://www.twilighted.net/viewstory.php?sid=1234
+
+#### www.utopiastories.com
+Example URLs:
+  * http://www.utopiastories.com/code/show_story.asp/recid/1234
 
 #### www.valentchamber.com
 Example URLs:
@@ -608,6 +681,10 @@ Example URLs:
 #### www.wraithbait.com
 Example URLs:
   * http://www.wraithbait.com/viewstory.php?sid=1234
+
+#### www.wuxiaworld.com
+Example URLs:
+  * http://www.wuxiaworld.com/[storyId]/
 
 ## Sites removed
 ...due to their disappearance or closing
@@ -648,8 +725,6 @@ Removed Dec 2016:
 * asianfanfics.com - a large (261,384 stories?!) and active site.  But completely it's own system.
 * www.fanfic-fr.net - A large (36,963 stories) and apparently active site, but completely it's own system.  And in French.
 * www.rockfic.com - Fanfic about rock bands.  4.5k stories, appears active.  Appears to be eFiction, but uses odd URLs.
-* sebklaine.net
-* firefly.populli.org
 * www.faramirfiction.com
 * www.ultimatehpfanfiction.com
 * unknowableroom.org
@@ -674,7 +749,6 @@ Downloading stories from some fan fiction websites is potentially possible, but 
 
 #### Insufficient interest/updates
 * mvsfiction.com - 8 stories
-* fanficauthors.net - (small, and has ebooks)
 * labyrinth.retrogression.org - 99 stories
 * shriftweb.org/leviathan - Last update 2009
 * ericnorthman.net/fanfic - 487 stories
