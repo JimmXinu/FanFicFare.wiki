@@ -428,6 +428,12 @@ Example URLs:
 Example URLs:
   * http://www.asexstories.com/StoryTitle/
 
+#### www.asianfanfics.com
+Example URLs:
+  * http://www.asianfanfics.com/story/view/123456
+  * http://www.asianfanfics.com/story/view/123456/story-title-here
+  * http://www.asianfanfics.com/story/view/123456/1
+
 #### www.bdsmlibrary.com
 Example URLs:
   * http://www.bdsmlibrary.com/stories/story.php?storyid=1234
@@ -722,7 +728,6 @@ Removed Dec 2016:
 
 ## Sites under consideration
 
-* asianfanfics.com - a large (261,384 stories?!) and active site.  But completely it's own system.
 * www.fanfic-fr.net - A large (36,963 stories) and apparently active site, but completely it's own system.  And in French.
 * www.rockfic.com - Fanfic about rock bands.  4.5k stories, appears active.  Appears to be eFiction, but uses odd URLs.
 * www.faramirfiction.com
@@ -750,7 +755,6 @@ Downloading stories from some fan fiction websites is potentially possible, but 
 #### Insufficient interest/updates
 * mvsfiction.com - 8 stories
 * labyrinth.retrogression.org - 99 stories
-* shriftweb.org/leviathan - Last update 2009
 * ericnorthman.net/fanfic - 487 stories
 * bigblock.westwingstories.com - last updated 2005
 * adifferentforest.net - (adifferentforest.com is now a malware site) adifferentforest.net/Fiction does have stories, but it appears to be small (all stories fit on one page) and not very active.
