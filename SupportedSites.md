@@ -104,10 +104,6 @@ Example URLs:
   * http://fanfiction.mugglenet.com/viewstory.php?sid=1234
   * http://fanfiction.mugglenet.com/viewstory.php?sid=1234&chapter=2
 
-#### fanfiction.portkey.org
-Example URLs:
-  * http://fanfiction.portkey.org/story/1234
-
 #### fanfiction.tenhawkpresents.com
 Example URLs:
   * http://fanfiction.tenhawkpresents.com/viewstory.php?sid=1234
@@ -166,11 +162,6 @@ Example URLs:
 Example URLs:
   * http://gluttonyfiction.com/viewstory.php?sid=1234
   * http://gluttonyfiction.com/viewstory.php?sid=1234&chapter=2
-
-#### harem.lucifael.com
-Example URLs:
-  * http://harem.lucifael.com/viewstory.php?sid=1234
-  * http://harem.lucifael.com/viewstory.php?sid=1234&chapter=2
 
 #### hlfiction.net
 Example URLs:
@@ -235,10 +226,10 @@ Example URLs:
 Example URLs:
   * http://ncisfic.com/viewstory.php?storyid=1234
 
-#### ncisfiction.net
+#### ncisfiction.com
 Example URLs:
-  * http://ncisfiction.net/viewstory.php?sid=1234
-  * http://ncisfiction.net/viewstory.php?sid=1234&chapter=2
+  * http://ncisfiction.com/viewstory.php?sid=1234
+  * http://ncisfiction.com/viewstory.php?sid=1234&chapter=2
 
 #### nfacommunity.com
 Example URLs:
@@ -260,10 +251,6 @@ Example URLs:
 #### occlumency.sycophanthex.com
 Example URLs:
   * http://occlumency.sycophanthex.com/viewstory.php?sid=1234
-
-#### onedirectionfanfiction.com
-Example URLs:
-  * http://onedirectionfanfiction.com/viewstory.php?sid=1234
 
 #### pommedesang.com
 Example URLs:
@@ -290,10 +277,6 @@ Example URLs:
 #### samandjack.net
 Example URLs:
   * http://samandjack.net/fanfics/viewstory.php?sid=1234
-
-#### samdean.archive.nu
-Example URLs:
-  * http://samdean.archive.nu/viewstory.php?sid=1234
 
 #### sebklaine.net
 Example URLs:
@@ -341,10 +324,6 @@ Example URLs:
 Example URLs:
   * http://tgstorytime.com/viewstory.php?sid=1234
   * http://tgstorytime.com/viewstory.php?sid=1234&chapter=2
-
-#### thehexfiles.net
-Example URLs:
-  * http://thehexfiles.net/viewstory.php?sid=1234
 
 #### thehookupzone.net
 Example URLs:
@@ -505,10 +484,6 @@ Example URLs:
   * https://www.ficbook.net/readfic/12345
   * https://www.ficbook.net/readfic/93626/246417#part_content
 
-#### www.ficsite.com
-Example URLs:
-  * http://www.ficsite.com/viewstory.php?sid=1234
-
 #### www.fictionalley.org
 Example URLs:
   * http://www.fictionalley.org/authors/drt/DA.html
@@ -523,10 +498,10 @@ Example URLs:
 
 #### www.fimfiction.net
 Example URLs:
-  * http://www.fimfiction.net/story/1234/story-title-here
-  * http://www.fimfiction.net/story/1234/
-  * http://www.fimfiction.com/story/1234/1/
-  * http://mobile.fimfiction.net/story/1234/1/story-title-here/chapter-title-here
+  * https://www.fimfiction.net/story/1234/story-title-here
+  * https://www.fimfiction.net/story/1234/
+  * https://www.fimfiction.com/story/1234/1/
+  * https://mobile.fimfiction.net/story/1234/1/story-title-here/chapter-title-here
 
 #### www.fireflyfans.net
 Example URLs:
@@ -540,10 +515,6 @@ Example URLs:
 #### www.harrypotterfanfiction.com
 Example URLs:
   * http://www.harrypotterfanfiction.com/viewstory.php?psid=1234
-
-#### www.hpfandom.net
-Example URLs:
-  * http://www.hpfandom.net/eff/viewstory.php?sid=1234
 
 #### www.ik-eternal.net
 Example URLs:
@@ -577,9 +548,9 @@ Example URLs:
   * http://www.mediaminer.org/fanfic/s/category-name/story-title/123456
   * http://www.mediaminer.org/fanfic/c/category-name/story-title/123456/987612
 
-#### www.midnightwhispers.ca
+#### www.midnightwhispers.net
 Example URLs:
-  * http://www.midnightwhispers.ca/viewstory.php?sid=1234
+  * http://www.midnightwhispers.net/viewstory.php?sid=1234
 
 #### www.naiceanilme.net
 Example URLs:
@@ -599,26 +570,13 @@ Example URLs:
   * http://www.potterfics.com/historias/12345
   * http://www.potterfics.com/historias/12345/capitulo-1
 
-#### www.psychfic.com
-Example URLs:
-  * http://www.psychfic.com/viewstory.php?sid=1234
-
 #### www.qaf-fic.com
 Example URLs:
   * http://www.qaf-fic.com/atp/viewstory.php?sid=1234
 
-#### www.restrictedsection.org
-Example URLs:
-  * http://www.restrictedsection.org/story.php?story=1234
-  * http://www.restrictedsection.org/file.php?file=1234
-
 #### www.scarvesandcoffee.net
 Example URLs:
   * http://www.scarvesandcoffee.net/viewstory.php?sid=1234
-
-#### www.sinful-desire.org
-Example URLs:
-  * http://www.sinful-desire.org/archive/viewstory.php?sid=1234
 
 #### www.siye.co.uk
 Example URLs:
@@ -725,6 +683,18 @@ Removed May 2016:
 Removed Dec 2016:
 
 * fanfiction.csodaidok.hu (It's been broken for a while and it's a difficult site in Hungarian language, which none of current devs can read.)
+
+Removed April 201:
+* restrictedsection.org
+* lucifael.com
+* onedirectionfanfiction.com
+* samdean.archive.nu
+* hpfandom.net
+* ficsite.com
+* sinful-desire.org
+* thehexfiles.net
+* portkey.org
+* psychfic.com
 
 ## Sites under consideration
 
