@@ -123,10 +123,10 @@ extratags: Original, Sci-Fi, AI
 replace_br_with_p:true
 ```
 
-## Modifying Keyword Settings
+# Modifying Keyword Settings
 Not terribly long after defining the sections and precedence, it became clear that it would also be useful to be able to _add_ to certain keyword lists without completely replacing them.  
 
-### extra_keywords
+## extra_keywords
 First, a small handful of `extra_` keywords were created, but they are not general, nor even consistent.  Luckily, the list is short: `extra_titlepage_entries`, `extra_logpage_entries` and `extra_subject_tags` (which adds to `include_subject_tags`). 
 
 (`extra_valid_entries` is **_not_** considered an `extra_` keyword for this discussion.  There is not a corresponding `valid_entries` keyword--the initial valid entries list is hard coded.  I did mention it's inconsistent...)
@@ -135,7 +135,7 @@ Take `titlepage_entries` as an example.  When `titlepage_entries` is used, both 
 
 It's not recommended to use the `extra_` keywords (`extra_valid_entries` excepted, see above) when adding new settings to your `personal.ini`, but they are not (yet) officially deprecated.
 
-### extrametadata
+## extrametadata
 While on the subject, there are also several similar, but unrelated `extra`metadata keywords (`extratags`, `extracategories`, `extragenres`, `extracharacters`, `extraships` and `extrawarnings`).  These are used to explicitly add values to the categories, genres, etc, metadata lists.  This is used mostly in `defaults.ini` for fandom/character/ship specific sites.
 
 For example, www.dracoandginny.com is specifically for HP fics featuring Draco Malfoy/Ginny Weasley, so in `defaults.ini` there is:
@@ -150,7 +150,7 @@ extraships:Draco Malfoy/Ginny Weasley
 
 In `defaults.ini` `[defaults]` the setting `extratags:FanFiction` adds the tag 'FanFiction' by default to all downloaded stories.  FanFicFare does support a few sites that are original fiction instead and for those sites, `defaults.ini` has `extratags:` (keyword with no list--clearing the setting from `[defaults]`) under `[finestories.com]`, `[www.fictionpress.com]`, etc.
 
-### add_to_keyword
+## add_to_keyword
 As new keyword settings were added over time, and users' configurations became more and complex (especially `replace_metadata`), it became clear that a better mechanism for handling additive keywords between sections was needed than the ad-hoc `extra_` keywords had been.
 
 The `add_to_` mechanism is designed to be generalized for all INI keywords and add more flexibility to allow more specific (higher precedence) sections to 'add to' the keyword settings from more general sections without having to repeat everything.  
@@ -209,7 +209,7 @@ add_to_extra_valid_entries:,othertagsthing
 ```
 ...the `add_to_extra_valid_entries:,tagsfromtitle,forumtags` from `defaults.ini` is discarded in favor of `add_to_extra_valid_entries:,othertagsthing`.
 
-## CLI Command Line Options
+# CLI Command Line Options
 The Command Line Interface(CLI) version allows keywords to be set at run time from the command line with `-o NAME=VALUE, --option=NAME=VALUE`.
 
 Keyword settings given on command line are automatically included as if they were placed in `personal.ini` `[overrides]` section, replacing the same settings, if they exist in the actual `personal.ini` `[overrides]` section.
