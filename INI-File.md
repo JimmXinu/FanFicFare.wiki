@@ -209,6 +209,68 @@ add_to_extra_valid_entries:,othertagsthing
 ```
 ...the `add_to_extra_valid_entries:,tagsfromtitle,forumtags` from `defaults.ini` is discarded in favor of `add_to_extra_valid_entries:,othertagsthing`.
 
+## keyword_filelist
+This was requested by davidfor for `output_css`, but I've generalized.
+
+1. Instead of using `output_css` in personal.ini, you can put your CSS in a file and use `output_css_filelist` to pull it in automatically.  But it will work for other settings as well.
+1. _keyword_`_filelist` is a comma separated list of URLs.  This includes http, https and file URLs.  The contents of all URLs will be concatenated and used as one blob of text.
+1. If you use _keyword_`_filelist`, _keyword_ values will be ignored; even if they appear in a more specific [section].  If you choose to use `_filelist` settings, you'll have to be a bit more careful than usual.
+1. `add_to_`_keyword_`_filelist` works--you can add additional, more specific files to the filelist.
+1. While _keyword_ is ignored in favor of _keyword_`_filelist`, `add_to_`_keyword_ *is* still applied, letting you still add text directly in personal.ini.
+1. When moving `output_css` from personal.in to a file or URL, be aware that percent(%) substitutions done by the INI parser are *not* done to content loaded via `_filelist`.  
+   ```
+   background_color: ffffff
+   
+   output_css:
+    body { background-color: #%(background_color)s; }
+   ```
+   Needs to instead be:
+   ```
+   body { background-color: #ffffff; }
+   ```
+   
+1. Similarly, where percentages in INI need to be escaped with %%, they should not be in `_filelist` files:
+   
+   ```
+    .full     {width: 100%%; }
+   -- vs --
+    .full     {width: 100%; }
+   ```
+1. The plugin performs some syntax and safety checks on `replace_metadata`, `custom_columns_settings` and `generate_cover_settings`.  These checks are *not* performed on `_filelist` loaded settings.
+1. The INI parser used on `defaults.ini` and `personal.ini` tends to remove leading and trailing whitespaces.  Settings loaded using `_filelist` are not subject to that.  I don't believe it will cause problems, but it's possible regexps may be effected.
+
+Here's a short example using `output_css`:
+```
+[epub]
+output_css_filelist:https://www.somesite.com/epub.css
+# - or - 
+output_css_filelist:file:///C:/Users/user/Desktop/FanFicFare/epub.css
+
+add_to_output_css:
+ .ADDED_epub { border: 1px solid black; padding: 2px; }
+
+[defaults]
+add_to_output_css:
+ .ADDED_default { border: 1px solid black; padding: 2px; }
+
+[test1.com]
+add_to_output_css_filelist:,https://www.somesite.com/epub2.css
+
+add_to_output_css:
+ .ADDED_test1 { border: 1px solid black; padding: 2px; }
+```
+
+The final resulting CSS is:
+```
+#WEB1 { display: none; }
+...
+#WEB2 { display: none; }
+...
+.ADDED_default { border: 1px solid black; padding: 2px; }
+.ADDED_test1 { border: 1px solid black; padding: 2px; }
+.ADDED_epub { border: 1px solid black; padding: 2px; }
+```
+
 # CLI Command Line Options
 The Command Line Interface(CLI) version allows keywords to be set at run time from the command line with `-o NAME=VALUE, --option=NAME=VALUE`.
 
