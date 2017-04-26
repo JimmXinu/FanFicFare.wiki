@@ -684,7 +684,7 @@ Removed Dec 2016:
 
 * fanfiction.csodaidok.hu (It's been broken for a while and it's a difficult site in Hungarian language, which none of current devs can read.)
 
-Removed April 201:
+Removed April 2017:
 * restrictedsection.org
 * lucifael.com
 * onedirectionfanfiction.com
@@ -712,7 +712,6 @@ Downloading stories from some fan fiction websites is potentially possible, but 
 
 * www.thecircuitarchive.com
 * www.ateamfanfic.org
-* www.academyofbards.org
 * www.xenafiction.net
 * spanderfiles.com - Again, it's own story system, this time it might just be HTML files with some conventions, but it appears to be consistent.  Very little metadata.
 * www.wolverineandrogue.com/fic/ - FanFicFare already supports www.wolverineandrogue.com/wrfa/, the 'new' version.  Supporting a second, different fanfic system on the same domain name (wolverineandrogue.com) is difficult for FanFicFare.  Between that, the fact it's the 'old' version, and that it lacks most of the metadata FanFicFare usually collects makes this a low priority.
@@ -721,6 +720,7 @@ Downloading stories from some fan fiction websites is potentially possible, but 
 * bigclosetr.us/topshelf - It's own story system.
 * wolfpub.org - It's own story system.
 * www.t-s-s-a.com - It's own story system, minimal metadata, no author pages.
+# www.jasmydae.com - Difficult to get chapter text.
 
 #### Insufficient interest/updates
 * mvsfiction.com - 8 stories
@@ -759,6 +759,9 @@ Another suggestion from a user is [Readability.com](http://readability.com/).  S
 * www.masterapprentice.org/html/archive.html - Migrated to AO3, see http://archiveofourown.org/collections/Master_Apprentice_Archive
 * fluky.gossamer.org (and other mirror domains) - web site of text files, not html.  Plus it's own FAQs says it's closed to updates.
 * ephemeralfic.org - web site of text files, not html.  Archive of a mail list.
+* www.uberwillowtara.com/stories.htm - Web site, not a story system.
+* mysticmuse.net - Web site, not a story system.
+* www.ralst.com - Web site, not a story system.
 
 [user group]: https://groups.google.com/forum/#!forum/fanfic-downloader
 
