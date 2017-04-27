@@ -762,6 +762,8 @@ Another suggestion from a user is [Readability.com](http://readability.com/).  S
 * www.uberwillowtara.com/stories.htm - Web site, not a story system.
 * mysticmuse.net - Web site, not a story system.
 * www.ralst.com - Web site, not a story system.
+* volarenovels.com - Blog site, not a story system.
+* moonbunnycafe.com - Blog site, not a story system.
 
 [user group]: https://groups.google.com/forum/#!forum/fanfic-downloader
 
