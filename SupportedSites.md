@@ -163,6 +163,10 @@ Example URLs:
   * http://gluttonyfiction.com/viewstory.php?sid=1234
   * http://gluttonyfiction.com/viewstory.php?sid=1234&chapter=2
 
+#### gravitytales.com
+Example URLs:
+  * http://gravitytales.com/novel/[storyId]
+
 #### hlfiction.net
 Example URLs:
   * http://hlfiction.net/viewstory.php?sid=1234
@@ -175,9 +179,18 @@ Example URLs:
 Example URLs:
   * http://imagine.e-fic.com/viewstory.php?sid=1234
 
+#### imrightbehindyou.com
+Example URLs:
+  * http://imrightbehindyou.com/viewstory.php?sid=1234
+  * http://imrightbehindyou.com/viewstory.php?sid=1234&chapter=2
+
 #### indeath.net
 Example URLs:
   * http://indeath.net/blog/archive/123-story-in-death/
+
+#### inkbunny.net
+Example URLs:
+  * https://inkbunny.net/submissionview.php?id=1234567
 
 #### it-could-happen.net
 Example URLs:
@@ -187,6 +200,10 @@ Example URLs:
 #### ksarchive.com
 Example URLs:
   * http://ksarchive.com/viewstory.php?sid=1234
+
+#### lcfanfic.com
+Example URLs:
+  * http://lcfanfic.com/stories/(Year|_earliest)/html/[storyId]
 
 #### literotica.com
 Example URLs:
@@ -213,6 +230,11 @@ Example URLs:
 #### merlinfic.dtwins.co.uk
 Example URLs:
   * http://merlinfic.dtwins.co.uk/viewstory.php?sid=1234
+
+#### mtt.just-once.net
+Example URLs:
+  * http://mtt.just-once.net/fanfiction/viewstory.php?sid=1234
+  * http://mtt.just-once.net/fanfiction/viewstory.php?sid=1234&chapter=2
 
 #### mujaji.net
 Example URLs:
@@ -247,6 +269,15 @@ Example URLs:
 #### nocturnal-light.net
 Example URLs:
   * http://nocturnal-light.net/fanfiction/story/1234
+
+#### noveltrove.com
+Example URLs:
+  * https://noveltrove.com/story/[storyId]/[storyIdText]
+
+#### obidala.net
+Example URLs:
+  * http://obidala.net/viewstory.php?sid=1234
+  * http://obidala.net/viewstory.php?sid=1234&chapter=2
 
 #### occlumency.sycophanthex.com
 Example URLs:
@@ -316,6 +347,16 @@ Example URLs:
   * http://storiesonline.net/s/1234
   * http://storiesonline.net/s/1234:4010
 
+#### sword.borderline-angel.com
+Example URLs:
+  * http://sword.borderline-angel.com/viewstory.php?sid=1234
+  * http://sword.borderline-angel.com/viewstory.php?sid=1234&chapter=2
+
+#### tasteofpoison.inkubation.net
+Example URLs:
+  * http://tasteofpoison.inkubation.net/viewstory.php?sid=1234
+  * http://tasteofpoison.inkubation.net/viewstory.php?sid=1234&chapter=2
+
 #### test1.com
 Example URLs:
   * http://test1.com?sid=1234
@@ -354,6 +395,10 @@ Example URLs:
   * http://trekiverse.org/efiction/viewstory.php?sid=1234
   * http://efiction.trekiverse.org/viewstory.php?sid=1234
 
+#### unknowableroom.org
+Example URLs:
+  * http://unknowableroom.org/1234/1
+
 #### voracity2.e-fic.com
 Example URLs:
   * http://voracity2.e-fic.com/viewstory.php?sid=1234
@@ -361,6 +406,11 @@ Example URLs:
 #### writing.whimsicalwanderings.net
 Example URLs:
   * http://writing.whimsicalwanderings.net/viewstory.php?sid=1234
+
+#### www.13hours.org
+Example URLs:
+  * http://www.13hours.org/fanfiction/viewstory.php?sid=1234
+  * http://www.13hours.org/fanfiction/viewstory.php?sid=1234&chapter=2
 
 #### www.adastrafanfic.com
 Example URLs:
@@ -391,9 +441,18 @@ Example URLs:
   * http://ygo.adult-fanfiction.org/story.php?no=123456789
   * http://yuyu.adult-fanfiction.org/story.php?no=123456789
 
+#### www.alternatehistory.com
+Example URLs:
+  * https://www.alternatehistory.com/forum/threads/some-story-name.123456/
+  * https://www.alternatehistory.com/forum/posts/123456/
+
 #### www.andromeda-web.com
 Example URLs:
   * http://www.andromeda-web.com/fiction/viewstory.php?sid=1234
+
+#### www.aneroticstory.com
+Example URLs:
+  * http://www.aneroticstory.com/story/StoryTitle/
 
 #### www.area52hkh.net
 Example URLs:
@@ -416,6 +475,11 @@ Example URLs:
 #### www.bdsmlibrary.com
 Example URLs:
   * http://www.bdsmlibrary.com/stories/story.php?storyid=1234
+
+#### www.deandamage.com
+Example URLs:
+  * http://www.deandamage.com/viewstory.php?sid=1234
+  * http://www.deandamage.com/viewstory.php?sid=1234&chapter=2
 
 #### www.deepinmysoul.net
 Example URLs:
@@ -440,31 +504,31 @@ Example URLs:
 
 #### www.fanficauthors.net
 Example URLs:
-  * http://aaran-st-vines.nsns.fanficauthors.net/[StoryId]/
-  * http://abraxan.fanficauthors.net/[StoryId]/
-  * http://bobmin.fanficauthors.net/[StoryId]/
-  * http://canoncansodoff.fanficauthors.net/[StoryId]/
-  * http://chemprof.fanficauthors.net/[StoryId]/
-  * http://copperbadge.fanficauthors.net/[StoryId]/
-  * http://crys.fanficauthors.net/[StoryId]/
-  * http://deluded-musings.fanficauthors.net/[StoryId]/
-  * http://draco664.fanficauthors.net/[StoryId]/
-  * http://fp.fanficauthors.net/[StoryId]/
-  * http://frenchsession.fanficauthors.net/[StoryId]/
-  * http://ishtar.fanficauthors.net/[StoryId]/
-  * http://jbern.fanficauthors.net/[StoryId]/
-  * http://jeconais.fanficauthors.net/[StoryId]/
-  * http://kinsfire.fanficauthors.net/[StoryId]/
-  * http://kokopelli.nsns.fanficauthors.net/[StoryId]/
-  * http://ladya.nsns.fanficauthors.net/[StoryId]/
-  * http://lorddwar.fanficauthors.net/[StoryId]/
-  * http://mrintel.nsns.fanficauthors.net/[StoryId]/
-  * http://musings-of-apathy.fanficauthors.net/[StoryId]/
-  * http://ruskbyte.fanficauthors.net/[StoryId]/
-  * http://seelvor.fanficauthors.net/[StoryId]/
-  * http://tenhawk.fanficauthors.net/[StoryId]/
-  * http://viridian.fanficauthors.net/[StoryId]/
-  * http://whydoyouneedtoknow.fanficauthors.net/[StoryId]/
+  * https://aaran-st-vines.nsns.fanficauthors.net/[StoryId]/
+  * https://abraxan.fanficauthors.net/[StoryId]/
+  * https://bobmin.fanficauthors.net/[StoryId]/
+  * https://canoncansodoff.fanficauthors.net/[StoryId]/
+  * https://chemprof.fanficauthors.net/[StoryId]/
+  * https://copperbadge.fanficauthors.net/[StoryId]/
+  * https://crys.fanficauthors.net/[StoryId]/
+  * https://deluded-musings.fanficauthors.net/[StoryId]/
+  * https://draco664.fanficauthors.net/[StoryId]/
+  * https://fp.fanficauthors.net/[StoryId]/
+  * https://frenchsession.fanficauthors.net/[StoryId]/
+  * https://ishtar.fanficauthors.net/[StoryId]/
+  * https://jbern.fanficauthors.net/[StoryId]/
+  * https://jeconais.fanficauthors.net/[StoryId]/
+  * https://kinsfire.fanficauthors.net/[StoryId]/
+  * https://kokopelli.nsns.fanficauthors.net/[StoryId]/
+  * https://ladya.nsns.fanficauthors.net/[StoryId]/
+  * https://lorddwar.fanficauthors.net/[StoryId]/
+  * https://mrintel.nsns.fanficauthors.net/[StoryId]/
+  * https://musings-of-apathy.fanficauthors.net/[StoryId]/
+  * https://ruskbyte.fanficauthors.net/[StoryId]/
+  * https://seelvor.fanficauthors.net/[StoryId]/
+  * https://tenhawk.fanficauthors.net/[StoryId]/
+  * https://viridian.fanficauthors.net/[StoryId]/
+  * https://whydoyouneedtoknow.fanficauthors.net/[StoryId]/
 
 #### www.fanfiction.net
 Example URLs:
@@ -483,6 +547,11 @@ Example URLs:
 Example URLs:
   * https://www.ficbook.net/readfic/12345
   * https://www.ficbook.net/readfic/93626/246417#part_content
+
+#### www.fiction.thebrokenworld.org
+Example URLs:
+  * http://www.fiction.thebrokenworld.org/viewstory.php?sid=1234
+  * http://www.fiction.thebrokenworld.org/viewstory.php?sid=1234&chapter=2
 
 #### www.fictionalley.org
 Example URLs:
@@ -557,6 +626,11 @@ Example URLs:
   * http://www.naiceanilme.net/viewstory.php?sid=1234
   * http://www.naiceanilme.net/viewstory.php?sid=1234&chapter=2
 
+#### www.narutofic.org
+Example URLs:
+  * http://www.narutofic.org/viewstory.php?sid=1234
+  * http://www.narutofic.org/viewstory.php?sid=1234&chapter=2
+
 #### www.phoenixsong.net
 Example URLs:
   * http://www.phoenixsong.net/fanfiction/story/1234/
@@ -586,6 +660,11 @@ Example URLs:
 Example URLs:
   * https://www.squidge.org/peja/cgi-bin/viewstory.php?sid=1234
 
+#### www.starskyhutcharchive.net
+Example URLs:
+  * http://www.starskyhutcharchive.net/viewstory.php?sid=1234
+  * http://www.starskyhutcharchive.net/viewstory.php?sid=1234&chapter=2
+
 #### www.storiesofarda.com
 Example URLs:
   * http://www.storiesofarda.com/chapterlistview.asp?SID=1234
@@ -598,9 +677,19 @@ Example URLs:
 Example URLs:
   * http://www.thealphagate.com/viewstory.php?sid=1234
 
+#### www.thedelphicexpanse.com
+Example URLs:
+  * http://www.thedelphicexpanse.com/archive/viewstory.php?sid=1234
+  * http://www.thedelphicexpanse.com/archive/viewstory.php?sid=1234&chapter=2
+
 #### www.thepetulantpoetess.com
 Example URLs:
   * http://www.thepetulantpoetess.com/viewstory.php?sid=1234
+
+#### www.thundercatsfans.org
+Example URLs:
+  * http://www.thundercatsfans.org/tcfans/fanfiction/viewstory.php?sid=1234
+  * http://www.thundercatsfans.org/tcfans/fanfiction/viewstory.php?sid=1234&chapter=2
 
 #### www.tomparisdorm.com
 Example URLs:
@@ -633,6 +722,10 @@ Example URLs:
 #### www.walkingtheplank.org
 Example URLs:
   * http://www.walkingtheplank.org/archive/viewstory.php?sid=1234
+
+#### www.webnovel.com
+Example URLs:
+  * https://www.webnovel.com/book/123456789012345
 
 #### www.whofic.com
 Example URLs:
