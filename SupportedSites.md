@@ -58,6 +58,10 @@ Example URLs:
   * http://dark-solace.org/elysian/viewstory.php?sid=1234
   * http://dark-solace.org/elysian/viewstory.php?sid=1234&chapter=2
 
+#### dramione.org
+Example URLs:
+  * http://dramione.org/viewstory.php?sid=1234
+
 #### efiction.esteliel.de
 Example URLs:
   * http://efiction.esteliel.de/viewstory.php?sid=1234
@@ -765,9 +769,9 @@ Removed July 2017:
 - chaos.sycophanthex.com
 - ashwinder.sycophanthex.com
 - pommedesang.com
-- dramione.org
 - www.indeath.net
 - fanfiction.lucifael.com
+
 ## Sites under consideration
 
 * www.fanfic-fr.net - A large (36,963 stories) and apparently active site, but completely it's own system.  And in French.
