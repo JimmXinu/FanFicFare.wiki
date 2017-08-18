@@ -29,6 +29,10 @@ Example URLs:
   * https://archiveofourown.org/collections/Some_Archive/works/123456
   * https://archiveofourown.org/works/123456/chapters/78901
 
+#### ashwinder.sycophanthex.com
+Example URLs:
+  * http://ashwinder.sycophanthex.com/viewstory.php?sid=1234
+
 #### asr3.slashzone.org
 Example URLs:
   * http://asr3.slashzone.org/archive/viewstory.php?sid=1234
@@ -44,6 +48,10 @@ Example URLs:
 #### buffygiles.velocitygrass.com
 Example URLs:
   * http://buffygiles.velocitygrass.com/efiction/viewstory.php?sid=1234
+
+#### chaos.sycophanthex.com
+Example URLs:
+  * http://chaos.sycophanthex.com/viewstory.php?sid=1234
 
 #### chosentwofanfic.com
 Example URLs:
@@ -66,13 +74,17 @@ Example URLs:
 Example URLs:
   * http://efiction.esteliel.de/viewstory.php?sid=1234
 
+#### erosnsappho.sycophanthex.com
+Example URLs:
+  * http://erosnsappho.sycophanthex.com/viewstory.php?sid=1234
+
 #### fanfic.castletv.net
 Example URLs:
   * http://fanfic.castletv.net/viewstory.php?sid=1234
 
 #### fanfic.hu
 Example URLs:
-  * http://fanfic.hu/merengo/viewstory.php?sid=1234
+  * https://fanfic.hu/merengo/viewstory.php?sid=1234
 
 #### fanfic.potterheadsanonymous.com
 Example URLs:
@@ -197,6 +209,10 @@ Example URLs:
   * http://lotrfanfiction.com/viewstory.php?sid=1234
   * http://lotrfanfiction.com/viewstory.php?sid=1234&chapter=2
 
+#### lumos.sycophanthex.com
+Example URLs:
+  * http://lumos.sycophanthex.com/viewstory.php?sid=1234
+
 #### mcstories.com
 Example URLs:
   * http://mcstories.com/StoryTitle
@@ -254,6 +270,10 @@ Example URLs:
 Example URLs:
   * http://obidala.net/viewstory.php?sid=1234
   * http://obidala.net/viewstory.php?sid=1234&chapter=2
+
+#### occlumency.sycophanthex.com
+Example URLs:
+  * http://occlumency.sycophanthex.com/viewstory.php?sid=1234
 
 #### ponyfictionarchive.net
 Example URLs:
@@ -763,11 +783,6 @@ Removed April 2017:
 * psychfic.com
 
 Removed July 2017:
-- occlumency.sycophanthex.com
-- lumos.sycophanthex.com
-- erosnsappho.sycophanthex.com
-- chaos.sycophanthex.com
-- ashwinder.sycophanthex.com
 - pommedesang.com
 - www.indeath.net
 - fanfiction.lucifael.com
