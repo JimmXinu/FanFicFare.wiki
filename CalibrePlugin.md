@@ -79,8 +79,8 @@ that seems to cause the crashes.
 
 First, you need to open the Calibre plugin folder.
 
-The Calibre plugin folder is at ~/Library/Preferences/calibre/plugins
-where ‘~’ is the user’s home folder, which is generally (though not
+The Calibre plugin folder is at \~/Library/Preferences/calibre/plugins
+where ‘\~’ is the user’s home folder, which is generally (though not
 always) called their username, and located at Primary Hard
 Drive/Users/
 
