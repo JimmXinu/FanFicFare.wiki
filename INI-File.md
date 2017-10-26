@@ -1,3 +1,26 @@
+# INI File Location
+
+### Command Line Interface(CLI)
+
+The CLI loads `personal.ini` files from the present working directory (`./personal.ini`), 
+`~/.fanficfare/personal.ini` and `~/.fanficdownloader/personal.ini` (for backward compatibility).  If you have both `~/.fanficfare/personal.ini` and `./personal.ini` both are read and used, but the contents of `./personal.ini` take precedence.
+
+### Web Service
+
+Once logged in, click the _User Configuration_ link.
+
+### Calibre Plugin
+
+The `personal.ini` 'file' is stored in each Calibre library's database and can accessed from the FanFicFare plugin configuration dialog:
+
+![https://raw.githubusercontent.com/wiki/JimmXinu/FanFicFare/plugin-personal.ini.png](https://raw.githubusercontent.com/wiki/JimmXinu/FanFicFare/plugin-personal.ini.png)
+
+Note that each Calibre library has separate FanFicFare settings.  The settings from the previously opened library will be copied to a new library when you first change FanFicFare settings in the new library (assuming a different library was open in the same session).
+
+### Calibre Plugin CLI
+
+When invoked by CLI, the plugin version will use the copy of CLI `defaults.ini` packaged in the plugin ignoring any other `defaults.ini`.  `personal.ini` will come from `./personal.ini`, then `~/.fanficfare/personal.ini` and finally your `personal.ini` settings from the default (or selected) Calibre library in that order of precedence.
+
 # INI File Sections
 
 The `personal.ini` settings control many FanFicFare features and give you control over many of the details of how FanFicFare works.  But the different keyword settings will or will not apply depending on what section they appear in and when.
