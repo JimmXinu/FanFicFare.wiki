@@ -197,6 +197,10 @@ Example URLs:
   * http://lcfanfic.com/stories/2017/html/a-story-name
   * http://lcfanfic.com/stories/_earliest/html/a-story-name
 
+#### lightnovelgate.com
+Example URLs:
+  * http://lightnovelgate.com/novel/astoryname
+
 #### literotica.com
 Example URLs:
   * http://www.literotica.com/s/story-title
@@ -265,11 +269,6 @@ Example URLs:
 #### noveltrove.com
 Example URLs:
   * https://noveltrove.com/story/12345/astoryname
-
-#### obidala.net
-Example URLs:
-  * http://obidala.net/viewstory.php?sid=1234
-  * http://obidala.net/viewstory.php?sid=1234&chapter=2
 
 #### occlumency.sycophanthex.com
 Example URLs:
@@ -786,6 +785,9 @@ Removed July 2017:
 - pommedesang.com
 - www.indeath.net
 - fanfiction.lucifael.com
+
+Removed Nov 2017:
+- obidala.net, content moved to AO3.
 
 ## Sites under consideration
 
