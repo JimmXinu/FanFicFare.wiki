@@ -825,7 +825,7 @@ Now, the free quota is offered on a first-come, first-serve basis
 until it's used up for the day.
 
 Generally, it is recommended to use the Calibre plugin or command line
-(CLI) versions if you want to more than occasional downloads.
+(CLI) versions if you want to do more than occasional downloads.
 
 #### Why don't you take donations to pay for more web service quota?
 
