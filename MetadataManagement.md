@@ -63,3 +63,72 @@ No one has ever said 'I'm looking for a story with exactly one OC, but no more!'
     ships_CHARS,characters=>^OFC(s|)$=>Original Female Character
     ships_CHARS,characters=>^OMC(s|)$=>Original Male Character
     ships_CHARS,characters=>^Original (.*)Character(\(s\)|s|)$=>Original \1Character
+
+### Normalizing content ratings
+
+Two examples, one using MPAA ratings, the second using FR ratings (created on Twisting the Hellmouth and used on various websites; modified by me to sort properly by replacing "FR7" with "FR07").
+
+For MPAA ratings:
+
+    [defaults]
+    add_to_replace_metadata:
+     rating=>^15$=>PG-13
+     rating=>^Adult Only$=>NC-17
+     rating=>^Everyone$=>G
+     rating=>^Explicit$=>NC-17
+     rating=>^FR7$=>G
+     rating=>^FR13$=>PG
+     rating=>^FR15$=>PG-13
+     rating=>^FR18$=>R
+     rating=>^FR21$=>NC-17
+     rating=>^G - General Audiences$=>G
+     rating=>^General Audiences$=>G
+     rating=>^K$=>G
+     rating=>^K\+$=>PG
+     rating=>^M$=>R
+     rating=>^Mature$=>R
+     rating=>^NC-17 - No One 17 and Under Admitted$=>NC-17
+     rating=>^Not Rated$=>Unrated
+     rating=>^PG - Parental Guidance Suggested$=>PG
+     rating=>^PG-13 - Parents Strongly Cautioned$=>PG-13
+     rating=>^R - Restricted$=>R
+     rating=>^T$=>PG-13
+     rating=>^Teen And Up Audiences$=>PG-13
+     rating=>^Teens \+$=>PG-13
+     rating=>^Teens$=>PG-13
+     rating=>^Young Teens$=>PG
+     rating=>^X - Adult: No readers under 18\. Contains Graphic Adult Themes/Extreme violence\.$=>NC-17
+     rating=>^$=>Unrated
+
+For FR ratings:
+
+    [defaults]
+    add_to_replace_metadata:
+     rating=>^FR7$=>FR07
+     rating=>^G$=>FR07
+     rating=>^PG$=>FR13
+     rating=>^PG-13$=>FR15
+     rating=>^R$=>FR18
+     rating=>^NC-17$=>FR21
+     rating=>^15$=>FR15
+     rating=>^Adult Only$=>FR21
+     rating=>^Everyone$=>FR07
+     rating=>^Explicit$=>FR21
+     rating=>^G - General Audiences$=>FR07
+     rating=>^General Audiences$=>FR07
+     rating=>^K$=>FR07
+     rating=>^K\+$=>FR13
+     rating=>^M$=>FR18
+     rating=>^Mature$=>FR18
+     rating=>^NC-17 - No One 17 and Under Admitted$=>FR21
+     rating=>^Not Rated$=>Unrated
+     rating=>^$=>Unrated
+     rating=>^PG - Parental Guidance Suggested$=>FR13
+     rating=>^PG-13 - Parents Strongly Cautioned$=>FR15
+     rating=>^R - Restricted$=>FR18
+     rating=>^T$=>FR15
+     rating=>^Teen And Up Audiences$=>FR15
+     rating=>^Teens \+$=>FR15
+     rating=>^Teens$=>FR15
+     rating=>^Young Teens$=>FR13
+     rating=>^X - Adult: No readers under 18\. Contains Graphic Adult Themes/Extreme violence\.$=>FR21
