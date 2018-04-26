@@ -965,10 +965,23 @@ add_to_include_subject_tags:,oneshot
 add_to_replace_metadata:
  oneshot=>Completed=>Completed\,Oneshot&&numChapters=>^1$
  ```
-
 #### How do I fix the error `'utf8' codec can't decode byte 0xXX in position XX: invalid start byte`?
 
 At least [one user has reported](http://www.mobileread.com/forums/showthread.php?p=3453483#post3453483) receiving this error due to their software firewall blocking the outgoing connections from FanFicFare.  Disabling the firewall or white listing the calibre and calibre background processes cleared it.
+
+#### How do I download a list of all of an author's stories or a user's Favorites list on fanfiction.net?
+
+FanFicFare has a feature "Get Story URLs from Web Page" (Plugin, see
+CLI options list for equivalent) that you can use to get lists of URLs
+from author pages or favorite pages.
+
+For fanfiction.net specifically however, it's a little more
+complicated. Because they use javascript on the author page to switch
+between author's stories vs author's favorites, you have to use the
+mobile URLs instead. Change the www to m. Examples:
+
+- https://m.fanfiction.net/u/00000/Author-Name  (Author's stories)
+- https://m.fanfiction.net/u/00000/Author-Name?a=fs  (User's favorites)
 
 [Home]: Home
 [Supportedsites]: Supportedsites
