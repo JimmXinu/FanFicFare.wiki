@@ -74,6 +74,10 @@ Example URLs:
 Example URLs:
   * http://efiction.esteliel.de/viewstory.php?sid=1234
 
+#### efpfanfic.net
+Example URLs:
+  * https://efpfanfic.net/viewstory.php?sid=1234
+
 #### erosnsappho.sycophanthex.com
 Example URLs:
   * http://erosnsappho.sycophanthex.com/viewstory.php?sid=1234
@@ -127,7 +131,7 @@ Example URLs:
 
 #### ficwad.com
 Example URLs:
-  * http://ficwad.com/story/1234
+  * https://ficwad.com/story/1234
 
 #### finestories.com
 Example URLs:
@@ -484,10 +488,6 @@ Example URLs:
 Example URLs:
   * http://www.dracoandginny.com/viewstory.php?sid=1234
 
-#### www.efpfanfic.net
-Example URLs:
-  * http://www.efpfanfic.net/viewstory.php?sid=1234
-
 #### www.fanficauthors.net
 Example URLs:
   * https://aaran-st-vines.nsns.fanficauthors.net/A_Story_Name/
@@ -617,6 +617,10 @@ Example URLs:
   * http://www.narutofic.org/viewstory.php?sid=1234
   * http://www.narutofic.org/viewstory.php?sid=1234&chapter=2
 
+#### www.novelall.com
+Example URLs:
+  * https://www.novelall.com/novel/a-story-name.html
+
 #### www.phoenixsong.net
 Example URLs:
   * http://www.phoenixsong.net/fanfiction/story/1234/
@@ -733,7 +737,7 @@ Example URLs:
 
 #### www.wuxiaworld.com
 Example URLs:
-  * http://www.wuxiaworld.com/astoryname-index/
+  * http://www.wuxiaworld.com/novel/story-name
 
 ## Sites removed
 ...due to their disappearance or closing
