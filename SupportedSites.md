@@ -329,8 +329,8 @@ Example URLs:
 
 #### starslibrary.net
 Example URLs:
-  * http://starslibrary.net/viewstory.php?sid=1234
-  * http://starslibrary.net/viewstory.php?sid=1234&chapter=2
+  * https://starslibrary.net/viewstory.php?sid=1234
+  * https://starslibrary.net/viewstory.php?sid=1234&chapter=2
 
 #### storiesonline.net
 Example URLs:
@@ -567,10 +567,6 @@ Example URLs:
   * http://www.giantessworld.net/viewstory.php?sid=1234
   * http://www.giantessworld.net/viewstory.php?sid=1234&chapter=2
 
-#### www.harrypotterfanfiction.com
-Example URLs:
-  * http://www.harrypotterfanfiction.com/viewstory.php?psid=1234
-
 #### www.ik-eternal.net
 Example URLs:
   * http://www.ik-eternal.net/viewstory.php?sid=1234
@@ -663,10 +659,6 @@ Example URLs:
 Example URLs:
   * http://www.sugarquill.net/read.php?storyid=1234
 
-#### www.thealphagate.com
-Example URLs:
-  * http://www.thealphagate.com/viewstory.php?sid=1234
-
 #### www.thedelphicexpanse.com
 Example URLs:
   * http://www.thedelphicexpanse.com/archive/viewstory.php?sid=1234
@@ -725,7 +717,7 @@ Example URLs:
 
 #### www.whofic.com
 Example URLs:
-  * http://www.whofic.com/viewstory.php?sid=1234
+  * https://www.whofic.com/viewstory.php?sid=1234
 
 #### www.wolverineandrogue.com
 Example URLs:
@@ -792,6 +784,10 @@ Removed July 2017:
 
 Removed Nov 2017:
 - obidala.net, content moved to AO3.
+
+Removed May 2018:
+- thealphagate.com, content moved to AO3.
+- harrypotterfanfiction.com
 
 ## Sites under consideration
 
