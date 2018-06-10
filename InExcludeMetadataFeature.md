@@ -154,6 +154,13 @@ include_metadata_post:
  characters=~^(Books|Anime|Movies)\.
 ```
 
+**NOTE:** The way it works is that include/exclude\_pre then replace\_metadata 
+then include/exclude\_post are applied to **each metadata entry** as it's used, 
+not all metadata as a whole.  When using replace\_metadata conditional clauses (see
+[ReplaceMetadata](https://github.com/JimmXinu/FanFicFare/wiki/ReplaceMetadata)), be 
+aware that the include/exclude\_metadata for _both_ pre _and_ post will already be 
+applied to the metadata entries you are using in the conditional.
+
 Now one last twist.  In addition to == and =~ to match exact strings
 and regex, you can also use != and !~ to **negate** the match.  Much of
 what you can do with negated matches can be done by include/exclude,
