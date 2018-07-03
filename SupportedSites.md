@@ -39,7 +39,7 @@ Example URLs:
 
 #### bloodshedverse.com
 Example URLs:
-  * http://bloodshedverse.com/stories.php?go=read&no=1234
+  * https://bloodshedverse.com/stories.php?go=read&no=1234
 
 #### bloodties-fans.com
 Example URLs:
@@ -59,12 +59,12 @@ Example URLs:
 
 #### csi-forensics.com
 Example URLs:
-  * http://csi-forensics.com/viewstory.php?sid=1234
+  * https://csi-forensics.com/viewstory.php?sid=1234
 
 #### dark-solace.org
 Example URLs:
-  * http://dark-solace.org/elysian/viewstory.php?sid=1234
-  * http://dark-solace.org/elysian/viewstory.php?sid=1234&chapter=2
+  * https://dark-solace.org/elysian/viewstory.php?sid=1234
+  * https://dark-solace.org/elysian/viewstory.php?sid=1234&chapter=2
 
 #### dramione.org
 Example URLs:
@@ -98,11 +98,6 @@ Example URLs:
 Example URLs:
   * http://fanfiction-junkies.de/efiction/viewstory.php?sid=1234
 
-#### fanfiction.mugglenet.com
-Example URLs:
-  * http://fanfiction.mugglenet.com/viewstory.php?sid=1234
-  * http://fanfiction.mugglenet.com/viewstory.php?sid=1234&chapter=2
-
 #### fanfiction.tenhawkpresents.com
 Example URLs:
   * http://fanfiction.tenhawkpresents.com/viewstory.php?sid=1234
@@ -114,8 +109,8 @@ Example URLs:
 
 #### fhsarchive.com
 Example URLs:
-  * http://fhsarchive.com/autoarchive/viewstory.php?sid=1234
-  * http://fhsarchive.com/autoarchive/viewstory.php?sid=1234&chapter=2
+  * https://fhsarchive.com/autoarchive/viewstory.php?sid=1234
+  * https://fhsarchive.com/autoarchive/viewstory.php?sid=1234&chapter=2
 
 #### fictionhunt.com
 Example URLs:
@@ -123,7 +118,7 @@ Example URLs:
 
 #### fictionmania.tv
 Example URLs:
-  * http://fictionmania.tv/stories/readtextstory.html?storyID=1234
+  * https://fictionmania.tv/stories/readtextstory.html?storyID=1234
 
 #### fictionpad.com
 Example URLs:
@@ -137,10 +132,12 @@ Example URLs:
 Example URLs:
   * http://finestories.com/s/1234
   * http://finestories.com/s/1234:4010
+  * https://finestories.com/s/1234
+  * https://finestories.com/s/1234:4010
 
 #### firefly.populli.org
 Example URLs:
-  * http://firefly.populli.org/archive/999/astoryname.shtml
+  * https://firefly.populli.org/archive/999/astoryname.shtml
 
 #### forum.questionablequesting.com
 Example URLs:
@@ -168,15 +165,15 @@ Example URLs:
 
 #### hlfiction.net
 Example URLs:
-  * http://hlfiction.net/viewstory.php?sid=1234
+  * https://hlfiction.net/viewstory.php?sid=1234
 
 #### hpfanficarchive.com
 Example URLs:
-  * http://hpfanficarchive.com/stories/viewstory.php?sid=1234
+  * https://hpfanficarchive.com/stories/viewstory.php?sid=1234
 
 #### imagine.e-fic.com
 Example URLs:
-  * http://imagine.e-fic.com/viewstory.php?sid=1234
+  * https://imagine.e-fic.com/viewstory.php?sid=1234
 
 #### imrightbehindyou.com
 Example URLs:
@@ -185,7 +182,7 @@ Example URLs:
 
 #### inkbunny.net
 Example URLs:
-  * https://inkbunny.net/submissionview.php?id=1234567
+  * https://inkbunny.net/s/=1234567
 
 #### it-could-happen.net
 Example URLs:
@@ -194,7 +191,7 @@ Example URLs:
 
 #### ksarchive.com
 Example URLs:
-  * http://ksarchive.com/viewstory.php?sid=1234
+  * https://ksarchive.com/viewstory.php?sid=1234
 
 #### lcfanfic.com
 Example URLs:
@@ -203,7 +200,7 @@ Example URLs:
 
 #### lightnovelgate.com
 Example URLs:
-  * http://lightnovelgate.com/novel/astoryname
+  * https://lightnovelgate.com/novel/astoryname
 
 #### literotica.com
 Example URLs:
@@ -223,9 +220,9 @@ Example URLs:
 
 #### mcstories.com
 Example URLs:
-  * http://mcstories.com/StoryTitle
-  * http://mcstories.com/StoryTitle/index.html
-  * http://mcstories.com/StoryTitle/StoryTitle1.html
+  * https://mcstories.com/StoryTitle
+  * https://mcstories.com/StoryTitle/index.html
+  * https://mcstories.com/StoryTitle/StoryTitle1.html
 
 #### merlinfic.dtwins.co.uk
 Example URLs:
@@ -250,8 +247,8 @@ Example URLs:
 
 #### ncisfiction.com
 Example URLs:
-  * http://ncisfiction.com/viewstory.php?sid=1234
-  * http://ncisfiction.com/viewstory.php?sid=1234&chapter=2
+  * https://ncisfiction.com/viewstory.php?sid=1234
+  * https://ncisfiction.com/viewstory.php?sid=1234&chapter=2
 
 #### nfacommunity.com
 Example URLs:
@@ -285,11 +282,11 @@ Example URLs:
 
 #### pretendercentre.com
 Example URLs:
-  * http://pretendercentre.com/missingpieces/viewstory.php?sid=1234
+  * https://pretendercentre.com/missingpieces/viewstory.php?sid=1234
 
 #### quotev.com
 Example URLs:
-  * http://www.quotev.com/story/1234
+  * https://www.quotev.com/story/1234
 
 #### royalroadl.com
 Example URLs:
@@ -306,7 +303,7 @@ Example URLs:
 
 #### sheppardweir.com
 Example URLs:
-  * http://sheppardweir.com/fanfics/viewstory.php?sid=1234
+  * https://sheppardweir.com/fanfics/viewstory.php?sid=1234
 
 #### sinful-dreams.com/unicorn/fic
 Example URLs:
@@ -325,7 +322,7 @@ Example URLs:
 
 #### spikeluver.com
 Example URLs:
-  * http://spikeluver.com/SpuffyRealm/viewstory.php?sid=1234
+  * https://spikeluver.com/SpuffyRealm/viewstory.php?sid=1234
 
 #### starslibrary.net
 Example URLs:
@@ -336,6 +333,8 @@ Example URLs:
 Example URLs:
   * http://storiesonline.net/s/1234
   * http://storiesonline.net/s/1234:4010
+  * https://storiesonline.net/s/1234
+  * https://storiesonline.net/s/1234:4010
 
 #### sword.borderline-angel.com
 Example URLs:
@@ -358,8 +357,8 @@ Example URLs:
 
 #### thehookupzone.net
 Example URLs:
-  * http://thehookupzone.net/CriminalMinds/viewstory.php?sid=1234
-  * http://thehookupzone.net/CriminalMinds/viewstory.php?sid=1234&chapter=2
+  * https://thehookupzone.net/CriminalMinds/viewstory.php?sid=1234
+  * https://thehookupzone.net/CriminalMinds/viewstory.php?sid=1234&chapter=2
 
 #### themaplebookshelf.com
 Example URLs:
@@ -382,8 +381,8 @@ Example URLs:
 
 #### trekiverse.org
 Example URLs:
-  * http://trekiverse.org/efiction/viewstory.php?sid=1234
-  * http://efiction.trekiverse.org/viewstory.php?sid=1234
+  * https://trekiverse.org/efiction/viewstory.php?sid=1234
+  * https://efiction.trekiverse.org/viewstory.php?sid=1234
 
 #### unknowableroom.org
 Example URLs:
@@ -391,7 +390,7 @@ Example URLs:
 
 #### voracity2.e-fic.com
 Example URLs:
-  * http://voracity2.e-fic.com/viewstory.php?sid=1234
+  * https://voracity2.e-fic.com/viewstory.php?sid=1234
 
 #### writing.whimsicalwanderings.net
 Example URLs:
@@ -458,13 +457,13 @@ Example URLs:
 
 #### www.asianfanfics.com
 Example URLs:
-  * http://www.asianfanfics.com/story/view/123456
-  * http://www.asianfanfics.com/story/view/123456/story-title-here
-  * http://www.asianfanfics.com/story/view/123456/1
+  * https://www.asianfanfics.com/story/view/123456
+  * https://www.asianfanfics.com/story/view/123456/story-title-here
+  * https://www.asianfanfics.com/story/view/123456/1
 
 #### www.bdsmlibrary.com
 Example URLs:
-  * http://www.bdsmlibrary.com/stories/story.php?storyid=1234
+  * https://www.bdsmlibrary.com/stories/story.php?storyid=1234
 
 #### www.deandamage.com
 Example URLs:
@@ -473,7 +472,7 @@ Example URLs:
 
 #### www.deepinmysoul.net
 Example URLs:
-  * http://www.deepinmysoul.net/fiction/viewstory.php?sid=1234
+  * https://www.deepinmysoul.net/fiction/viewstory.php?sid=1234
 
 #### www.destinysgateway.com
 Example URLs:
@@ -583,7 +582,7 @@ Example URLs:
 
 #### www.lotrgfic.com
 Example URLs:
-  * http://www.lotrgfic.com/viewstory.php?sid=1234
+  * https://www.lotrgfic.com/viewstory.php?sid=1234
 
 #### www.lushstories.com
 Example URLs:
@@ -591,13 +590,13 @@ Example URLs:
 
 #### www.masseffect2.in
 Example URLs:
-  * http://www.masseffect2.in/publ/19-1-0-1234
-  * http://www.masseffect2.in/publ/24-1-0-4321
+  * https://www.masseffect2.in/publ/19-1-0-1234
+  * https://www.masseffect2.in/publ/24-1-0-4321
 
 #### www.mediaminer.org
 Example URLs:
-  * http://www.mediaminer.org/fanfic/s/category-name/story-title/123456
-  * http://www.mediaminer.org/fanfic/c/category-name/story-title/123456/987612
+  * https://www.mediaminer.org/fanfic/s/category-name/story-title/123456
+  * https://www.mediaminer.org/fanfic/c/category-name/story-title/123456/987612
 
 #### www.midnightwhispers.net
 Example URLs:
@@ -619,7 +618,7 @@ Example URLs:
 
 #### www.phoenixsong.net
 Example URLs:
-  * http://www.phoenixsong.net/fanfiction/story/1234/
+  * https://www.phoenixsong.net/fanfiction/story/1234/
 
 #### www.potionsandsnitches.org
 Example URLs:
@@ -627,12 +626,12 @@ Example URLs:
 
 #### www.potterfics.com
 Example URLs:
-  * http://www.potterfics.com/historias/12345
-  * http://www.potterfics.com/historias/12345/capitulo-1
+  * https://www.potterfics.com/historias/12345
+  * https://www.potterfics.com/historias/12345/capitulo-1
 
 #### www.qaf-fic.com
 Example URLs:
-  * http://www.qaf-fic.com/atp/viewstory.php?sid=1234
+  * https://www.qaf-fic.com/atp/viewstory.php?sid=1234
 
 #### www.scarvesandcoffee.net
 Example URLs:
@@ -661,8 +660,8 @@ Example URLs:
 
 #### www.thedelphicexpanse.com
 Example URLs:
-  * http://www.thedelphicexpanse.com/archive/viewstory.php?sid=1234
-  * http://www.thedelphicexpanse.com/archive/viewstory.php?sid=1234&chapter=2
+  * https://www.thedelphicexpanse.com/archive/viewstory.php?sid=1234
+  * https://www.thedelphicexpanse.com/archive/viewstory.php?sid=1234&chapter=2
 
 #### www.thepetulantpoetess.com
 Example URLs:
@@ -670,8 +669,8 @@ Example URLs:
 
 #### www.thundercatsfans.org
 Example URLs:
-  * http://www.thundercatsfans.org/tcfans/fanfiction/viewstory.php?sid=1234
-  * http://www.thundercatsfans.org/tcfans/fanfiction/viewstory.php?sid=1234&chapter=2
+  * https://www.thundercatsfans.org/tcfans/fanfiction/viewstory.php?sid=1234
+  * https://www.thundercatsfans.org/tcfans/fanfiction/viewstory.php?sid=1234&chapter=2
 
 #### www.tomparisdorm.com
 Example URLs:
@@ -721,15 +720,15 @@ Example URLs:
 
 #### www.wolverineandrogue.com
 Example URLs:
-  * http://www.wolverineandrogue.com/wrfa/viewstory.php?sid=1234
+  * https://www.wolverineandrogue.com/wrfa/viewstory.php?sid=1234
 
 #### www.wraithbait.com
 Example URLs:
-  * http://www.wraithbait.com/viewstory.php?sid=1234
+  * https://www.wraithbait.com/viewstory.php?sid=1234
 
 #### www.wuxiaworld.com
 Example URLs:
-  * http://www.wuxiaworld.com/novel/story-name
+  * https://www.wuxiaworld.com/novel/story-name
 
 ## Sites removed
 ...due to their disappearance or closing
@@ -788,6 +787,9 @@ Removed Nov 2017:
 Removed May 2018:
 - thealphagate.com, content moved to AO3.
 - harrypotterfanfiction.com
+
+Removed Jul 2018:
+- fanfiction.mugglenet.com
 
 ## Sites under consideration
 
