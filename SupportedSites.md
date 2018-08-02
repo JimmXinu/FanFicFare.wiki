@@ -163,6 +163,10 @@ Example URLs:
 Example URLs:
   * http://gravitytales.com/novel/a-story-name
 
+#### harrypotterfanfiction.com
+Example URLs:
+  * https://harrypotterfanfiction.com/viewstory.php?psid=1234
+
 #### hlfiction.net
 Example URLs:
   * https://hlfiction.net/viewstory.php?sid=1234
@@ -725,6 +729,10 @@ Example URLs:
 #### www.wraithbait.com
 Example URLs:
   * https://www.wraithbait.com/viewstory.php?sid=1234
+
+#### www.wuxiaworld.co
+Example URLs:
+  * http://www.wuxiaworld.co/story-name
 
 #### www.wuxiaworld.com
 Example URLs:

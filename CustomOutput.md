@@ -159,7 +159,7 @@ include one with `include_tocpage: true`.  If you choose to, you can
 configure the start and end html as well as each TOC entry.
 
 `tocpage_entry` has three values passed to it, `number` (the chapter
-number), `chapter` (the chapter name), and `index`, (the chapter number
+number), `chapter` (the chapter name), and `index04`, (the chapter number
 padded with 0's to four digits).  That's the way each chapter file is
 named.
 
@@ -177,8 +177,8 @@ tocpage_start:<?xml version="1.0" encoding="UTF-8"?>
  <div>
  <h3>Table of Contents</h3>
 
-## ${number}, ${index}("%04d"%${number}), ${chapter}
-tocpage_entry:<a href="file${index}.xhtml">${chapter}</a><br />
+## ${number}, ${index04}("%04d"%${number}), ${chapter}
+tocpage_entry:<a href="file${index04}.xhtml">${chapter}</a><br />
 
 ## metadata
 tocpage_end:
@@ -245,13 +245,13 @@ consistency, is injected between the `chapter_start` and `chapter_end`
 header and trailer.
 
 Three values are passed to each, `number` (the chapter number),
-`chapter` (the chapter name), and `index`, (the chapter number padded
+`chapter` (the chapter name), and `index04`, (the chapter number padded
 with 0's to four digits).  That's the way each chapter file/section is
 named.
 
 ```
 [epub]
-## ${number}, ${index}("%04d"%${number}), ${chapter}
+## ${number}, ${index04}("%04d"%${number}), ${chapter}
 chapter_start:<?xml version="1.0" encoding="UTF-8"?>
  <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
  <html xmlns="http://www.w3.org/1999/xhtml">
@@ -266,7 +266,7 @@ chapter_start:<?xml version="1.0" encoding="UTF-8"?>
  <body>
  <h3>${chapter}</h3>
 
-## ${number}, ${index}("%04d"%${number}), ${chapter}
+## ${number}, ${index04}("%04d"%${number}), ${chapter}
 chapter_end:
  </body>
  </html>
@@ -401,13 +401,13 @@ consistency and MOBI limitations, is injected between the
 `chapter_start` and `chapter_end` header and trailer.
 
 Three values are passed to each, `number` (the chapter number),
-`chapter` (the chapter name), and `index`, (the chapter number padded
+`chapter` (the chapter name), and `index04`, (the chapter number padded
 with 0's to four digits).  That's the way each chapter file/section is
 named.
 
 ```
 [mobi]
-## ${number}, ${index}("%04d"%${number}), ${chapter}
+## ${number}, ${index04}("%04d"%${number}), ${chapter}
 chapter_start:<?xml version="1.0" encoding="UTF-8"?>
  <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
  <html xmlns="http://www.w3.org/1999/xhtml">
@@ -417,7 +417,7 @@ chapter_start:<?xml version="1.0" encoding="UTF-8"?>
  <body>
  <h3>${chapter}</h3>
 
-## ${number}, ${index}("%04d"%${number}), ${chapter}
+## ${number}, ${index04}("%04d"%${number}), ${chapter}
 chapter_end:
  </body>
  </html>
@@ -550,7 +550,7 @@ An explicit Table of Contents page is typically included in html.  You
 can configure the start and end HTML as well as each TOC entry.
 
 `tocpage_entry` has three values passed to it, `number`, the chapter
-number, `chapter`, the chapter name, and `index`, the chapter number
+number, `chapter`, the chapter name, and `index04`, the chapter number
 padded with 0's to four digits.  That's the way each chapter file is
 named.
 
@@ -561,9 +561,9 @@ tocpage_start:
  <a name="TOCTOP"><h2>Table of Contents</h2>
  <p>
 
-# ${number}, ${index}("%04d"%${number}), ${chapter}
+# ${number}, ${index04}("%04d"%${number}), ${chapter}
 tocpage_entry:
- <a href="#section${index}">${chapter}</a><br />
+ <a href="#section${index04}">${chapter}</a><br />
 
 # metadata
 tocpage_end:
@@ -582,18 +582,18 @@ consistency, is injected between the `chapter_start` and `chapter_end`
 header and trailer.
 
 Three values are passed to each, `number` (the chapter number),
-`chapter` (the chapter name), and `index`, (the chapter number padded
+`chapter` (the chapter name), and `index04`, (the chapter number padded
 with 0's to four digits).  That's the way each chapter file/section is
 named.
 
 
 ```
 [html]
-## ${number}, ${index}("%04d"%${number}), ${chapter}
+## ${number}, ${index04}("%04d"%${number}), ${chapter}
 chapter_start:
- <a name="section${index}"><h2>${chapter}</h2></a>
+ <a name="section${index04}"><h2>${chapter}</h2></a>
 
-## ${number}, ${index}("%04d"%${number}), ${chapter}
+## ${number}, ${index04}("%04d"%${number}), ${chapter}
 chapter_end:
 ```
 
@@ -736,7 +736,7 @@ block (`tocpage_end`), and `tocpage_entry` that is used to display
 each chapter.
 
 `tocpage_entry` has three values passed to it, `number`, the chapter
-number, `chapter`, the chapter name, and `index`, the chapter number
+number, `chapter`, the chapter name, and `index04`, the chapter number
 padded with 0's to four digits.  That's the way each chapter file is
 named.
 
@@ -749,7 +749,7 @@ tocpage_start:
  %(newline)s
  %(newline)s
 
-# ${number}, ${index}("%04d"%${number}), ${chapter}
+# ${number}, ${index04}("%04d"%${number}), ${chapter}
 tocpage_entry:
  ${chapter}
  %(newline)s
@@ -769,13 +769,13 @@ The chapter HTML from the source site, converted to text, is injected
 between the `chapter_start` and `chapter_end` header and trailer.
 
 Three values are passed to each, `number` (the chapter number),
-`chapter` (the chapter name), and `index`, (the chapter number padded
+`chapter` (the chapter name), and `index04`, (the chapter number padded
 with 0's to four digits).  That's the way each chapter file/section is
 named--not really useful to txt.
 
 ```
 [txt]
-## ${number}, ${index}("%04d"%${number}), ${chapter}
+## ${number}, ${index04}("%04d"%${number}), ${chapter}
 chapter_start:
  %(newline)s
       ${chapter}
@@ -783,7 +783,7 @@ chapter_start:
  %(newline)s
  %(newline)s
 
-## ${number}, ${index}("%04d"%${number}), ${chapter}
+## ${number}, ${index04}("%04d"%${number}), ${chapter}
 chapter_end:
 ```
 
