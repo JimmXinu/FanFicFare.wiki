@@ -66,10 +66,6 @@ Example URLs:
   * https://dark-solace.org/elysian/viewstory.php?sid=1234
   * https://dark-solace.org/elysian/viewstory.php?sid=1234&chapter=2
 
-#### dramione.org
-Example URLs:
-  * http://dramione.org/viewstory.php?sid=1234
-
 #### efiction.esteliel.de
 Example URLs:
   * http://efiction.esteliel.de/viewstory.php?sid=1234
@@ -179,11 +175,6 @@ Example URLs:
 Example URLs:
   * https://imagine.e-fic.com/viewstory.php?sid=1234
 
-#### imrightbehindyou.com
-Example URLs:
-  * http://imrightbehindyou.com/viewstory.php?sid=1234
-  * http://imrightbehindyou.com/viewstory.php?sid=1234&chapter=2
-
 #### inkbunny.net
 Example URLs:
   * https://inkbunny.net/s/=1234567
@@ -241,10 +232,6 @@ Example URLs:
 Example URLs:
   * http://mujaji.net/repository/viewstory.php?sid=1234
 
-#### national-library.net
-Example URLs:
-  * http://national-library.net/viewstory.php?storyid=1234
-
 #### ncisfic.com
 Example URLs:
   * http://ncisfic.com/viewstory.php?storyid=1234
@@ -267,10 +254,6 @@ Example URLs:
 Example URLs:
   * http://ninelivesarchive.com/viewstory.php?sid=1234
 
-#### nocturnal-light.net
-Example URLs:
-  * http://nocturnal-light.net/fanfiction/story/1234
-
 #### noveltrove.com
 Example URLs:
   * https://noveltrove.com/story/12345/astoryname
@@ -291,10 +274,6 @@ Example URLs:
 #### quotev.com
 Example URLs:
   * https://www.quotev.com/story/1234
-
-#### royalroadl.com
-Example URLs:
-  * https://royalroadl.com/fiction/3056
 
 #### samandjack.net
 Example URLs:
@@ -396,10 +375,6 @@ Example URLs:
 Example URLs:
   * https://voracity2.e-fic.com/viewstory.php?sid=1234
 
-#### writing.whimsicalwanderings.net
-Example URLs:
-  * http://writing.whimsicalwanderings.net/viewstory.php?sid=1234
-
 #### www.13hours.org
 Example URLs:
   * http://www.13hours.org/fanfiction/viewstory.php?sid=1234
@@ -447,10 +422,6 @@ Example URLs:
 Example URLs:
   * http://www.aneroticstory.com/story/StoryTitle/
 
-#### www.area52hkh.net
-Example URLs:
-  * http://www.area52hkh.net/folder/author/astoryname.php
-
 #### www.artemis-fowl.com
 Example URLs:
   * http://www.artemis-fowl.com/fanfiction/viewstory.php?sid=1234
@@ -477,10 +448,6 @@ Example URLs:
 #### www.deepinmysoul.net
 Example URLs:
   * https://www.deepinmysoul.net/fiction/viewstory.php?sid=1234
-
-#### www.destinysgateway.com
-Example URLs:
-  * http://www.destinysgateway.com/viewstory.php?sid=1234
 
 #### www.dokuga.com
 Example URLs:
@@ -536,11 +503,6 @@ Example URLs:
 Example URLs:
   * https://www.ficbook.net/readfic/12345
   * https://www.ficbook.net/readfic/93626/246417#part_content
-
-#### www.fiction.thebrokenworld.org
-Example URLs:
-  * http://www.fiction.thebrokenworld.org/viewstory.php?sid=1234
-  * http://www.fiction.thebrokenworld.org/viewstory.php?sid=1234&chapter=2
 
 #### www.fictionalley.org
 Example URLs:
@@ -636,6 +598,10 @@ Example URLs:
 #### www.qaf-fic.com
 Example URLs:
   * https://www.qaf-fic.com/atp/viewstory.php?sid=1234
+
+#### www.royalroad.com
+Example URLs:
+  * https://www.royalroad.com/fiction/3056
 
 #### www.scarvesandcoffee.net
 Example URLs:
