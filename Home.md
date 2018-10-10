@@ -49,7 +49,7 @@ Most, but not all of the same features and options are available in the web vers
 
 ## Command Line Interface (CLI) version
 
-Rather being delivered as a zip file with dependencies included, FanFicFare is now delivered as a proper `pip` Python package.  It's been tested on Python 2.6 and 2.7, but not on Python 3.
+Rather being delivered as a zip file with dependencies included, FanFicFare is now delivered as a proper `pip` Python package.  It's been tested on Python 2.7 and 3.6 and higher.
 
 `pip install FanFicFare`
 
