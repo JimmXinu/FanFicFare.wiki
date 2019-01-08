@@ -84,6 +84,19 @@ replacement is done.
  characters=>Sam W\.=>Sam Winchester&&category=>Supernatural
 ```
 
+Starting 2019Jan, `replace_metadata` conditionals can use `==`, `=!`,
+`!=` and `!~` instead of `=>` (which is equivalent to `=~`).
+
+Also as of 2019Jan, conditional checks are done against each item in
+metadata lists.  Before that, they checked the _string_ made from the
+list.  So `&&category==Transformers` will now match a story with
+`category` = `The Lord of the Rings`, `Transformers` whereas before it
+would not.  If you want to be able to still use the whole string
+method, you can use `<entry>_LIST`, eg, `category_LIST` to get `The
+Lord of the Rings, Transformers` as a single string.
+
+You can use `conditionals_use_lists:false` to get the old behavior.
+
 Replacements are applied in order--so plan accordingly.
 
 Another tip: If you want to be able to test your patterns without
