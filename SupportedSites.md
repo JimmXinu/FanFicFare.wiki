@@ -33,10 +33,6 @@ Example URLs:
 Example URLs:
   * http://ashwinder.sycophanthex.com/viewstory.php?sid=1234
 
-#### asr3.slashzone.org
-Example URLs:
-  * http://asr3.slashzone.org/archive/viewstory.php?sid=1234
-
 #### bloodshedverse.com
 Example URLs:
   * https://bloodshedverse.com/stories.php?go=read&no=1234
@@ -93,10 +89,6 @@ Example URLs:
 #### fanfiction-junkies.de
 Example URLs:
   * http://fanfiction-junkies.de/efiction/viewstory.php?sid=1234
-
-#### fanfiction.tenhawkpresents.com
-Example URLs:
-  * http://fanfiction.tenhawkpresents.com/viewstory.php?sid=1234
 
 #### fannation.shades-of-moonlight.com
 Example URLs:
@@ -193,10 +185,6 @@ Example URLs:
   * http://lcfanfic.com/stories/2017/html/a-story-name
   * http://lcfanfic.com/stories/_earliest/html/a-story-name
 
-#### lightnovelgate.com
-Example URLs:
-  * https://lightnovelgate.com/novel/astoryname
-
 #### literotica.com
 Example URLs:
   * http://www.literotica.com/s/story-title
@@ -228,10 +216,6 @@ Example URLs:
   * http://mtt.just-once.net/fanfiction/viewstory.php?sid=1234
   * http://mtt.just-once.net/fanfiction/viewstory.php?sid=1234&chapter=2
 
-#### mujaji.net
-Example URLs:
-  * http://mujaji.net/repository/viewstory.php?sid=1234
-
 #### ncisfic.com
 Example URLs:
   * http://ncisfic.com/viewstory.php?storyid=1234
@@ -253,6 +237,10 @@ Example URLs:
 #### ninelivesarchive.com
 Example URLs:
   * http://ninelivesarchive.com/viewstory.php?sid=1234
+
+#### novelonlinefull.com
+Example URLs:
+  * https://novelonlinefull.com/novel/astoryname
 
 #### noveltrove.com
 Example URLs:
@@ -353,11 +341,6 @@ Example URLs:
   * http://themasque.net/wiktt/efiction/viewstory.php?sid=1234
   * http://themasque.net/efiction/viewstory.php?sid=1234
 
-#### tolkienfanfiction.com
-Example URLs:
-  * http://www.tolkienfanfiction.com/Story_Read_Head.php?STid=1034
-  * http://www.tolkienfanfiction.com/Story_Read_Chapter.php?CHid=4945
-
 #### trekfanfiction.net
 Example URLs:
   * https://trekfanfiction.net/category/author/a-story-name/
@@ -366,10 +349,6 @@ Example URLs:
 Example URLs:
   * https://trekiverse.org/efiction/viewstory.php?sid=1234
   * https://efiction.trekiverse.org/viewstory.php?sid=1234
-
-#### unknowableroom.org
-Example URLs:
-  * http://unknowableroom.org/1234/1
 
 #### voracity2.e-fic.com
 Example URLs:
@@ -421,10 +400,6 @@ Example URLs:
 #### www.aneroticstory.com
 Example URLs:
   * http://www.aneroticstory.com/story/StoryTitle/
-
-#### www.artemis-fowl.com
-Example URLs:
-  * http://www.artemis-fowl.com/fanfiction/viewstory.php?sid=1234
 
 #### www.asexstories.com
 Example URLs:
@@ -531,6 +506,10 @@ Example URLs:
 Example URLs:
   * http://www.giantessworld.net/viewstory.php?sid=1234
   * http://www.giantessworld.net/viewstory.php?sid=1234&chapter=2
+
+#### www.hentai-foundry.com
+Example URLs:
+  * https://www.hentai-foundry.com/stories/user/Author/12345/Story-Title
 
 #### www.ik-eternal.net
 Example URLs:
