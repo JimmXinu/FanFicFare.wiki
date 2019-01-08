@@ -20,6 +20,15 @@
 ## metakey[,metakey]==exactvalue&&conditionalkey==exactcondvalue
 ## metakey[,metakey]=~regex&&conditionalkey==exactcondvalue
 ## metakey[,metakey]==exactvalue&&conditionalkey=~condregex
+
+## When set true, conditionals for both replace_metadata and
+## Include/Exclude metadata will check against each list value rather
+## than the entire list as a string which was the case prior to this
+## change (~Dec 2018).  replace_metadata conditionals (after &&) can
+## also now use ==, !=, =~ and !~.  => is the same as =~ .)
+## Set false to get the old behavior.  You can also compare the list
+## as string by using <entry>_LIST, such as category_LIST
+conditionals_use_lists:true
 ```
 
 Well, I set out to make a simple way to include or exclude metadata
@@ -123,6 +132,16 @@ exclude_metadata_pre:
  characters=~Bucky&&category=~(Marvel|Captain America|Avengers)
 ```
 
+As of 2019Jan, conditional checks are done against each item in
+metadata lists.  Before that, they checked the _string_ made from the
+list.  So in the example above, `&&category==The Hobbit` will now
+match a story with `category` = `The Hobbit`, `The Lord of the Rings`
+whereas before it would not.  If you want to be able to still use the
+whole string method, you can use `<entry>_LIST`, eg, `category_LIST` to get
+`The Hobbit, The Lord of the Rings` as a single string in the example above.
+
+You can use `conditionals_use_lists:false` to get the old behavior.
+
 Note that include is applied first, then exclude.
 
 ```
@@ -156,12 +175,12 @@ include_metadata_post:
 
 **NOTE:** The way it works is that include/exclude\_pre then replace\_metadata 
 then include/exclude\_post are applied to **each metadata entry** as it's used, 
-not all metadata as a whole.  When using replace\_metadata conditional clauses (see
+*not* all metadata as a whole.  When using replace\_metadata conditional clauses (see
 [ReplaceMetadata](https://github.com/JimmXinu/FanFicFare/wiki/ReplaceMetadata)), be 
 aware that the include/exclude\_metadata for _both_ pre _and_ post will already be 
 applied to the metadata entries you are using in the conditional.
 
-Now one last twist.  In addition to == and =~ to match exact strings
+Now one more twist.  In addition to == and =~ to match exact strings
 and regex, you can also use != and !~ to **negate** the match.  Much of
 what you can do with negated matches can be done by include/exclude,
 but some things can't.  Don't go crazy with negated matches--Figuring
