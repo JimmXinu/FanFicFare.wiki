@@ -95,13 +95,9 @@ Example URLs:
   * http://fannation.shades-of-moonlight.com/archive/viewstory.php?sid=1234
   * http://fannation.shades-of-moonlight.com/archive/viewstory.php?sid=1234&chapter=2
 
-#### fhsarchive.com
-Example URLs:
-  * https://fhsarchive.com/autoarchive/viewstory.php?sid=1234
-  * https://fhsarchive.com/autoarchive/viewstory.php?sid=1234&chapter=2
-
 #### fictionhunt.com
 Example URLs:
+  * https://fictionhunt.com/stories/1a1a1a/story-title
   * http://fictionhunt.com/read/1234/1
 
 #### fictionmania.tv
@@ -122,10 +118,6 @@ Example URLs:
   * http://finestories.com/s/1234:4010
   * https://finestories.com/s/1234
   * https://finestories.com/s/1234:4010
-
-#### firefly.populli.org
-Example URLs:
-  * https://firefly.populli.org/archive/999/astoryname.shtml
 
 #### forum.questionablequesting.com
 Example URLs:
@@ -215,10 +207,6 @@ Example URLs:
 Example URLs:
   * http://mtt.just-once.net/fanfiction/viewstory.php?sid=1234
   * http://mtt.just-once.net/fanfiction/viewstory.php?sid=1234&chapter=2
-
-#### ncisfic.com
-Example URLs:
-  * http://ncisfic.com/viewstory.php?storyid=1234
 
 #### ncisfiction.com
 Example URLs:
@@ -424,6 +412,10 @@ Example URLs:
 Example URLs:
   * https://www.deepinmysoul.net/fiction/viewstory.php?sid=1234
 
+#### www.destinysgateway.com
+Example URLs:
+  * http://www.destinysgateway.com/viewstory.php?sid=1234
+
 #### www.dokuga.com
 Example URLs:
   * http://www.dokuga.com/fanfiction/story/1234/1
@@ -546,6 +538,11 @@ Example URLs:
 #### www.midnightwhispers.net
 Example URLs:
   * https://www.midnightwhispers.net/viewstory.php?sid=1234
+
+#### www.mugglenetfanfiction.com
+Example URLs:
+  * http://www.mugglenetfanfiction.com/viewstory.php?sid=1234
+  * http://www.mugglenetfanfiction.com/viewstory.php?sid=1234&chapter=2
 
 #### www.naiceanilme.net
 Example URLs:
@@ -677,7 +674,7 @@ Example URLs:
 
 #### www.wuxiaworld.co
 Example URLs:
-  * http://www.wuxiaworld.co/story-name
+  * https://www.wuxiaworld.co/story-name
 
 #### www.wuxiaworld.com
 Example URLs:
@@ -743,6 +740,9 @@ Removed May 2018:
 
 Removed Jul 2018:
 - fanfiction.mugglenet.com
+
+Removed Apr 2019:
+- ncisfic.com
 
 ## Sites under consideration
 
