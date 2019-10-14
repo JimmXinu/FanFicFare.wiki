@@ -161,7 +161,7 @@ Example URLs:
 
 #### inkbunny.net
 Example URLs:
-  * https://inkbunny.net/s/=1234567
+  * https://inkbunny.net/s/1234567
 
 #### it-could-happen.net
 Example URLs:
@@ -331,7 +331,7 @@ Example URLs:
 
 #### trekfanfiction.net
 Example URLs:
-  * https://trekfanfiction.net/category/author/a-story-name/
+  * https://trekfanfiction.net/author/a-story-name/
 
 #### trekiverse.org
 Example URLs:
@@ -603,6 +603,11 @@ Example URLs:
 #### www.sugarquill.net
 Example URLs:
   * http://www.sugarquill.net/read.php?storyid=1234
+
+#### www.swi.org.ru
+Example URLs:
+  * http://www.swi.org.ru/mlp-fim/story/11341/
+  * http://www.swi.org.ru/mlp-fim/story/11341/chapter1.html
 
 #### www.thedelphicexpanse.com
 Example URLs:
