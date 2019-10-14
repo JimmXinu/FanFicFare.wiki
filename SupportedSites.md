@@ -804,7 +804,6 @@ Another suggestion from a user is [Readability.com](http://readability.com/).  S
 * www.ralst.com - Again, no metadata or story system, just a web site
 * forums.naughty-seduction.net - A forum, not a story hosting system.  No metadata and no good way to tell the difference between story/chapter posts and comments.
 * www.peephut.org/fics.html - No metadata or story system, just a web site
-* wattpad.com - Javascript page loading makes it particularly difficult. (Was previously "Entirely too much copyright.")  As of Jul 9, 2013 wattpad.com has already requested another fanfic ebook generator (flagfic.com) stop using their content.
 * www.asstr.org/~Kristen/ - Site is back, but my spot checks found only text files.  FanFicFare isn't equipped to deal with text input, only HTML.
 * dracobigbang.accio.nu - Very small and not an eFiction site.
 * perusingtheshelves.com - a forum site, not a story hosting system.  No metadata and no good way to tell the difference between story/chapter posts and comments.
