@@ -184,11 +184,6 @@ Example URLs:
   * http://portuguese.literotica.com/s/story-title
   * http://german.literotica.com/s/story-title
 
-#### lotrfanfiction.com
-Example URLs:
-  * http://lotrfanfiction.com/viewstory.php?sid=1234
-  * http://lotrfanfiction.com/viewstory.php?sid=1234&chapter=2
-
 #### lumos.sycophanthex.com
 Example URLs:
   * http://lumos.sycophanthex.com/viewstory.php?sid=1234
@@ -281,7 +276,7 @@ Example URLs:
 
 #### spikeluver.com
 Example URLs:
-  * https://spikeluver.com/SpuffyRealm/viewstory.php?sid=1234
+  * http://spikeluver.com/SpuffyRealm/viewstory.php?sid=1234
 
 #### starslibrary.net
 Example URLs:
@@ -316,8 +311,8 @@ Example URLs:
 
 #### thehookupzone.net
 Example URLs:
-  * https://thehookupzone.net/CriminalMinds/viewstory.php?sid=1234
-  * https://thehookupzone.net/CriminalMinds/viewstory.php?sid=1234&chapter=2
+  * http://thehookupzone.net/CriminalMinds/viewstory.php?sid=1234
+  * http://thehookupzone.net/CriminalMinds/viewstory.php?sid=1234&chapter=2
 
 #### themaplebookshelf.com
 Example URLs:
@@ -341,11 +336,6 @@ Example URLs:
 #### voracity2.e-fic.com
 Example URLs:
   * https://voracity2.e-fic.com/viewstory.php?sid=1234
-
-#### www.13hours.org
-Example URLs:
-  * http://www.13hours.org/fanfiction/viewstory.php?sid=1234
-  * http://www.13hours.org/fanfiction/viewstory.php?sid=1234&chapter=2
 
 #### www.adastrafanfic.com
 Example URLs:
@@ -634,10 +624,6 @@ Example URLs:
   * https://www.tthfanfic.org/T-99999999/Story-1234-1/Author+Story+Title.htm
   * https://www.tthfanfic.org/story.php?no=12345
 
-#### www.twilightarchives.com
-Example URLs:
-  * http://www.twilightarchives.com/read/1234
-
 #### www.twilighted.net
 Example URLs:
   * http://www.twilighted.net/viewstory.php?sid=1234
@@ -748,6 +734,11 @@ Removed Jul 2018:
 
 Removed Apr 2019:
 - ncisfic.com
+
+Removed Nov 2019:
+- twilightarchives.com, closed as per web site.
+- lotrfanfiction.com, closed as per web site.
+- www.13hours.org, content moved to AO3.
 
 ## Sites under consideration
 
