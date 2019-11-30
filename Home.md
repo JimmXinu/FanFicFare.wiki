@@ -54,7 +54,7 @@ I continued to support the web service in recent years as a legacy for the users
 
 I plan to continue maintaining the Calibre Plugin and Python CLI versions of FanFicFare. But at this point, I'm shutting down the web service.
 
-If you are interested in possibly taking over or web service, please join the conversation at the [FanFicFare Google Group](https://groups.google.com/group/fanfic-downloader). 
+If you are interested in possibly taking over or creating your own web service, please join the conversation at the [FanFicFare Google Group](https://groups.google.com/group/fanfic-downloader). 
 
 ## Command Line Interface (CLI) version
 
