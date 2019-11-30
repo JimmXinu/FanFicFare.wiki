@@ -38,14 +38,23 @@ obtained from within calibre itself, or in the Mobile Read
 
 ## Web service version
 
-A web service version, powered by Google's AppEngine, can be found
-here: [http://fanficfare.appspot.com]
+### Important Notice about Web Service Version
 
-Most, but not all of the same features and options are available in the web version.
+Starting Nov 30, Google will only allow me to update the web service if I give them a way to bill me for 'building' the app.
 
-### Additional features of the web service
+And once they have a way to bill me, they will charge when the service goes past the free limit unless manually turned off each time or more draconian scaling settings are used:
 
-  * Retains recent downloads for a day making it easy to start a download from PC and retrieve it on iPad, for example.
+> If you are currently relying on the free tier as a cost control mechanism, you will need to make a configuration change to maintain the current behavior. You must set a Cloud Budget Alert and manually shut off your app, or set the max_instances setting to 1 in app.yaml to never go above the free tier.
+
+On Friday Nov 15, 2019, I uploaded the new version with the _max_instances:1_ setting recommended. The service has been 'Over Quota' every time I've looked since then.
+
+I maintain FanFicFare as a hobby and for my own use. When I inherited the project from the original developer (Roman Kirillov), it already had the web service running on Google App Engine associated with it.
+
+I continued to support the web service in recent years as a legacy for the users who can't run the CLI or Calibre versions. But I'm not interested in spending my money on it, or dealing with the accounting and possible tax implications of collecting donations to run it.
+
+I plan to continue maintaining the Calibre Plugin and Python CLI versions of FanFicFare. But at this point, I'm shutting down the web service.
+
+If you are interested in possibly taking over or web service, please join the conversation at the [FanFicFare Google Group](https://groups.google.com/group/fanfic-downloader). 
 
 ## Command Line Interface (CLI) version
 
@@ -74,9 +83,7 @@ Run `fanficfare -h` from command-line.
 
 [PluginWithReadingList]: PluginWithReadingList
 
-[http://fanficfare.appspot.com]: http://fanficfare.appspot.com
-
-[code.google project]: https://code.google.com/p/fanficdownloader/
+[FanFicFare maillist]: https://groups.google.com/group/fanfic-downloader
 
 ### AutomatedFanfic for FanFicFare CLI
 
