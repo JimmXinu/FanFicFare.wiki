@@ -139,8 +139,7 @@ personal.ini] for how to achieve this.
 
 **Note:** The `include_images` and related options are only available
 in EPUB and HTML output formats in Plugin and CLI.  Images cannot be
-included using the Web Service, or in MOBI or TXT.  I recommend that
-you use EPUB output in Calibre and convert to get images in other
+included in MOBI or TXT.  I recommend that you use EPUB output in Calibre and convert to get images in other
 formats.
 
 #### Does FanFicFare do any processing to included images?
@@ -161,8 +160,6 @@ them converted to grayscale for additional (minor) space savings.
 By default, any transparency in the images will be filled with
 `background_color`.  You can add `remove_transparency: false` in your
 `personal.ini` if you want keep the transparency.
-
-The Web service doesn't include images.
 
 The Calibre plugin includes an image processing library.
 
@@ -348,9 +345,6 @@ metadata and add a 'url:' identifier.  Eg:
 For CLI, back up your `personal.ini` file as you would any other file.
 You're already backing up your home directory and fanfiction library,
 right?
-
-For Web Service, copy/paste a copy of your personal settings to a file
-somewhere.
 
 For Calibre plugin, FanFicFare keeps your settings in the Calibre
 library database--you backup your Calibre libraries, right?
@@ -609,8 +603,6 @@ plugin.
 The name `personal.ini` is a reference to the file in the CLI, the
 earliest version of FanFicFare.
 
-**Web service:** <http://fanficfare.appspot.com/editconfig>
-
 **Calibre Plugin:** Click FanFicFare -> Configure Plugin ->
 personal.ini tab -> Edit personal.ini button.
 
@@ -625,9 +617,6 @@ directory and initial file.
 The primary place where all the `personal.ini` options are documented
 is the `defaults.ini` file.
 
-For web service users, `default.ini` is displayed below the
-`personal.ini` box on the [editconfig] page.
-
 For CLI users, `default.ini` is installed with the package files, but
 that location varies depending on your OS and setup.  You can always
 view the [defaults.ini] file online.
@@ -635,7 +624,7 @@ view the [defaults.ini] file online.
 For calibre plugin users, there's a button on the `personal.ini`
 Configuration tab that will display the plugin's `defaults.ini`.
 (Note that the plugin `defaults.ini` is not identical to the one used
-by the web service and CLI.)
+by the CLI.)
 
 #### My settings in `personal.ini` disappeared after updating the Calibre plugin - what happened?
 
@@ -775,15 +764,10 @@ fails. Sometimes, the only answer is to try again later.
 
 If you use the Calibre plugin, it's best to use the [plugin forum].
 It's not uncommon for beta versions of FanFicFare to be available for
-testing on the [plugin forum] before it's released for the Web Service
-and CLI.
+testing on the [plugin forum] before it's released for the CLI.
 
 The general discussion [user group] is available for all users, but
 particularly those not interested in Calibre specifics.
-
-#### Where is the online Web Service version of FanFicFare?
-
-http://fanficfare.appspot.com.
 
 #### Which fan fiction websites are supported by FanFicFare?
 
@@ -823,22 +807,21 @@ FanFicFare?][Supportedsites] for more information.
 
 #### Why has the web service version of FanFicFare stopped working?
 
-The web service
-([fanficfare.appspot.com](http://fanficfare.appspot.com)) has a daily
-quota and it is likely this has been reached. It will usually start
-working again after a few hours.
+Starting Nov 30, 2019, Google will only allow me to update the web service if I give them a way to bill me for 'building' the app.
 
-In earlier days, when FanFicFare's first incarnation
-(fanficdownloader) was made into a web service, Google App Engine
-offered larger daily quotas to free projects.  (For a while, the
-original fanficdownloader developer (Roman) also paid for additional
-quota out of his own pocket.)
+And once they have a way to bill me, they will charge when the service goes past the free limit unless manually turned off each time or more draconian scaling settings are used:
 
-Now, the free quota is offered on a first-come, first-serve basis
-until it's used up for the day.
+> If you are currently relying on the free tier as a cost control mechanism, you will need to make a configuration change to maintain the current behavior. You must set a Cloud Budget Alert and manually shut off your app, or set the max_instances setting to 1 in app.yaml to never go above the free tier.
 
-Generally, it is recommended to use the Calibre plugin or command line
-(CLI) versions if you want to do more than occasional downloads.
+On Friday Nov 15, 2019, I uploaded the new version with the _max_instances:1_ setting recommended. The service has been 'Over Quota' every time I've looked since then.
+
+I maintain FanFicFare as a hobby and for my own use. When I inherited the project from the original developer (Roman Kirillov), it already had the web service running on Google App Engine associated with it.
+
+I continued to support the web service in recent years as a legacy for the users who can't run the CLI or Calibre versions. But I'm not interested in spending my money on it, or dealing with the accounting and possible tax implications of collecting donations to run it.
+
+I plan to continue maintaining the Calibre Plugin and Python CLI versions of FanFicFare. But at this point, I'm shutting down the web service.
+
+If you are interested in possibly taking over or creating your own web service, please join the conversation at the [FanFicFare Google Group](https://groups.google.com/group/fanfic-downloader). 
 
 #### Why don't you take donations to pay for more web service quota?
 
@@ -880,10 +863,6 @@ to MOBI.
 
 The Calibre plugin has an option to automatically convert new
 downloads or updates using Calibre's extremely good Convert feature.
-
-The Web Service includes a link to convertfiles.com, an ebook
-conversion service, for each finished epub.  (Which appears to also
-use Calibre's extremely good Convert feature.)
 
 #### Why does my Kindle never finish indexing some FanFicFare books? / Why do some FanFicFare books break search on my Kindle?
 
