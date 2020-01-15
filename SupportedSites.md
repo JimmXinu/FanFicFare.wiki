@@ -2,8 +2,7 @@
 
 These are the websites supported by FanFicFare.
 
-Also noted are some of the sites that are under consideration, sites
-that are not supported--sites that have been considered but
+Also noted are some of the sites that have been considered but
 rejected.
 
 New site requests, questions or comments can be posted on the [user group]
@@ -95,11 +94,6 @@ Example URLs:
 #### fanfiction-junkies.de
 Example URLs:
   * http://fanfiction-junkies.de/efiction/viewstory.php?sid=1234
-
-#### fannation.shades-of-moonlight.com
-Example URLs:
-  * http://fannation.shades-of-moonlight.com/archive/viewstory.php?sid=1234
-  * http://fannation.shades-of-moonlight.com/archive/viewstory.php?sid=1234&chapter=2
 
 #### fictionhunt.com
 Example URLs:
@@ -213,10 +207,6 @@ Example URLs:
 Example URLs:
   * https://ncisfiction.com/viewstory.php?sid=1234
   * https://ncisfiction.com/viewstory.php?sid=1234&chapter=2
-
-#### nfacommunity.com
-Example URLs:
-  * http://nfacommunity.com/viewstory.php?sid=1234
 
 #### nha.magical-worlds.us
 Example URLs:
@@ -746,40 +736,9 @@ Removed Nov 2019:
 - lotrfanfiction.com, closed as per web site.
 - www.13hours.org, content moved to AO3.
 
-## Sites under consideration
-
-* www.fanfic-fr.net - A large (36,963 stories) and apparently active site, but completely it's own system.  And in French.
-* www.rockfic.com - Fanfic about rock bands.  4.5k stories, appears active.  Appears to be eFiction, but uses odd URLs.
-* www.faramirfiction.com
-* www.ultimatehpfanfiction.com
-* unknowableroom.org
-* www.nickandgreg.net/desert_archive/index.php
-
-#### Possible, but more difficult than usual
-(IE, Nobody's volunteered yet.)
-
-Downloading stories from some fan fiction websites is potentially possible, but very difficult. Generally, the problem is picking the story out of the rest of the text. Some sites are just too complex - complex layout, embedded comments from readers, etc.
-
-* www.thecircuitarchive.com
-* www.ateamfanfic.org
-* www.xenafiction.net
-* spanderfiles.com - Again, it's own story system, this time it might just be HTML files with some conventions, but it appears to be consistent.  Very little metadata.
-* www.wolverineandrogue.com/fic/ - FanFicFare already supports www.wolverineandrogue.com/wrfa/, the 'new' version.  Supporting a second, different fanfic system on the same domain name (wolverineandrogue.com) is difficult for FanFicFare.  Between that, the fact it's the 'old' version, and that it lacks most of the metadata FanFicFare usually collects makes this a low priority.
-* chromeandgunmetal.com/chrome - Looks like it is it's own story system.  Very little metadata available, plus already has PRC ebooks for download.
-* sofurry.com - It's own story system, which is only part of a larger site with many kinds of content.
-* bigclosetr.us/topshelf - It's own story system.
-* wolfpub.org - It's own story system.
-* www.t-s-s-a.com - It's own story system, minimal metadata, no author pages.
-* www.jasmydae.com - Difficult to get chapter text.
-
-#### Insufficient interest/updates
-* mvsfiction.com - 8 stories
-* labyrinth.retrogression.org - 99 stories
-* ericnorthman.net/fanfic - 487 stories
-* bigblock.westwingstories.com - last updated 2005
-* adifferentforest.net - (adifferentforest.com is now a malware site) adifferentforest.net/Fiction does have stories, but it appears to be small (all stories fit on one page) and not very active.
-* www.digital-quill.org - 342 stories, 3 updates in the last year
-* snarry.net - 272 stories, 2 updates in the last 9 months
+Removed Jan 2020:
+- nfacommunity.com, parked domain, last worked Dec2018.
+- fannation.shades-of-moonlight.com, parked domain, last worked Dec2018.
 
 ## Sites not supported
 
