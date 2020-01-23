@@ -8,7 +8,7 @@ other page, you can add it here.
 
 ---
 
-## Library backup
+## A CLI Library Update Script
 
 The FAQ completely correctly [admonishes](https://github.com/JimmXinu/FanFicFare/wiki/FAQs#user-content-why-shouldnt-i-just-select-my-entire-library-and-use-fanficfare-plugin-to-check-for-updates) against using FanFicFare for complete back up of whole library EPubs. However, the script below tries to be as considerate as possible: it checks only books which have been modified in the last ``$DAYS`` days, and it increases ``slow_down_sleep_time`` to very high number.
 
