@@ -12,6 +12,10 @@ For other questions, see [Frequently Asked Questions (FAQs)][FAQs].
 
 ## Supported sites
 
+#### archive.hpfanfictalk.com
+Example URLs:
+  * http://archive.hpfanfictalk.com/viewstory.php?sid=1234
+
 #### archive.shriftweb.org
 Example URLs:
   * http://archive.shriftweb.org/archive/123/astoryname.html
