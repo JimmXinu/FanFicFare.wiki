@@ -65,9 +65,9 @@ We also have a Google [user group] for all versions.
 
 I do _not_ recommend using FanFicFare that way. Checking for updates
 on dozens (or hundreds or thousands) of stories at once causes
-excessive traffic on the source site. fanfiction.net in particular has
-been known to block people's IP address if they generate too much
-traffic.
+excessive traffic on the source site. fanfiction.net and archiveofourown.org 
+in particular have been known to block people's IP address or refuse requests 
+if they generate too much traffic.
 
 Instead, I highly recommend that you 'follow' stories and use the
 sites' email notifications to inform you about updates and then update
