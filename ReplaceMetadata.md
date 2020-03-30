@@ -25,7 +25,7 @@
 
 replace_metadata:
  genre,category=>Sci-Fi=>SF
- Puella Magi Madoka Magica.* => Madoka
+ Puella Magi Madoka Magica.*=>Madoka
  Comedy=>Humor
  Crossover: (.*)=>\1
  title=>(.*)Great(.*)=>\1Moderate\2
