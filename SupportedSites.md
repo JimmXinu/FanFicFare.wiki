@@ -89,6 +89,10 @@ Example URLs:
 Example URLs:
   * http://fanfic.potterheadsanonymous.com/viewstory.php?sid=1234
 
+#### fanfic.tenhawkpresents.ink
+Example URLs:
+  * http://fanfic.tenhawkpresents.ink/viewstory.php?sid=1234
+
 #### fanfics.me
 Example URLs:
   * https://fanfics.me/fic1234
