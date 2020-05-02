@@ -254,6 +254,13 @@ Example URLs:
 Example URLs:
   * http://samandjack.net/fanfics/viewstory.php?sid=1234
 
+#### scifistories.com
+Example URLs:
+  * http://scifistories.com/s/1234
+  * http://scifistories.com/s/1234:4010
+  * https://scifistories.com/s/1234
+  * https://scifistories.com/s/1234:4010
+
 #### sebklaine.net
 Example URLs:
   * http://sebklaine.net/viewstory.php?sid=1234
