@@ -584,6 +584,10 @@ Example URLs:
 Example URLs:
   * http://www.scarvesandcoffee.net/viewstory.php?sid=1234
 
+#### www.silmarillionwritersguild.org
+Example URLs:
+  * https://www.silmarillionwritersguild.org/archive/home/viewstory.php?sid=123
+
 #### www.siye.co.uk
 Example URLs:
   * http://www.siye.co.uk/siye/viewstory.php?sid=1234
