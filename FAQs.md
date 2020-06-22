@@ -782,13 +782,6 @@ particularly those not interested in Calibre specifics.
 There's a separate [Supportedsites] page dedicated to listing the
 supported, suggested and rejected sites.
 
-If you wish to request a new site let us know through the user forum -
-see [Where do I find the discussion forum for
-FanFicFare?](#where-do-i-find-the-discussion-forum-for-fanficfare)
-
-We welcome users who want to learn and add support for their favorite
-sites themselves, too.
-
 #### Why do I need to login to Google to use the online (web) version of FanFicFare?
 
 This enables FanFicFare to store your customised [User
