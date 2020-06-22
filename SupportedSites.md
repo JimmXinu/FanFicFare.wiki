@@ -5,7 +5,7 @@ These are the websites supported by FanFicFare.
 Also noted are some of the sites that have been considered but
 rejected.
 
-New site requests, questions or comments can be posted on the [user group]
+Questions or comments can be posted on the [user group]
 or the [MobileRead forum for the calibre plugin][plugin forum].
 
 For other questions, see [Frequently Asked Questions (FAQs)][FAQs].
