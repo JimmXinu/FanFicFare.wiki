@@ -1,5 +1,13 @@
 # FanFicFare FAQs
 
+#### Please add site XYZ to FanFicFare?
+
+I rarely add new sites myself anymore for several reasons.
+
+Most, if not all, of the new sites requested these days are new fiction or translated fiction instead of fanfiction. Newer, more interactive sites are frequently more difficult to implement. And mostly, I ran out of ambition for adding sites I don't read myself years ago.
+
+These days new sites are mostly added by other people who want to read them. Which is kinda how it should be with an open source project, IMO. 
+
 #### I'm having SSL certificate errors--help?
 
 SSL is becoming more and more common.  But SSL certificates don't last 
