@@ -52,10 +52,6 @@ Example URLs:
 Example URLs:
   * http://chaos.sycophanthex.com/viewstory.php?sid=1234
 
-#### chireads.com
-Example URLs:
-  * https://chireads.com/category/translatedtales/Some-Title
-
 #### chosentwofanfic.com
 Example URLs:
   * http://chosentwofanfic.com/viewstory.php?sid=1234
