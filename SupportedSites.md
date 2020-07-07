@@ -54,7 +54,7 @@ Example URLs:
 
 #### chireads.com
 Example URLs:
-  * https://chireads.com/category/translatedtales/Some-Title
+  * https://chireads.com/category/translatedtales/story-name
 
 #### chosentwofanfic.com
 Example URLs:
@@ -69,10 +69,6 @@ Example URLs:
   * https://dark-solace.org/elysian/viewstory.php?sid=1234
   * https://dark-solace.org/elysian/viewstory.php?sid=1234&chapter=2
 
-#### efiction.esteliel.de
-Example URLs:
-  * http://efiction.esteliel.de/viewstory.php?sid=1234
-
 #### efpfanfic.net
 Example URLs:
   * https://efpfanfic.net/viewstory.php?sid=1234
@@ -80,6 +76,10 @@ Example URLs:
 #### erosnsappho.sycophanthex.com
 Example URLs:
   * http://erosnsappho.sycophanthex.com/viewstory.php?sid=1234
+
+#### faerie-archive.com
+Example URLs:
+  * http://faerie-archive.com/viewstory.php?sid=1234
 
 #### fanfic.castletv.net
 Example URLs:
@@ -245,10 +245,6 @@ Example URLs:
 Example URLs:
   * http://ponyfictionarchive.net/viewstory.php?sid=1234
   * http://explicit.ponyfictionarchive.net/viewstory.php?sid=1234
-
-#### pretendercentre.com
-Example URLs:
-  * https://pretendercentre.com/missingpieces/viewstory.php?sid=1234
 
 #### quotev.com
 Example URLs:
@@ -575,6 +571,10 @@ Example URLs:
 Example URLs:
   * https://www.potterfics.com/historias/12345
   * https://www.potterfics.com/historias/12345/capitulo-1
+
+#### www.pretendercentre.com
+Example URLs:
+  * https://www.pretendercentre.com/missingpieces/viewstory.php?sid=1234
 
 #### www.qaf-fic.com
 Example URLs:
