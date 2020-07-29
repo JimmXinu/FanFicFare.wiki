@@ -74,7 +74,7 @@ We also have a Google [user group] for all versions.
 I do _not_ recommend using FanFicFare that way. Checking for updates
 on dozens (or hundreds or thousands) of stories at once causes
 excessive traffic on the source site. fanfiction.net and archiveofourown.org 
-in particular have been known to block people's IP address or refuse requests 
+in particular, have been known to block people's IP address or refuse requests 
 if they generate too much traffic.
 
 Instead, I highly recommend that you 'follow' stories and use the
@@ -83,18 +83,18 @@ those specific stories.
 
 I also recommend using Update EPUB, not Overwrite, unless you have
 reason to believe that a particular story has changes in previous
-chapters.  Even for mobi file users, I recommend downloading to EPUB
+chapters.  Even for Mobi file users, I recommend downloading to EPUB
 and converting.
 
 I repeat, doing mass updates is not recommended. 
 
-#### How do I setup FanFicFare to read my story update notice emails for me?
+#### How do I setup FanFicFare to read my story update notification emails for me?
 
 First, you have to go into FanFicFare config on the new Email Settings
-tab and set your IMAP server, user and folder.  The folder must
+tab and set your IMAP server, user, and folder.  The folder must
 already exist. Use INBOX for your... inbox.  Or the name of the label
 for a Gmail label.  Your email account must allow IMAPS (IMAP with
-SSL). (I've only tested with Gmail--a Google Apps account, actually).
+SSL). (I've only tested with [Gmail](https://support.google.com/mail/answer/7126229?)--a Google Apps account, actually).
 
 You can choose whether you want FanFicFare to automatically mark those
 emails read.  It will only mark read emails it found story URLs in.
