@@ -111,7 +111,8 @@ libraries have different settings.
 
 ***WARNING*** There's very little data protection in Python--once you've
 given FanFicFare your password, any plugin or other part of Calibre
-could potentially read it if it knows to look for it.
+could potentially read it if it knows to look for it. Alternatively,
+if you use 2FA on Gmail you can use [Google App Passwords](https://support.google.com/accounts/answer/185833#app-passwords).
 
 #### Why am I having errors downloading from fanfiction.net?
 
