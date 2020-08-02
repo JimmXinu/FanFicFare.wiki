@@ -151,10 +151,6 @@ Example URLs:
   * http://gluttonyfiction.com/viewstory.php?sid=1234
   * http://gluttonyfiction.com/viewstory.php?sid=1234&chapter=2
 
-#### gravitytales.com
-Example URLs:
-  * http://gravitytales.com/novel/a-story-name
-
 #### harrypotterfanfiction.com
 Example URLs:
   * https://harrypotterfanfiction.com/viewstory.php?psid=1234
@@ -762,6 +758,9 @@ Removed Nov 2019:
 Removed Jan 2020:
 - nfacommunity.com, parked domain, last worked Dec2018.
 - fannation.shades-of-moonlight.com, parked domain, last worked Dec2018.
+
+Removed Aug 2020:
+- gravitytales.com, closed as per web site, now redirects to webnovel.com.
 
 ## Sites not supported
 
