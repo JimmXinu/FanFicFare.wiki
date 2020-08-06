@@ -3,7 +3,7 @@
 ### Command Line Interface(CLI)
 
 The CLI loads `personal.ini` files from the present working directory (`./personal.ini`), 
-`~/.fanficfare/personal.ini` and `~/.fanficdownloader/personal.ini` (for backward compatibility).  If you have both `~/.fanficfare/personal.ini` and `./personal.ini` both are read and used, but the contents of `./personal.ini` take precedence.
+`~/.fanficfare/personal.ini`, `$XDG_CONFIG_HOME/fanficfare/personal.ini` and `~/.fanficdownloader/personal.ini` (for backward compatibility), in that order of precedence.  IE, if you have both `~/.fanficfare/personal.ini` and `./personal.ini` both are read and used, but the contents of `./personal.ini` take precedence.
 
 ### Web Service
 
