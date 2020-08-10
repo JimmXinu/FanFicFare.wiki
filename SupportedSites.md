@@ -198,7 +198,7 @@ Example URLs:
 
 #### mcstories.com
 Example URLs:
-  * https://mcstories.com/StoryTitle
+  * https://mcstories.com/StoryTitle/
   * https://mcstories.com/StoryTitle/index.html
   * https://mcstories.com/StoryTitle/StoryTitle1.html
 
@@ -584,6 +584,10 @@ Example URLs:
 Example URLs:
   * http://www.scarvesandcoffee.net/viewstory.php?sid=1234
 
+#### www.scribblehub.com
+Example URLs:
+  * https://www.scribblehub.com/series/1234/storyname/
+
 #### www.silmarillionwritersguild.org
 Example URLs:
   * https://www.silmarillionwritersguild.org/archive/home/viewstory.php?sid=123
@@ -664,6 +668,7 @@ Example URLs:
 
 #### www.webnovel.com
 Example URLs:
+  * https://www.webnovel.com/book/story-title_123456789012345
   * https://www.webnovel.com/book/123456789012345
 
 #### www.whofic.com
