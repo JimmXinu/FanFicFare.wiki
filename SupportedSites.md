@@ -107,6 +107,13 @@ Example URLs:
 Example URLs:
   * http://fanfiction-junkies.de/efiction/viewstory.php?sid=1234
 
+#### fiction.live
+Example URLs:
+  * https://fiction.live/stories/Example-Story-Title/17CharacterIDhere/home
+  * https://fiction.live/stories/Example-Story-With-Long-ID/-20CharacterIDisHere
+  * https://fiction.live/Sci-fi/Example-Story-With-URL-Genre/17CharacterIDhere/
+  * https://fiction.live/stories/Example-Story-With-UUID/00000000-0000-4000-0000-000000000000/
+
 #### fictionhunt.com
 Example URLs:
   * https://fictionhunt.com/stories/1a1a1a/story-title
@@ -161,7 +168,7 @@ Example URLs:
 
 #### hpfanficarchive.com
 Example URLs:
-  * https://hpfanficarchive.com/stories/viewstory.php?sid=1234
+  * http://hpfanficarchive.com/stories/viewstory.php?sid=1234
 
 #### imagine.e-fic.com
 Example URLs:
@@ -340,9 +347,18 @@ Example URLs:
   * https://trekiverse.org/efiction/viewstory.php?sid=1234
   * https://efiction.trekiverse.org/viewstory.php?sid=1234
 
+#### valentchamber.com
+Example URLs:
+  * https://valentchamber.com/viewstory.php?sid=1234
+  * https://valentchamber.com/viewstory.php?sid=1234&chapter=2
+
 #### voracity2.e-fic.com
 Example URLs:
   * https://voracity2.e-fic.com/viewstory.php?sid=1234
+
+#### wuxiaworld.site
+Example URLs:
+  * https://wuxiaworld.site/novel/story-name
 
 #### www.adastrafanfic.com
 Example URLs:
@@ -650,11 +666,6 @@ Example URLs:
 #### www.utopiastories.com
 Example URLs:
   * http://www.utopiastories.com/code/show_story.asp/recid/1234
-
-#### www.valentchamber.com
-Example URLs:
-  * http://www.valentchamber.com/viewstory.php?sid=1234
-  * http://www.valentchamber.com/viewstory.php?sid=1234&chapter=2
 
 #### www.walkingtheplank.org
 Example URLs:
