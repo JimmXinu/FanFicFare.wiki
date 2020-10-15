@@ -12,10 +12,6 @@ For other questions, see [Frequently Asked Questions (FAQs)][FAQs].
 
 ## Supported sites
 
-#### archive.hpfanfictalk.com
-Example URLs:
-  * http://archive.hpfanfictalk.com/viewstory.php?sid=1234
-
 #### archive.shriftweb.org
 Example URLs:
   * http://archive.shriftweb.org/archive/123/astoryname.html
@@ -102,6 +98,10 @@ Example URLs:
   * https://fanfics.me/fic1234
   * https://fanfics.me/read.php?id=1234
   * https://fanfics.me/read.php?id=1234&chapter=2
+
+#### fanfictalk.com
+Example URLs:
+  * https://fanfictalk.com/archive/viewstory.php?sid=1234
 
 #### fanfiction-junkies.de
 Example URLs:
@@ -246,8 +246,8 @@ Example URLs:
 
 #### ponyfictionarchive.net
 Example URLs:
-  * http://ponyfictionarchive.net/viewstory.php?sid=1234
-  * http://explicit.ponyfictionarchive.net/viewstory.php?sid=1234
+  * https://ponyfictionarchive.net/viewstory.php?sid=1234
+  * https://explicit.ponyfictionarchive.net/viewstory.php?sid=1234
 
 #### quotev.com
 Example URLs:
@@ -571,6 +571,10 @@ Example URLs:
 Example URLs:
   * https://www.novelall.com/novel/a-story-name.html
 
+#### www.novelupdates.cc
+Example URLs:
+  * https://www.novelupdates.cc/story-name
+
 #### www.phoenixsong.net
 Example URLs:
   * https://www.phoenixsong.net/fanfiction/story/1234/
@@ -610,7 +614,7 @@ Example URLs:
 
 #### www.siye.co.uk
 Example URLs:
-  * http://www.siye.co.uk/siye/viewstory.php?sid=1234
+  * https://www.siye.co.uk/siye/viewstory.php?sid=1234
 
 #### www.squidge.org/peja
 Example URLs:
@@ -633,6 +637,11 @@ Example URLs:
 Example URLs:
   * http://www.swi.org.ru/mlp-fim/story/11341/
   * http://www.swi.org.ru/mlp-fim/story/11341/chapter1.html
+
+#### www.the-sietch.com
+Example URLs:
+  * https://www.the-sietch.com/index.php?threads/some-story-name.123456/
+  * https://www.the-sietch.com/index.php?posts/123456/
 
 #### www.thedelphicexpanse.com
 Example URLs:
