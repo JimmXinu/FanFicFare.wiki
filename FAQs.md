@@ -1,6 +1,6 @@
 # FanFicFare FAQs
 
-#### Please add site XYZ to FanFicFare?
+## Please add site XYZ to FanFicFare?
 
 I rarely add new sites myself anymore for several reasons.
 
@@ -8,7 +8,53 @@ Most, if not all, of the new sites requested these days are new fiction or trans
 
 These days new sites are mostly added by other people who want to read them. Which is kinda how it should be with an open source project, IMO. 
 
-#### I'm having SSL certificate errors--help?
+## How do I get the latest _released_ version of FanFicFare?
+
+**Calibre Plugin:**
+
+Once you have Calibre installed and running, inside Calibre, you can
+go to Preferences -> Get plug-ins to enhance Calibre.
+
+Calibre automatically notifies when an updated plugin is available,
+but this can be manually checked by following the above steps and
+choosing _Check for updated plugins_.
+
+FYI, anytime there's a new version of a plugin, there's a delay before
+it shows up on the official list of plugins that Calibre
+watches.
+
+Or you can download it from [the MobileRead forum for
+FanFicFare](http://www.mobileread.com/forums/showthread.php?t=259221)
+and then go to Preferences -> Plug-ins -> Load plug-in from file.
+It's not uncommon for test versions to be posted in the forum before
+they are released for general update.
+
+**Command Line Interface(CLI):**
+
+The CLI is now distributed as a `pip` package.  The most up to date
+instructions should be posted on the [Home] wiki page.
+
+We also have a [user group] for all versions.
+
+## How do I get the latest _test_ version of FanFicFare?
+
+FanFicFare is generally released only once a month, but there are 
+often many test versions (especially of the plugin) posted 
+between releases.  Note that these are _test_ versions--sometimes 
+they are buggy.
+
+**Calibre Plugin:**
+
+You can download the latest test version from [the MobileRead forum for
+FanFicFare](https://www.mobileread.com/forums/showthread.php?p=3084025&postcount=2)
+and then in Calibre, go to Preferences -> Plug-ins -> Load plug-in from file.
+
+**Command Line Interface(CLI):**
+
+The CLI test version is posted to testpypi.  To install it, use:
+`pip install --extra-index-url https://testpypi.python.org/pypi --upgrade FanFicFare`
+
+## I'm having SSL certificate errors--help?
 
 SSL is becoming more and more common.  But SSL certificates don't last 
 forever.  Lately, we've seen several users and more than one site 
@@ -33,7 +79,7 @@ site giving problems using the Microsoft browser (IE or Edge) on your
 computer.  That seems to automatically update the operating system's 
 certificate store and make things work again.
 
-#### Why rename the project?  What was wrong with FanFictionDownLoader(FFDL)?
+## Why rename the project?  What was wrong with FanFictionDownLoader(FFDL)?
 
 This project was first called [fanficdownloader][code.google project]
 and later FanFictionDownLoader(FFDL).  Neither name was especially
@@ -46,7 +92,7 @@ be shutdown and all projects would have to move to other hosting.
 If we were going to have to move anyway, that seemed a good time to
 also change the name to something a bit more unique.
 
-#### What is FanFicFare supposted to mean?
+## What is FanFicFare supposted to mean?
 
 'FanFic' is obvious.  While FanFicFare does support a few sites that
 host original works, the majority is fanfiction.
@@ -59,7 +105,7 @@ The 'Fare' part refers to the 'food' definition of 'fare':
   meals, sustenance, nourishment, nutriment, foodstuffs, provender,
   eatables, provisions
 
-#### How do I report problems or ask questions?
+## How do I report problems or ask questions?
 
 If you haven't found an answer here, then there are a couple ways to get
 in touch with us.
@@ -69,7 +115,7 @@ MobileRead is the most active discussion.
 
 We also have a Google [user group] for all versions.
 
-#### Why shouldn't I just select my entire library and use FanFicFare plugin to check for updates?
+## Why shouldn't I just select my entire library and use FanFicFare plugin to check for updates?
 
 I do _not_ recommend using FanFicFare that way. Checking for updates
 on dozens (or hundreds or thousands) of stories at once causes
@@ -88,7 +134,7 @@ and converting.
 
 I repeat, doing mass updates is not recommended. 
 
-#### How do I setup FanFicFare to read my story update notification emails for me?
+## How do I setup FanFicFare to read my story update notification emails for me?
 
 First, you have to go into FanFicFare config on the new Email Settings
 tab and set your IMAP server, user, and folder.  The folder must
@@ -114,7 +160,7 @@ given FanFicFare your password, any plugin or other part of Calibre
 could potentially read it if it knows to look for it. Alternatively,
 if you use 2FA on Gmail you can use [Google App Passwords](https://support.google.com/accounts/answer/185833#app-passwords).
 
-#### Why am I having errors downloading from fanfiction.net?
+## Why am I having errors downloading from fanfiction.net?
 
 The site fanfiction.net has apparently implemented a throttling system
 that blocks requests from users who make too many hits to their
@@ -129,7 +175,7 @@ But I still strongly recommend using email notifications for updates
 rather than using FanFicFare update to check for new chapters on lots
 of books.
 
-#### Can FanFicFare download a story containing images?
+## Can FanFicFare download a story containing images?
 
 Yes. You can choose whether to include the images or not, but only in
 the CLI and Calibre FanFicFare plugin versions and only in EPUB and
@@ -137,7 +183,7 @@ HTML formats.
 
 The following question has more details.
 
-#### A book I downloaded has images (online) but they are not there in the book
+## A book I downloaded has images (online) but they are not there in the book
 
 The Calibre FanFicFare plugin can turn on images with the _Include
 images in EPUBs_ checkbox in configuration.
@@ -151,7 +197,7 @@ in EPUB and HTML output formats in Plugin and CLI.  Images cannot be
 included in MOBI or TXT.  I recommend that you use EPUB output in Calibre and convert to get images in other
 formats.
 
-#### Does FanFicFare do any processing to included images?
+## Does FanFicFare do any processing to included images?
 
 By default, all images saved to EPUB are converted to jpeg to save
 size. Further, you can set what size to scale the images down to fit
@@ -178,7 +224,7 @@ processing packages are installed.
 You can also explicitly disable all image processing by adding
 `no_image_processing:true` to your `personal.ini`.
 
-#### Can FanFicFare download and set the downloaded books cover?
+## Can FanFicFare download and set the downloaded books cover?
 
 Yes, but only for EPUB and only in the CLI and Calibre FanFicFare
 plugin versions.
@@ -226,7 +272,7 @@ Cover](http://www.mobileread.com/forums/showthread.php?t=124219)
 plugin to set a cover image.  FanFicFare plugin can be configured
 to automatically call Generate Cover if no cover image was found.
 
-#### How can I keep FanFicFare from asking me if I am an adult all the time?
+## How can I keep FanFicFare from asking me if I am an adult all the time?
 
 Some sites require the user to confirm they are adult for adult
 content. You can, in your `personal.ini`, set `is_adult:true` in the
@@ -242,7 +288,7 @@ Code:
 is_adult:true
 ```
 
-#### Can FanFicFare remember my username and password for different sites?
+## Can FanFicFare remember my username and password for different sites?
 
 Some sites require login (or login for some rated stories).
 FanFicFare can prompt you each time, or you can save it in
@@ -268,7 +314,7 @@ It's recommended that you don't save usernames or passwords here that
 are sensitive--for example, if you are also an author and post your
 stories under that user.
 
-#### How can I edit stories after they are downloaded?
+## How can I edit stories after they are downloaded?
 
 If you don't intend to ever update the book using FanFicFare, you can
 do whatever you want to it.
@@ -309,7 +355,7 @@ Copy the modified story back into Calibre (or use Calibre's add books
 option), delete the original eBook, and convert the newly imported
 story to your desired eBook format.
 
-#### Why can't I use Sigil to edit Anthology EPUBs?
+## Why can't I use Sigil to edit Anthology EPUBs?
 
 FanFicFare essentially downloads each story separately and uses the
 EpubMerge plugin to merge them together.  On Anthology update, it
@@ -331,7 +377,7 @@ it as it would require too many changes to the way Sigil works.
 As of Apr 2015, there are reports that the problem persists, but I
 haven't tested it for myself.
 
-#### How do I add a URL to an Calibre existing book?
+## How do I add a URL to an Calibre existing book?
 
 FanFicFare will search inside the existing EPUB for a URL embedded in
 the book (in the dc: source tag).
@@ -349,7 +395,7 @@ If you already know the URL, you can edit the 'Ids:' field in Calibre
 metadata and add a 'url:' identifier.  Eg:
 `url:https://www.fanfiction.net/s/1111111/1/`
 
-#### How do I backup FanFicFare settings?
+## How do I backup FanFicFare settings?
 
 For CLI, back up your `personal.ini` file as you would any other file.
 You're already backing up your home directory and fanfiction library,
@@ -361,35 +407,7 @@ library database--you backup your Calibre libraries, right?
 Details of how to backup Calibre libraries are given in Calibre's User Guide -
 <http://manual.calibre-ebook.com/faq.html#how-do-i-backup-calibre>
 
-#### How do I get the latest version of FanFicFare?
-
-**Calibre Plugin:**
-
-Once you have Calibre installed and running, inside Calibre, you can
-go to Preferences -> Get plug-ins to enhance Calibre.
-
-Calibre automatically notifies when an updated plugin is available,
-but this can be manually checked by following the above steps and
-choosing _Check for updated plugins_.
-
-FYI, anytime there's a new version of a plugin, there's a delay before
-it shows up on the official list of plugins that Calibre
-watches.
-
-Or you can download it from [the MobileRead forum for
-FanFicFare](http://www.mobileread.com/forums/showthread.php?t=259221)
-and then go to Preferences -> Plug-ins -> Load plug-in from file.
-It's not uncommon for test versions to be posted in the forum before
-they are released for general update.
-
-**Command Line Interface(CLI):**
-
-The CLI is now distributed as a `pip` package.  The most up to date
-instructions should be posted on the [Home] wiki page.
-
-We also have a [user group] for all versions.
-
-#### Why does the book Summary have strange HTML in it?
+## Why does the book Summary have strange HTML in it?
 
 By default, FanFicFare keeps the summary HTML from the site.  Some
 sites include image tags, by keeping the summary in HTML, that image
@@ -399,7 +417,7 @@ You can disable it by adding the parameter `keep_summary_html:false`
 to your `personal.ini`.  In `[defaults]` to effect all sites, or in
 the section for a specific site.
 
-#### How do I set the font size for a book's Summary/Description in Calibre?
+## How do I set the font size for a book's Summary/Description in Calibre?
 
 This is not under FanFicFare's control, but the Summary (Description)
 displayed in Calibre can be set as follows:
@@ -430,7 +448,7 @@ font-size: 12px;
 
 ... or whatever size you like.
 
-#### How do I update the metadata for an existing book in Calibre that wasn't downloaded with FanFicFare?
+## How do I update the metadata for an existing book in Calibre that wasn't downloaded with FanFicFare?
 
 You need to find the URL of the story (book) and add it to the book's
 listing in Calibre.
@@ -442,7 +460,7 @@ Then you can use FanFicFare's 'Update Calibre Metadata Only' feature.
 Update the book, but open 'Download Options' and change 'If Story
 Already Exists?' to 'Update Calibre Metadata Only'.
 
-#### How do I control what is sent to the Tags fields in Calibre
+## How do I control what is sent to the Tags fields in Calibre
 
 What metadata (category, genre, status, characters, ships, etc) gets
 included in the Calibre tags is controlled by the `personal.ini`
@@ -453,7 +471,7 @@ Note that there is an option in FanFicFare's Plugin configuration to
 keep existing tags (or not) and this should be checked or unchecked as
 appropriate. This becomes relevant when updating an existing story.
 
-#### How do I change what a particular metadata value appears as in FanFicFare?
+## How do I change what a particular metadata value appears as in FanFicFare?
 
 For example, when AO3 lists `Captain America (Movies)`, you might want
 that to appear as just `Captain America`.
@@ -470,12 +488,12 @@ replace_metadata:
 
 See the [ReplaceMetadata] page for more details.
 
-#### How can I limit or exclude the metadata values that FanFicFare keeps?
+## How can I limit or exclude the metadata values that FanFicFare keeps?
 
 There's a whole page, [InExcludeMetadataFeature], to explain the
 Include/Exclude metadata feature.
 
-#### I get an error saying the address is invalid. What should it be?
+## I get an error saying the address is invalid. What should it be?
 
 This often happens because the author's page is selected by
 mistake. Ensure the story's index page or one of the individual
@@ -484,7 +502,7 @@ chapter pages is selected.
 The page of [Supportedsites] shows examples of valid URL forms for
 each site.
 
-#### I installed FanFicFare but can't see it in Calibre
+## I installed FanFicFare but can't see it in Calibre
 
 First, try re-starting Calibre.
 
@@ -504,7 +522,7 @@ FanFicFare where desired.
 Typically users put FanFicFare on both 'The main toolbar' and 'The
 main toolbar when a device is connected'.
 
-#### I love FanFicFare - how can I support on-going development?
+## I love FanFicFare - how can I support on-going development?
 
 FanFicFare is completely free.
 
@@ -513,7 +531,7 @@ the [user group] and taking part.
 
 We also welcome new code and documentation contributions.
 
-#### I used to be able to download from a website but it no longer works
+## I used to be able to download from a website but it no longer works
 
 Fanfiction websites regularly modify their websites as they work to
 improve their service. To be fair, it is good that they respond to
@@ -532,7 +550,7 @@ Try setting your skin back to the default.  See [Why can't I use a
 different skin on my favorite
 site?](#why-cant-i-use-a-different-skin-on-my-favorite-site)
 
-#### Why can't I use a different skin on my favorite site?
+## Why can't I use a different skin on my favorite site?
 
 Many sites support more than one 'skin' that changes the appearance of
 the site.  On many sites the changes are minor, different images and
@@ -548,7 +566,7 @@ to the effort needed to add a new site, depending on the skin.
 logged in, or the skin that was first assigned to the developer's user
 when it was created.)
 
-#### Is it possible to automatically accept the 'Proceed with updating your library' dialog in Calibre?
+## Is it possible to automatically accept the 'Proceed with updating your library' dialog in Calibre?
 
 The 'proceed with updating?' dialog can't be skipped without
 risking corrupting your library DB. The official way to enforce
@@ -566,7 +584,7 @@ that case.
 
 So until the Calibre DB gets concurrent access, we're stuck with it.
 
-#### Is it possible to show the completion status of a downloaded story in Calibre?
+## Is it possible to show the completion status of a downloaded story in Calibre?
 
 Yes, FanFicFare downloads story status from most sites, that may be in
 progress and the status (_In-Progress_ or _Completed_) can be made
@@ -607,7 +625,7 @@ the [Generate
 Cover](http://www.mobileread.com/forums/showthread.php?t=124219)
 plugin.
 
-#### Where is this `personal.ini` I keep reading about?
+## Where is this `personal.ini` I keep reading about?
 
 The name `personal.ini` is a reference to the file in the CLI, the
 earliest version of FanFicFare.
@@ -621,7 +639,7 @@ earlier FanFictionDownLoader(FFDL), also
 `~/.fanficdownloader/personal.ini`.  You'll have to create the
 directory and initial file.
 
-#### Is there guidance on settings for the `personal.ini` (configuration)?
+## Is there guidance on settings for the `personal.ini` (configuration)?
 
 The primary place where all the `personal.ini` options are documented
 is the `defaults.ini` file.
@@ -635,7 +653,7 @@ Configuration tab that will display the plugin's `defaults.ini`.
 (Note that the plugin `defaults.ini` is not identical to the one used
 by the CLI.)
 
-#### My settings in `personal.ini` disappeared after updating the Calibre plugin - what happened?
+## My settings in `personal.ini` disappeared after updating the Calibre plugin - what happened?
 
 Every library in Calibre has its own settings and the FanFicFare
 configuration is therefore unique to each library. If you have more
@@ -647,7 +665,7 @@ Note: The first time you open the FanFicFare plugin config in a new
 library, it will copy the settings from the previously open library -
 if there was one.
 
-#### Why doesn't the color / font / special formatting from the story appear in the eBook FanFicFare produces?
+## Why doesn't the color / font / special formatting from the story appear in the eBook FanFicFare produces?
 
 FanFicFare, by default, strips out style attributes, ignores site/story specific CSS and converts some HTML (like `<i>` and `<b>` tags) to other forms.  It does these for three reasons:
 
@@ -676,7 +694,7 @@ add_to_output_css:
  .bi{font-weight:bold;font-style:italic;}
 ```
 
-#### Why don't my CSS formatting changes in personal.ini work?
+## Why don't my CSS formatting changes in personal.ini work?
 
 This is often caused by something minor.  To quote from
 <http://www.w3.org/TR/REC-CSS2/syndata.html#q4>:
@@ -717,7 +735,7 @@ strips out all the style attributes.
 This means you may need to experiment with different settings until
 you find one that works.
 
-#### What are Reading Lists in Calibre and how do I use them with FanFicFare?
+## What are Reading Lists in Calibre and how do I use them with FanFicFare?
 
 The [Reading List] Calibre plugin allows users to keep lists of books,
 for example to track of which books they would like to read next, and
@@ -744,7 +762,7 @@ could be used.
 
 Please let us know if you have a better way to do this.
 
-#### What is a Calibre Metadata plugboard?
+## What is a Calibre Metadata plugboard?
 
 Plugboards allow you to use eBook metadata to change the metadata
 fields inside eBooks as they are sent to your devices.  This can be
@@ -757,7 +775,7 @@ For a detailed explanation, visit the [MobileRead Wiki for
 Calibre](http://wiki.mobileread.com/wiki/Kindle_and_Calibre_Plugboards)
 or the [plugboards forum] on MobileRead.
 
-#### What is `ApplicationError: 5`?
+## What is `ApplicationError: 5`?
 
 This is a rather vague error that the Web Serice
 application gives for a variety of reasons.
@@ -769,7 +787,7 @@ FanFicFare tries several times, with longer waits between attempts,
 when there's a failure to retrieve story data, but sometimes it still
 fails. Sometimes, the only answer is to try again later.
 
-#### Where do I find the discussion forum for FanFicFare?
+## Where do I find the discussion forum for FanFicFare?
 
 If you use the Calibre plugin, it's best to use the [plugin forum].
 It's not uncommon for beta versions of FanFicFare to be available for
@@ -778,12 +796,12 @@ testing on the [plugin forum] before it's released for the CLI.
 The general discussion [user group] is available for all users, but
 particularly those not interested in Calibre specifics.
 
-#### Which fan fiction websites are supported by FanFicFare?
+## Which fan fiction websites are supported by FanFicFare?
 
 There's a separate [Supportedsites] page dedicated to listing the
 supported, suggested and rejected sites.
 
-#### Why do I need to login to Google to use the online (web) version of FanFicFare?
+## Why do I need to login to Google to use the online (web) version of FanFicFare?
 
 This enables FanFicFare to store your customised [User
 Configuration][editconfig].
@@ -796,7 +814,7 @@ Note: FanFicFare does not use your Google login and password. In fact,
 all FanFicFare knows about it is your ID - the password is being
 verified by Google and is never passed to FanFicFare.
 
-#### Why doesn't FanFicFare support LiveJournal and many other popular fan fiction websites?
+## Why doesn't FanFicFare support LiveJournal and many other popular fan fiction websites?
 
 Downloading stories from LiveJournal and several other fan fiction
 websites is theoretically possible, but very difficult. Generally, the
@@ -807,7 +825,7 @@ etc.
 See [Which fan fiction websites are supported by
 FanFicFare?][Supportedsites] for more information.
 
-#### Why has the web service version of FanFicFare stopped working?
+## Why has the web service version of FanFicFare stopped working?
 
 Starting Nov 30, 2019, Google will only allow me to update the web service if I give them a way to bill me for 'building' the app.
 
@@ -825,20 +843,20 @@ I plan to continue maintaining the Calibre Plugin and Python CLI versions of Fan
 
 If you are interested in possibly taking over or creating your own web service, please join the conversation at the [FanFicFare Google Group](https://groups.google.com/group/fanfic-downloader). 
 
-#### Why don't you take donations to pay for more web service quota?
+## Why don't you take donations to pay for more web service quota?
 
 I(Jim) am not comfortable accepting donations for a service that is
 primarily used for packaging other people's work (the fanfiction) that
 is in turn based on yet other people's work (the original works).
 
-#### Is there a GUI version of FanFicFare?
+## Is there a GUI version of FanFicFare?
 
 Right now, the Calibre plugin is the only GUI version.
 
 There might be a stand alone GUI version in future, but there's
 nothing on the drawing board yet.
 
-#### How can I run the CLI version without installing Python?
+## How can I run the CLI version without installing Python?
 
 It's impossible without some sort of Python available, but if you
 already have Calibre installed, you can install the FanFicFare plugin
@@ -849,7 +867,7 @@ and then run the FanFicFare CLI:
 Although, if you have Calibre, I'd recommend the FanFicFare Calibre
 plugin.
 
-#### Why doesn't the MOBI output show chapters markers on the progress bar in Kindle or include images?
+## Why doesn't the MOBI output show chapters markers on the progress bar in Kindle or include images?
 
 FanFicFare's MOBI output is less than ideal--it doesn't include
 chapter markers, nor can it include images.  These are complex
@@ -866,7 +884,7 @@ to MOBI.
 The Calibre plugin has an option to automatically convert new
 downloads or updates using Calibre's extremely good Convert feature.
 
-#### Why does my Kindle never finish indexing some FanFicFare books? / Why do some FanFicFare books break search on my Kindle?
+## Why does my Kindle never finish indexing some FanFicFare books? / Why do some FanFicFare books break search on my Kindle?
 
 Some sites / stories have poor HTML that can cause problems with
 Kindle's word indexing system.
@@ -878,13 +896,13 @@ Tomorrow](http://www.mobileread.com/forums/showthread.php?p=2266565&postcount=93
 on the FanFicFare PI forum describes the problem and one solution for
 it using kindlegen.
 
-#### Why doesn't FanFicFare support other output types, like PDF?
+## Why doesn't FanFicFare support other output types, like PDF?
 
 Lack of interest by the developers, primarily.  However, if someone
 comes forward and wants to write the code to add support for new
 output formats, we'd be happy to work with them.
 
-#### Why didn't FanFicFare collect Series for story X?
+## Why didn't FanFicFare collect Series for story X?
 
 Not all sites have series.  And sometimes a site will add series after
 the FanFicFare code was written.  
@@ -901,7 +919,7 @@ collect it, let us know through the user forums - see [Where do I find
 the discussion forum for
 FanFicFare?](#where-do-i-find-the-discussion-forum-for-fanficfare)
 
-#### What is an 'adapter'?  What is an 'eFiction Base adapter'?
+## What is an 'adapter'?  What is an 'eFiction Base adapter'?
 
 Internally, the code for a specific site in FanFicFare is called an
 _adapter_ and collected together into and _adapter file_.
@@ -937,7 +955,7 @@ what _number_ a story is in a series.  For Calibre users who collect
 the stories of a series in order, it probably doesn't matter.  But it
 might for a CLI user, for example.
 
-#### Is there a way to add a tag 'Oneshot' to 1 chapter completed stories?
+## Is there a way to add a tag 'Oneshot' to 1 chapter completed stories?
 
 This seems to work:
 
@@ -959,11 +977,11 @@ add_to_include_subject_tags:,oneshot
 add_to_replace_metadata:
  oneshot=>Completed=>Completed\,Oneshot&&numChapters=>^1$
  ```
-#### How do I fix the error `'utf8' codec can't decode byte 0xXX in position XX: invalid start byte`?
+## How do I fix the error `'utf8' codec can't decode byte 0xXX in position XX: invalid start byte`?
 
 At least [one user has reported](http://www.mobileread.com/forums/showthread.php?p=3453483#post3453483) receiving this error due to their software firewall blocking the outgoing connections from FanFicFare.  Disabling the firewall or white listing the calibre and calibre background processes cleared it.
 
-#### How do I download a list of all of an author's stories or a user's Favorites list on fanfiction.net?
+## How do I download a list of all of an author's stories or a user's Favorites list on fanfiction.net?
 
 FanFicFare has a feature "Get Story URLs from Web Page" (Plugin, see
 CLI options list for equivalent) that you can use to get lists of URLs
