@@ -107,6 +107,10 @@ Example URLs:
 Example URLs:
   * http://fanfiction-junkies.de/efiction/viewstory.php?sid=1234
 
+#### fastnovel.net
+Example URLs:
+  * https://fastnovel.net/a-story-name-id
+
 #### fiction.live
 Example URLs:
   * https://fiction.live/stories/Example-Story-Title/17CharacterIDhere/home
