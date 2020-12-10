@@ -1,4 +1,21 @@
-# Using FanFicFare with NonVisual Desktop Access (NVDA)
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+
+- [Introduction](#introduction)
+- [FanFicFare Calibre Plugin](#fanficfare-calibre-plugin)
+  - [Calibre](#calibre)
+  - [Calibre NVDA Addon](#calibre-nvda-addon)
+  - [Installing FanFicFare plugin](#installing-fanficfare-plugin)
+  - [Using FanFicFare Plugin](#using-fanficfare-plugin)
+    - [Opening the Downloaded Ebook](#opening-the-downloaded-ebook)
+    - [After Downloading](#after-downloading)
+  - [Installing FanFicFare Test Version](#installing-fanficfare-test-version)
+- [FanFicFare Command Line](#fanficfare-command-line)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+## Introduction
 
 NonVisual Desktop Access (NVDA) is "a free, open source, globally accessible screen reader for the blind and vision impaired."
 
@@ -13,9 +30,6 @@ There are two versions of FanFicFare.  Both require other software to run.  One 
 Calibre URL: https://calibre-ebook.com/
 
 Generally, I recommend the plugin for most users.  However, it is not my intention to make an NVDA guide to all of Calibre.
-
-- [FanFicFare Calibre Plugin](#fanficfare-calibre-plugin)
-- [FanFicFare Command Line](#fanficfare-command-line)
 
 ## FanFicFare Calibre Plugin
 

@@ -1,3 +1,33 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
+- [INI File Location](#ini-file-location)
+    - [Command Line Interface(CLI)](#command-line-interfacecli)
+    - [Web Service](#web-service)
+    - [Calibre Plugin](#calibre-plugin)
+    - [Calibre Plugin CLI](#calibre-plugin-cli)
+- [INI File Sections](#ini-file-sections)
+  - [Section Precedence](#section-precedence)
+    - [[defaults]](#defaults)
+    - [[_site_]](#_site_)
+    - [[_format_]](#_format_)
+    - [[_site_:_format_]](#_site__format_)
+    - [[overrides]](#overrides)
+  - [Section Complications](#section-complications)
+    - [defaults.ini vs personal.ini](#defaultsini-vs-personalini)
+    - [[www.domain] Sections](#wwwdomain-sections)
+    - [Duplicated Sections](#duplicated-sections)
+    - [Base Adapter Sections](#base-adapter-sections)
+    - [Individual Story URL Sections](#individual-story-url-sections)
+- [Modifying Keyword Settings](#modifying-keyword-settings)
+  - [extra_keywords](#extra_keywords)
+  - [extrametadata](#extrametadata)
+  - [add_to_keyword](#add_to_keyword)
+  - [keyword_filelist](#keyword_filelist)
+- [CLI Command Line Options](#cli-command-line-options)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # INI File Location
 
 ### Command Line Interface(CLI)
