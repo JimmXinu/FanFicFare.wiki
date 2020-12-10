@@ -56,7 +56,7 @@ Calibre is initially configured with the main toolbar showing.  The main toolbar
 1. Press F10 and then Space to bring up the whole main tool bar.  
    (Commonly the window will be too narrow to show all the tool bar buttons.  NVDA indicates that by reporting 'check box not checked'.  Pressing Space reveals the rest of the tool bar.)
 1. Assuming FanFicFare was the last plugin installed, Left Arrow should bring focus to FanFicFare, press Enter to bring focus and mouse pointer to FanFicFare.
-1. *Right* Click the mouse to open FanFicFare's dropdown menu.
+1. *Right* Click the mouse and then press Control-Enter to open FanFicFare's dropdown menu.
 1. Press D for 'Download from URLs'.  If you already had the story URL copied as suggested, it's already populated and you can just press Enter to start the download.
 1. The download will run in Calibre Jobs in the background.  This can take anywhere from a minute to hours depending on the site and size of the story.  When it finishes, Calibre presents a 'Proceed to update your library' dialog in the lower right corner.  Unfortunately, this dialog doesn't appear to be one NVDA can recognize.
 1. After starting the download, press Alt-Shift-J to open Calibre's Jobs window that shows what's running in the background and whether it has finished.  The FanFicFare job should be named 'Download 1 Fanfiction Book(s)' in the first column and the second column is status, which will be 'Finished' when it's done.
