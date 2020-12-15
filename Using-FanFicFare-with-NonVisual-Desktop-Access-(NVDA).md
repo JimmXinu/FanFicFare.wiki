@@ -1,12 +1,12 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
-
 - [Introduction](#introduction)
 - [FanFicFare Calibre Plugin](#fanficfare-calibre-plugin)
   - [Calibre](#calibre)
   - [Calibre NVDA Addon](#calibre-nvda-addon)
-  - [Installing FanFicFare plugin](#installing-fanficfare-plugin)
+  - [Installing FanFicFare Plugin](#installing-fanficfare-plugin)
+  - [Adding FanFicFare Plugin to Calibre's Menubar](#adding-fanficfare-plugin-to-calibres-menubar)
   - [Using FanFicFare Plugin](#using-fanficfare-plugin)
     - [Opening the Downloaded Ebook](#opening-the-downloaded-ebook)
     - [After Downloading](#after-downloading)
@@ -41,37 +41,57 @@ Discussion URL: https://groups.google.com/g/fanfic-downloader/c/uVnhJ0xbhbY/m/_b
 This guide gives shortcut keys, AKA hot keys for Calibre on Windows; other operating systems may vary.  Mac users should generally use Command key instead of Control.
 
 ### Calibre
+
 The FanFicFare Calibre Plugin first requires that you have the Calibre e-book management software installed.
 
 Calibre download URL: https://calibre-ebook.com/download
 
 ### Calibre NVDA Addon
-This guide also assumes you have installed the Calibre NVDA Addon.  It provides the hot key F10 to access Calibre's main tool bar, where FanFicFare will appear by default.
+
+This guide also assumes you have installed the Calibre NVDA Addon.  It provides the hot key F10 to access Calibre's main toolbar, where FanFicFare will appear by default.
 
 Calibre NVDA Addon URL: https://addons.nvda-project.org/addons/calibre.en.html
 
-### Installing FanFicFare plugin
+### Installing FanFicFare Plugin
+
 Installing FanFicFare for the first time after installing and opening Calibre:
+
 1. Go into Preferences with Control-P.  The Preferences window will open, it has five rows of buttons each with a group header.  The bottom row is the Advanced group and the left most button is Plugins.  I'm not aware of any way to get there by hot key, but mousing down, NVDA will read off the buttons and headers.  For the Plugins button it reports: "Plugins. Add/remove/customize various bits of calibre functionality."
 1. Click Plugins to open the Plugins window.  This window contains a grouped tree list of most of Calibre's functions, including installed plugins.  What we're interested in right now is the 'Get New Plugins' button.
 1. Press Alt-N _twice_ to move focus to the 'Get New Plugins' button, then press Enter.  The User plugins window will open.  By default, this window lists the available plugins that you _don't_ already have installed.
 1. The plugin list already has focus when the User plugins window opens.  If this is your first time installing FanFicFare, you can start typing `f a n f i c f a r e` and focus will move to that row.  Don't pause too long between letters or the search will restart with the next key pressed.  You can also arrow down to it.
 1. Once you have FanFicFare selected, press Enter install it.  A confirmation dialog will open warning you about the possible dangers of plugin code.  Click Yes, or press Enter or Alt-Y to accept it.
-1. The first time you install FanFicFare a dialog will open offering to add FanFicFare to tool bars or menus.  By default, Calibre will add FanFicFare to the main tool bar.  The Calibre NVDA addon makes accessing the tool bar with hot key F10 possible.  Press Enter to accept.
+1. The first time you install FanFicFare a dialog will open offering to add FanFicFare to toolbars or menus.  By default, Calibre will add FanFicFare to the main toolbar.  The Calibre NVDA addon makes accessing the toolbar with hot key F10 possible.  Press Enter to accept.
 1. Another confirmation dialog will open, telling you that Calibre needs to be restarted after installing a plugin.  Mouse, tab or arrow to the 'Restart calibre now' button, click it, or press Enter or press Alt-R.
 1. Wait for Calibre to restart.
 
+### Adding FanFicFare Plugin to Calibre's Menubar
+
+Calibre is initially configured with the main toolbar showing.  The main toolbar by default has many buttons on it and FanFicFare should now be the right most one.  The Calibre NVDA Addon allows you to access Calibre's toolbar with hot key F10.
+
+However, because the toolbar has so many buttons by default, it is easier to use FanFicFare if you configure it to also appear in Calibre's menubar.
+
+1. Go into Preferences with Control-P. The Preferences window will open, it has five rows of buttons each with a group header. The top row is the Interface group and the fourth button from the left is Toolbars & menus. I'm not aware of any way to get there by hot key, but mousing down and over, NVDA will read off the buttons and headers. For the Toolbars & menus button it reports: "Toolbars & menus. Customize the toolbars and context menus, changing which actions are available in each."
+1. Click Toolbars & menus to open the Toolbars & menus window.
+1. Press Tab three times to bring focus to 'Combo box: Click to choose toolbar or menu to customize'.  Press Down Arrow four times to select 'The menubar'.
+1. Press Tab once to bring focus to the 'Available actions grouping' list.  You can start typing `f a n f i c f a r e` and focus will move to that row.  Don't pause too long between letters or the search will restart with the next key pressed. You can also arrow down to it.  Arrowing up and down will cause NVDA to read the rows, searching doesn't seem to.
+1. Press Tab once to bring focus to 'Button: Add selected actions to toolbar'  Press Space to invoke the add button.
+1. Press Tab eight times to bring focus to the Apply button.  Press Space to Apply.  Press Escape to exit Preferences.
+
+Note that when a device, such as an Amazon Kindle, is attached to your computer Calibre uses a different menubar so that users can customize what tools are available then.  To make FanFicFare available on the menubar when a device is attached, repeat the steps above, but when in 'Combo box: Click to choose toolbar or menu to customize', press Down Arrow five times to select 'The menubar when a device is connected'.
+
 ### Using FanFicFare Plugin
 
-Calibre is initially configured with the main toolbar showing.  The main toolbar by default has many buttons on it and FanFicFare should now be the right most one.  The Calibre NVDA Addon allows you to access the toolbar with hot key F10.
 
 1. Copy the story URL.
 1. Open Calibre.
-1. Press F10 and then Space to bring up the whole main tool bar.  
-   (Commonly the window will be too narrow to show all the tool bar buttons.  NVDA indicates that by reporting 'check box not checked'.  Pressing Space reveals the rest of the tool bar.)
-1. Assuming FanFicFare was the last plugin installed, Left Arrow should bring focus to FanFicFare, press Enter to bring focus and mouse pointer to FanFicFare.
-1. *Right* Click the mouse and then press Control-Enter to open FanFicFare's dropdown menu.
-1. Press D for 'Download from URLs'.  If you already had the story URL copied as suggested, it's already populated and you can just press Enter to start the download.
+1. Assuming you added FanFicFare to the menubar, press the Alt key to bring focus to the menubar, then Down Arrow to open the FanFicFare menu.
+   Alternatively, using the toolbar:
+   1. Press F10 and then Space to bring up the whole main toolbar.
+   (Commonly the window will be too narrow to show all the toolbar buttons.  NVDA indicates that by reporting 'check box not checked'.  Pressing Space reveals the rest of the toolbar.)
+   1. Assuming FanFicFare was the last plugin installed, Left Arrow should bring focus to FanFicFare, press Enter to bring focus and mouse pointer to FanFicFare.
+   1. *Right* Click the mouse and then press Control-Enter to open FanFicFare's dropdown menu.
+1. From either toolbar or menubar, now press D for 'Download from URLs'.  If you already had the story URL copied as suggested, it's already populated and you can just press Enter to start the download.
 1. The download will run in Calibre Jobs in the background.  This can take anywhere from a minute to hours depending on the site and size of the story.  When it finishes, Calibre presents a 'Proceed to update your library' dialog in the lower right corner.  Unfortunately, this dialog doesn't appear to be one NVDA can recognize.
 1. After starting the download, press Alt-Shift-J to open Calibre's Jobs window that shows what's running in the background and whether it has finished.  The FanFicFare job should be named 'Download 1 Fanfiction Book(s)' in the first column and the second column is status, which will be 'Finished' when it's done.
 1. Once the job is Finished, the 'Proceed to update your library' dialog should be open in the main Calibre window.  Close the Jobs window, and once back in the main Calibre window, press Alt-Y to accept the 'Proceed to update your library' dialog.
@@ -96,7 +116,7 @@ It doesn't look like you can tab from the job list to those buttons, but pressin
 
 Worst case, restarting Calibre (Ctrl-R hot key) will clear the jobs list.
 
-FYI, new jobs are on top of the list, so the most recent job is always the one on top. 
+FYI, new jobs are on top of the list, so the most recent job is always the one on top.
 
 ### Installing FanFicFare Test Version
 
