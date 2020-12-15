@@ -296,6 +296,12 @@ Example URLs:
 Example URLs:
   * http://spikeluver.com/SpuffyRealm/viewstory.php?sid=1234
 
+#### squidgeworld.org
+Example URLs:
+  * https://squidgeworld.org/works/123456
+  * https://squidgeworld.org/collections/Some_Archive/works/123456
+  * https://squidgeworld.org/works/123456/chapters/78901
+
 #### starslibrary.net
 Example URLs:
   * https://starslibrary.net/viewstory.php?sid=1234
