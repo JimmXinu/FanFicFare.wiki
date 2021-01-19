@@ -152,6 +152,15 @@ replace_metadata:
  category=>Bitextual=>M/M\,F/M
 ```
 
-If category previously contained `['A', 'Bitextual', 'Z']` it now contains `['A', 'M/M', 'F/M', 'Z']`.  (Remember lists will usually be de-duped and alphabetically ordered automatically.)
+If category previously contained `['A', 'Bitextual', 'Z']` it now contains `['A', 'M/M', 'F/M', 'Z']`.  (Remember lists will usually be de-duped and alphabetically ordered automatically.)  
+
+Also note that each split item has the replacements run on it, too.  Example:
+```
+replace_metadata:
+ category=>Bitextual=>M/M\,F/M
+ category=>^M/M$=>Gay
+ category=>^F/M$=>Hetro
+```
+category `['A', 'Bitextual', 'Z']` now contains `['A', 'Gay', 'Hetro', 'Z']`.
 
 [regex quick start]: http://www.regular-expressions.info/quickstart.html
