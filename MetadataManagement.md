@@ -138,6 +138,6 @@ For FR ratings:
 Some fandoms have characters of indeterminate gender (e.g. player characters in video games), and authors sometimes add both a general and gender-specific entry.
 
     [defaults]
-     exclude_metadata_pre:
-     ## Removes "CharacterName" if Male or Female CharacterName is already present.
+    exclude_metadata_pre:
+    ## Removes "CharacterName" if Male or Female CharacterName is already present.
      characters=~^CharacterName&&characters=~^(Male|Female) CharacterName
