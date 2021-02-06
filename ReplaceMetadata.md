@@ -119,6 +119,11 @@ replace_metadata:
 Do you understand the regular expression you're trying to use?  This a
 good [regex quick start] guide.
 
+Using a regex tester such as [regex101] can also help with figuring out
+how to match specific patterns. Note that FanFicFare uses Python as its
+regexp engine -- while the basics are generally the same, other languages
+have some subtle differences that may affect things.
+
 A couple common 'gotcha's:
 
 If regex special characters appear in the string you're trying to
@@ -164,3 +169,4 @@ replace_metadata:
 category `['A', 'Bitextual', 'Z']` now contains `['A', 'Gay', 'Hetro', 'Z']`.
 
 [regex quick start]: http://www.regular-expressions.info/quickstart.html
+[regex101]: https://regex101.com/
