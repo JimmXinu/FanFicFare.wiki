@@ -1,0 +1,117 @@
+# Browser Cache Feature
+
+FanFicFare now has the ability to read your Firefox, Chrome or Chromium based browser cache for fanfiction.net stories instead of (or in addition to) going out to the fanfiction.net servers for them.
+
+The reason to do this is for when FFF is failing due to CloudFlare, but you can still see the story pages manually in your browser.
+
+This feature has been tested on Firefox and Chrome browsers on Windows, Mac and Linux.  Users report it works with Chromium-based browsers Vivaldi and Microsoft Edge and Firefox-based browser Waterfox.
+
+To use this: 
+1. Figure out where your browser cache directory is and in `personal.ini` set `browser_cache_path` under `[defaults]`.  Many browsers will tell you your cache location if you enter `about:cache` into the address bar.  There are additional suggestions lists below.
+1. Set `use_browser_cache:true` under `[www.fanfiction.net]`.
+1. Navigate in your browser to the first chapter of the the story you want to download.
+1. Click the cover image thumbnail to see the bigger version--if you care about covers.
+1. Click the author link once if you care about _not_ getting the author image as cover.
+1. Click through all the chapters of the story.  Or, if you are updating an existing story, click the first and last chapters (or all new chapters).
+1. Download story in FanFicFare as normal.  There will be a delay as FFF starts to read your browser cache.
+
+## Browser Cache Settings
+
+### defaults.ini settings:
+Copy what you need from `defaults.ini` to `personal.ini`.
+```
+## As a work around for certain sites blocking automated downloads,
+## FFF now offers the ability to look for pages in your Chrome(or
+## Chromium-derived) or Firefox browser's cache.  Requires both
+## use_browser_cache:true and browser_cache_path to be set.
+##
+## browser_cache_path needs to be set to the location of YOUR browser
+## cache.  Here are a few examples for different OS.  Note that all
+## have YOUR user name in them somewhere as well as a Profile name,
+## frequently Default.  Make sure you have personalized (and
+## uncommented) ONE browser_cache_path setting.  
+
+## Note also that browser_cache_path goes under [defaults] because
+## browser cache is read once and shared between all downloads for
+## performance.
+
+## Further note that there is a time cost to first reading the browser
+## cache on each download session (not Calibre session)
+
+## windows:
+### Chrome:
+#browser_cache_path:C:\Users\YourUser\AppData\Local\Google\Chrome\User Data\Default\Cache
+#browser_cache_path:C:\Users\YourUser\AppData\Local\Google\Chrome\User Data\Profile 1\Cache
+### Firefox
+#browser_cache_path:C:\Users\YourUser\AppData\Local\Mozilla\Firefox\Profiles\ZjwI7Fo4.default\cache2
+
+## mac:
+### Chrome:
+#browser_cache_path:/Users/your.user/Library/Caches/Google/Chrome/Default/Cache
+#browser_cache_path:/Users/your.user/Library/Caches/Google/Chrome/Profile 2/Cache
+### Firefox
+#browser_cache_path:/Users/your.user/Library/Caches/Firefox/Profiles/43fkezvc.default-release/cache2
+
+## linux:
+### Chrome:
+#browser_cache_path:/home/youruser/.cache/google-chrome/Default/Cache
+#browser_cache_path:/home/youruser/.cache/google-chrome/Profile 1/Cache
+### Firefox
+#browser_cache_path:/home/youruser/.cache/mozilla/firefox/dk4o1y83.default-release/cache2
+
+## It's common for browser cached files to be kept for several hours
+## or more.  You can limit the age of cached files FFF will use from
+## browser_cache_path with browser_cache_age_limit.  Only cached files
+## that were downloaded within 'browser_cache_age_limit' hours will be
+## used.  If set to -1, all cached files will be used.
+browser_cache_age_limit:4.0
+```
+### Further Settings:
+```
+[www.fanfiction.net]
+
+## browser cache will only be used if use_browser_cache:true and ONLY
+## for fanfiction.net right now.  Requires a browser_cache_path set in
+## [defaults].
+use_browser_cache:false
+
+## use_browser_cache_only:true prevents FFF from falling through to
+## request from the server when a page isn't in the browser cache.
+## You can turn this on to be sure you're only using the browser
+## cache.
+#use_browser_cache_only:false
+
+## Pre-existing ffnet INI settings you might want to think about
+## changing with use_browser_cache:
+
+## If you want covers to work correctly with use_browser_cache, you'll
+## need to click the cover image at least once for each story.  Or
+## turn cover off.
+never_make_cover:true
+
+## If you want skip_author_cover to work correctly with
+## use_browser_cache, you'll need to click the author page at least
+## once for each story.  Or turn skip_author_cover off.
+##
+## From defaults.ini:
+## April 2015, ffnet changed their story and user pictures urls to be
+## the same.  Now the only way to know if the story image is really
+## the author image is to go get the author image and check.
+skip_author_cover:false
+
+## If you turned this on before, you probably want it off while using
+## browser cache.
+##
+## From defaults.ini:
+## ffnet used to have a tendency to send out update notices in email
+## before all their servers were showing the update on the first
+## chapter.  It generates another server request and doesn't seem to
+## be needed lately, so now default it to off.
+check_next_chapter:false
+```
+## WebToEpub 
+The WebToEpub ([Chrome](https://chrome.google.com/webstore/detail/webtoepub/akiljllkbielkidmammnifcnibaigelm?hl=en) | [FireFox](https://addons.mozilla.org/en-US/firefox/addon/webtoepub-for-baka-tsuki/)) browser add-on can be used to spin through the chapters for you when it generates it's epub (the button is 'Pack EPUB').
+
+WebToEpub is also an excellent tool in its own right.
+
+If WebToEpub gets 'stuck' while downloading chapters, you can manually click through few fanfiction.net pages in another tab (likely seeing a Captcha) and that will frequently allow it to continue.
