@@ -1,19 +1,27 @@
 # Browser Cache Feature
 
-FanFicFare now has the ability to read your Firefox, Chrome or Chromium based browser cache for fanfiction.net stories instead of (or in addition to) going out to the fanfiction.net servers for them.
+FanFicFare now has the ability to read your Firefox, Chrome or Chromium based browser cache for _**fanfiction.net stories only**_ instead of (or in addition to) going out to the fanfiction.net servers for them.
 
 The reason to do this is for when FFF is failing due to CloudFlare, but you can still see the story pages manually in your browser.
 
 This feature has been tested on Firefox and Chrome browsers on Windows, Mac and Linux.  Users report it works with Chromium-based browsers Vivaldi and Microsoft Edge and Firefox-based browser Waterfox.
 
 To use this: 
-1. Figure out where your browser cache directory is and in `personal.ini` set `browser_cache_path` under `[defaults]`.  Many browsers will tell you your cache location if you enter `about:cache` into the address bar.  There are additional suggestions lists below.
+1. Figure out where your browser cache directory is and in `personal.ini` set `browser_cache_path` under `[defaults]`.  Many browsers will tell you your cache location if you enter `about:cache` into the address bar.  There are additional suggestions listed below.
 1. Set `use_browser_cache:true` under `[www.fanfiction.net]`.
 1. Navigate in your browser to the first chapter of the the story you want to download.
 1. Click the cover image thumbnail to see the bigger version--if you care about covers.
 1. Click the author link once if you care about _not_ getting the author image as cover.
-1. Click through all the chapters of the story.  Or, if you are updating an existing story, click the first and last chapters (or all new chapters).
+1. Click through all the chapters of the story.  Or, if you are updating an existing story, click the first and last chapters (or all new chapters).  Also see the section below about [WebToEpub](#WebToEpub).
 1. Download story in FanFicFare as normal.  There will be a delay as FFF starts to read your browser cache.
+
+### Notes:
+- It has been common lately (writing in Feb 2021) for fanfiction.net update emails to arrive _before_ the update has been processed on all fanfiction.net's servers.  I recommend waiting an hour or so after receiving an update email before trying to update the story in FFF, even with Browser Cache.  
+- Browser Cache reads _what is in your browser's cache_ and uses `browser_cache_age_limit` to determine when a page is too old (default: 4 hours)--_not_ the cache max-age given by the server (typically 15 minutes).  If you viewed a story recently, but before an update, your cache may well contain an out-dated version.
+- Most browsers allow you to 'force reload' a page by holding the shift or control key while clicking or pressing reload(aka refresh).  Which exactly varies by browser--Google will be able to tell you.  This will update the browser cache for that page.
+- FanFicFare reads your browser cache _once_ when it starts downloading.  Trying to click through chapters in your browser after starting the download won't help.
+- You _can_ use this with multiple stories at a time, just remember that `browser_cache_age_limit` applies.
+- If you are a fan of the `check_next_chapter` feature, you can view a chapter one number higher by manually editing the address in the address bar.
 
 ## Browser Cache Settings
 
@@ -73,7 +81,7 @@ browser_cache_age_limit:4.0
 ## browser cache will only be used if use_browser_cache:true and ONLY
 ## for fanfiction.net right now.  Requires a browser_cache_path set in
 ## [defaults].
-use_browser_cache:false
+use_browser_cache:true
 
 ## use_browser_cache_only:true prevents FFF from falling through to
 ## request from the server when a page isn't in the browser cache.
@@ -110,8 +118,8 @@ skip_author_cover:false
 check_next_chapter:false
 ```
 ## WebToEpub 
-The WebToEpub ([Chrome](https://chrome.google.com/webstore/detail/webtoepub/akiljllkbielkidmammnifcnibaigelm?hl=en) | [FireFox](https://addons.mozilla.org/en-US/firefox/addon/webtoepub-for-baka-tsuki/)) browser add-on can be used to spin through the chapters for you when it generates it's epub (the button is 'Pack EPUB').
+The WebToEpub ([Chrome](https://chrome.google.com/webstore/detail/webtoepub/akiljllkbielkidmammnifcnibaigelm?hl=en) | [FireFox](https://addons.mozilla.org/en-US/firefox/addon/webtoepub-for-baka-tsuki/)) browser add-on is an excellent tool and can be used to download epubs from several sites, albeit without FanFicFare's focus on parsing metadata and Calibre integration.
 
-WebToEpub is also an excellent tool in its own right.
+WebToEpub can also be used to spin through the chapters for you to load them into the browser can while it generates it's epub (the button is 'Pack EPUB').
 
 If WebToEpub gets 'stuck' while downloading chapters, you can manually click through few fanfiction.net pages in another tab (likely seeing a Captcha) and that will frequently allow it to continue.
