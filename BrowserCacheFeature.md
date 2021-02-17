@@ -9,7 +9,7 @@ This feature has been tested on Firefox and Chrome browsers on Windows, Mac and 
 To use this: 
 1. Figure out where your browser cache directory is and in `personal.ini` set `browser_cache_path` under `[defaults]`.  Many browsers will tell you your cache location if you enter `about:cache` into the address bar.  There are additional suggestions listed below.
 1. Set `use_browser_cache:true` under `[www.fanfiction.net]`.
-1. Navigate in your browser to the first chapter of the the story you want to download.
+1. Navigate in your browser to chapter 1 of the the story you want to download.
 1. Click the cover image thumbnail to see the bigger version--if you care about covers.
 1. Click the author link once if you care about _not_ getting the author image as cover.
 1. Click through all the chapters of the story.  Or, if you are updating an existing story, click the first and last chapters (or all new chapters).  Also see the section below about [WebToEpub](#WebToEpub).
