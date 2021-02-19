@@ -2,17 +2,16 @@
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
 - [Please add site XYZ to FanFicFare?](#please-add-site-xyz-to-fanficfare)
 - [How do I get the latest _released_ version of FanFicFare?](#how-do-i-get-the-latest-_released_-version-of-fanficfare)
 - [How do I get the latest _test_ version of FanFicFare?](#how-do-i-get-the-latest-_test_-version-of-fanficfare)
-- [I'm having SSL certificate errors--help?](#im-having-ssl-certificate-errors--help)
+- [Why am I having errors downloading from fanfiction.net? / Why am I getting 'Cloudflare' errors downloading from fanfiction.net?](#why-am-i-having-errors-downloading-from-fanfictionnet--why-am-i-getting-cloudflare-errors-downloading-from-fanfictionnet)
+- [I'm having SSL/TLS certificate errors--help?](#im-having-ssltls-certificate-errors--help)
 - [Why rename the project?  What was wrong with FanFictionDownLoader(FFDL)?](#why-rename-the-project--what-was-wrong-with-fanfictiondownloaderffdl)
 - [What is FanFicFare supposted to mean?](#what-is-fanficfare-supposted-to-mean)
 - [How do I report problems or ask questions?](#how-do-i-report-problems-or-ask-questions)
 - [Why shouldn't I just select my entire library and use FanFicFare plugin to check for updates?](#why-shouldnt-i-just-select-my-entire-library-and-use-fanficfare-plugin-to-check-for-updates)
 - [How do I setup FanFicFare to read my story update notification emails for me?](#how-do-i-setup-fanficfare-to-read-my-story-update-notification-emails-for-me)
-- [Why am I having errors downloading from fanfiction.net?](#why-am-i-having-errors-downloading-from-fanfictionnet)
 - [Can FanFicFare download a story containing images?](#can-fanficfare-download-a-story-containing-images)
 - [A book I downloaded has images (online) but they are not there in the book](#a-book-i-downloaded-has-images-online-but-they-are-not-there-in-the-book)
 - [Does FanFicFare do any processing to included images?](#does-fanficfare-do-any-processing-to-included-images)
@@ -69,7 +68,7 @@ I rarely add new sites myself anymore for several reasons.
 
 Most, if not all, of the new sites requested these days are new fiction or translated fiction instead of fanfiction. Newer, more interactive sites are frequently more difficult to implement. And mostly, I ran out of ambition for adding sites I don't read myself years ago.
 
-These days new sites are mostly added by other people who want to read them. Which is kinda how it should be with an open source project, IMO. 
+These days new sites are mostly added by other people who want to read them. Which is kinda how it should be with an open source project, IMO.
 
 ## How do I get the latest _released_ version of FanFicFare?
 
@@ -101,9 +100,9 @@ We also have a [user group] for all versions.
 
 ## How do I get the latest _test_ version of FanFicFare?
 
-FanFicFare is generally released only once a month, but there are 
-often many test versions (especially of the plugin) posted 
-between releases.  Note that these are _test_ versions--sometimes 
+FanFicFare is generally released only once a month, but there are
+often many test versions (especially of the plugin) posted
+between releases.  Note that these are _test_ versions--sometimes
 they are buggy.
 
 **Calibre Plugin:**
@@ -117,37 +116,73 @@ and then in Calibre, go to Preferences -> Plug-ins -> Load plug-in from file.
 The CLI test version is posted to testpypi.  To install it, use:
 `pip install --extra-index-url https://testpypi.python.org/pypi --upgrade FanFicFare`
 
-## I'm having SSL certificate errors--help?
+## Why am I having errors downloading from fanfiction.net? / Why am I getting 'Cloudflare' errors downloading from fanfiction.net?
 
-SSL is becoming more and more common.  But SSL certificates don't last 
-forever.  Lately, we've seen several users and more than one site 
-that started getting errors after an SSL certificate was
-expired, renewed, or replaced.  
+As of ~Dec 2020, the site fanfiction.net has started using the
+Cloudflare service for protection from automated attackers.
 
-SSL verification is a complicated process involving more than one 
+Unfortunately, the distinction between 'automated attacker' and
+'automated download tool' (such as FanFicFare) is a fine one.
+
+FanFicFare uses the public version of `cloudscraper` to help work with
+Cloudflare, and for some users that is sufficient.  (Note that the
+versions of OpenSSL bundled in Calibre prior to Calibre v5 are too old
+for Cloudflare and `cloudscraper` _will not_ work.)
+
+However, for many users (especially heavy users or those on
+'untrusted' networks), Cloudflare blocks more aggressively than can be
+easily automated around.  That's not surprising--it is their
+intention, after all.
+
+To side-step the issue of automated download while still allowing
+users the benefits of FanFicFare, I've implemented the [Browser Cache
+Feature](BrowserCacheFeature) in FanFicFare v4 (for fanfiction.net
+only at this time).  See the [Browser Cache Feature wiki
+page](BrowserCacheFeature) for further details.
+
+I still strongly recommend using email notifications for updates
+rather than using FanFicFare update to check for new chapters on lots
+of books.
+
+## I'm having SSL/TLS certificate errors--help?
+
+SSL(/TLS, indicated by URLs starting with `https:`) is becoming more
+and more common.  But SSL certificates don't last forever.
+
+SSL verification is a complicated process involving more than one
 certificate at more than one level, all of which eventually expire.
 
-When a site's SSL certificate expires, you will also see an error visiting 
-the site with your browser.  All you can do in that case is wait for the 
-site administrators to renew their cert.  If you have a way to contact
-the site administrators, you could also notify them about the issue.
+When the _site's_ SSL certificate expires, you will also see an error
+visiting the site with your browser.  All you can do in that case is
+wait for the site administrators to renew their cert.  If you have a
+way to contact the site administrators, you could also notify them
+about the issue.
 
-You can also get an error when any of the 'signing' certificates expire.
-Copies of some of these reside on your computer require periodic update
-to stay current.
+You can also get an error when any of the chain of 'signing' certificates
+expire.
 
-So far, most of those users that have had issues with on-computer certs 
-have been on Windows and the problem has been corrected by visiting the 
-site giving problems using the Microsoft browser (IE or Edge) on your 
-computer.  That seems to automatically update the operating system's 
-certificate store and make things work again.
+**Starting with FanFicFare v4:**  FanFicFare CLI now depends on the
+[`certifi`](https://pypi.org/project/certifi/) package for
+certificates while FanFicFare plugin bundles its own copy of `certifi`
+in the plugin zip.
+
+(It was a deliberate decision _not_ to use Calibre's bundled
+certificates because FanFicFare still supports significantly older
+versions of Calibre.  For example, the certificate bundle in Calibre
+2.85.1 is from Jan 2017.)
+
+Also starting with FanFicFare v4, you can set
+`use_ssl_unverified_context:true` in `personal.ini` for specific sites
+to by-pass SSL verification without impacting other sites or processes
+in both CLI and Plugin.  This is still a security risk, but now it is
+a much more minor one.
 
 ## Why rename the project?  What was wrong with FanFictionDownLoader(FFDL)?
 
 This project was first called [fanficdownloader][code.google project]
 and later FanFictionDownLoader(FFDL).  Neither name was especially
-distinctive--There's a completely unrelated project out there called
-fanfictiondownloader.net.
+distinctive--There's also a completely unrelated project out there
+called fanfictiondownloader.net that had the name first.
 
 Then in March 2015, Google announced that code.google.com was going to
 be shutdown and all projects would have to move to other hosting.
@@ -182,8 +217,8 @@ We also have a Google [user group] for all versions.
 
 I do _not_ recommend using FanFicFare that way. Checking for updates
 on dozens (or hundreds or thousands) of stories at once causes
-excessive traffic on the source site. fanfiction.net and archiveofourown.org 
-in particular, have been known to block people's IP address or refuse requests 
+excessive traffic on the source site. fanfiction.net and archiveofourown.org
+in particular, have been known to block people's IP address or refuse requests
 if they generate too much traffic.
 
 Instead, I highly recommend that you 'follow' stories and use the
@@ -195,7 +230,7 @@ reason to believe that a particular story has changes in previous
 chapters.  Even for Mobi file users, I recommend downloading to EPUB
 and converting.
 
-I repeat, doing mass updates is not recommended. 
+I repeat, doing mass updates is not recommended.
 
 ## How do I setup FanFicFare to read my story update notification emails for me?
 
@@ -222,21 +257,6 @@ libraries have different settings.
 given FanFicFare your password, any plugin or other part of Calibre
 could potentially read it if it knows to look for it. Alternatively,
 if you use 2FA on Gmail you can use [Google App Passwords](https://support.google.com/accounts/answer/185833#app-passwords).
-
-## Why am I having errors downloading from fanfiction.net?
-
-The site fanfiction.net has apparently implemented a throttling system
-that blocks requests from users who make too many hits to their
-servers.  The value of 'too many' is not known, but appears to be
-around 12-15 downloads in a short period of time.
-
-The default value for `slow_down_sleep_time` for fanfiction.net has
-been increased and the number of servers requests decreased.  That
-seems to have helped.
-
-But I still strongly recommend using email notifications for updates
-rather than using FanFicFare update to check for new chapters on lots
-of books.
 
 ## Can FanFicFare download a story containing images?
 
@@ -388,13 +408,13 @@ changes.
 
 If you _do_ plan to update an EPUB again using FanFicFare, you should
 use a tool that doesn't change the file layout inside the EPUB.
-Updating an EPUB use the previous chapter texts from your edited EPUB, 
+Updating an EPUB use the previous chapter texts from your edited EPUB,
 but the title page, TOC, etc will be regenerated.
 
-Calibre's Edit Book feature does a good job, but the way FanFicFare creates 
-Anthology books (using EpubMerge) can be confusing because it creates directory 
-structured EPUBs.  To see the full path file names in Edit Book, go into Edit 
-Book's Preferences, Main Window, and enable 'Show full file paths in the Files 
+Calibre's Edit Book feature does a good job, but the way FanFicFare creates
+Anthology books (using EpubMerge) can be confusing because it creates directory
+structured EPUBs.  To see the full path file names in Edit Book, go into Edit
+Book's Preferences, Main Window, and enable 'Show full file paths in the Files
 Browser'.
 
 [Sigil] is still reported to have problems with Anthology EPUBs.  See
@@ -669,17 +689,17 @@ In steps:
 
   1. Go to Calibre Preferences->Add your own columns (in the Interface
   group), and add a column (Text type or Yes/No).
-  
+
   1. You will be prompted to re-start Calibre.
-  
+
   1. After re-start, check the display and drag the new column to
   where desired,
-  
+
   1. Open FanFicFare's configuration and go to the 'Custom Columns'
   tab - the new field should be listed. Select a value to populate
   this field with from the drop down list, presumably
   'Status:Completed'.
-  
+
   1. Next time you update a book, it's Status will be populated in
   that column.
 
@@ -734,7 +754,7 @@ FanFicFare, by default, strips out style attributes, ignores site/story specific
 
 1. EPUB (the primary output format) only supports a subset of (X)HTML.
 1. eInk eBook Readers (the assumed target device) are gray scale and have additional limitations.
-1. To make FanFicFare output from any site and author more similar.  
+1. To make FanFicFare output from any site and author more similar.
 
 You can get part of the story formatting back, depending on how it was implemented in the story.
 
@@ -904,7 +924,7 @@ I continued to support the web service in recent years as a legacy for the users
 
 I plan to continue maintaining the Calibre Plugin and Python CLI versions of FanFicFare. But at this point, I'm shutting down the web service.
 
-If you are interested in possibly taking over or creating your own web service, please join the conversation at the [FanFicFare Google Group](https://groups.google.com/group/fanfic-downloader). 
+If you are interested in possibly taking over or creating your own web service, please join the conversation at the [FanFicFare Google Group](https://groups.google.com/group/fanfic-downloader).
 
 ## Why don't you take donations to pay for more web service quota?
 
@@ -968,7 +988,7 @@ output formats, we'd be happy to work with them.
 ## Why didn't FanFicFare collect Series for story X?
 
 Not all sites have series.  And sometimes a site will add series after
-the FanFicFare code was written.  
+the FanFicFare code was written.
 
 But not all sites that have series use them for series--some instead
 use them for reading lists or favorites lists.  There are a few sites
@@ -1023,7 +1043,7 @@ might for a CLI user, for example.
 This seems to work:
 
 ```
-# defaults so is affects everything, but can be overridden by 
+# defaults so is affects everything, but can be overridden by
 # more specific sections.
 [defaults]
 # 'add_to_' concats on to existing param, thus the leading comma
@@ -1035,7 +1055,7 @@ add_to_include_subject_tags:,oneshot
 
 # Change oneshot to ['Completed'] to ['Completed','Oneshot'] only when
 # numChapters is exactly 1.
-# with ',' instead of '\,' it would be ['Completed'] to 
+# with ',' instead of '\,' it would be ['Completed'] to
 # ['Completed,Oneshot']--one string instead of two.
 add_to_replace_metadata:
  oneshot=>Completed=>Completed\,Oneshot&&numChapters=>^1$
