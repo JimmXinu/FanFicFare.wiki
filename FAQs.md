@@ -2,6 +2,7 @@
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+
 - [Please add site XYZ to FanFicFare?](#please-add-site-xyz-to-fanficfare)
 - [How do I get the latest _released_ version of FanFicFare?](#how-do-i-get-the-latest-_released_-version-of-fanficfare)
 - [How do I get the latest _test_ version of FanFicFare?](#how-do-i-get-the-latest-_test_-version-of-fanficfare)
