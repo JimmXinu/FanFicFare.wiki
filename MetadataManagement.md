@@ -141,3 +141,12 @@ Some fandoms have characters of indeterminate gender (e.g. player characters in 
     exclude_metadata_pre:
     ## Removes "CharacterName" if Male or Female CharacterName is already present.
      characters=~^CharacterName&&characters=~^(Male|Female) CharacterName
+
+### Cleaner comments
+
+    [defaults]
+    add_to_replace_metadata:
+    ## Changes line breaks to paragraphs
+     description=><br/>=></p><p>
+    ## Applies justified alignment to paragraphs
+     description=><p>=><p align="justify">
