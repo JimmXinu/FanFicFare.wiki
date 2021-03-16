@@ -144,6 +144,8 @@ Some fandoms have characters of indeterminate gender (e.g. player characters in 
 
 ### Cleaner comments
 
+For some reason this does not seem to work for Fanfiction.net. I am working on figuring out why.
+
     [defaults]
     add_to_replace_metadata:
     ## Changes line breaks to paragraphs
