@@ -77,10 +77,6 @@ Example URLs:
 Example URLs:
   * http://faerie-archive.com/viewstory.php?sid=1234
 
-#### fanfic.castletv.net
-Example URLs:
-  * http://fanfic.castletv.net/viewstory.php?sid=1234
-
 #### fanfic.hu
 Example URLs:
   * https://fanfic.hu/merengo/viewstory.php?sid=1234
@@ -126,10 +122,6 @@ Example URLs:
 #### fictionmania.tv
 Example URLs:
   * https://fictionmania.tv/stories/readtextstory.html?storyID=1234
-
-#### fictionpad.com
-Example URLs:
-  * https://fictionpad.com/author/Author/stories/1234/Some-Title
 
 #### ficwad.com
 Example URLs:
@@ -236,6 +228,12 @@ Example URLs:
 Example URLs:
   * http://ninelivesarchive.com/viewstory.php?sid=1234
 
+#### novelfull.com
+Example URLs:
+  * no
+  * such
+  * example
+
 #### novelonlinefull.com
 Example URLs:
   * https://novelonlinefull.com/novel/astoryname
@@ -294,7 +292,8 @@ Example URLs:
 
 #### spikeluver.com
 Example URLs:
-  * http://spikeluver.com/SpuffyRealm/viewstory.php?sid=1234
+  * https://spikeluver.com/SpuffyRealm/viewstory.php?sid=1234
+  * https://spikeluver.com/SpuffyRealm/viewstory.php?sid=1234&chapter=2
 
 #### squidgeworld.org
 Example URLs:
@@ -425,15 +424,6 @@ Example URLs:
 #### www.bdsmlibrary.com
 Example URLs:
   * https://www.bdsmlibrary.com/stories/story.php?storyid=1234
-
-#### www.deandamage.com
-Example URLs:
-  * http://www.deandamage.com/viewstory.php?sid=1234
-  * http://www.deandamage.com/viewstory.php?sid=1234&chapter=2
-
-#### www.deepinmysoul.net
-Example URLs:
-  * https://www.deepinmysoul.net/fiction/viewstory.php?sid=1234
 
 #### www.destinysgateway.com
 Example URLs:
@@ -593,11 +583,6 @@ Example URLs:
 Example URLs:
   * http://www.potionsandsnitches.org/fanfiction/viewstory.php?sid=1234
 
-#### www.potterfics.com
-Example URLs:
-  * https://www.potterfics.com/historias/12345
-  * https://www.potterfics.com/historias/12345/capitulo-1
-
 #### www.pretendercentre.com
 Example URLs:
   * https://www.pretendercentre.com/missingpieces/viewstory.php?sid=1234
@@ -658,15 +643,6 @@ Example URLs:
   * https://www.thedelphicexpanse.com/archive/viewstory.php?sid=1234
   * https://www.thedelphicexpanse.com/archive/viewstory.php?sid=1234&chapter=2
 
-#### www.thepetulantpoetess.com
-Example URLs:
-  * http://www.thepetulantpoetess.com/viewstory.php?sid=1234
-
-#### www.thundercatsfans.org
-Example URLs:
-  * https://www.thundercatsfans.org/tcfans/fanfiction/viewstory.php?sid=1234
-  * https://www.thundercatsfans.org/tcfans/fanfiction/viewstory.php?sid=1234&chapter=2
-
 #### www.tomparisdorm.com
 Example URLs:
   * http://www.tomparisdorm.com/viewstory.php?sid=1234
@@ -680,7 +656,7 @@ Example URLs:
 
 #### www.twilighted.net
 Example URLs:
-  * http://www.twilighted.net/viewstory.php?sid=1234
+  * https://www.twilighted.net/viewstory.php?sid=1234
 
 #### www.utopiastories.com
 Example URLs:
@@ -796,6 +772,15 @@ Removed Jan 2020:
 
 Removed Aug 2020:
 - gravitytales.com, closed as per web site, now redirects to webnovel.com.
+
+Removed Apr 2021:
+- fictionpad.com, completely different site, looks like generic parked?
+- www.thundercatsfans.org, no longer efiction, now static pages and PDFs
+- www.thepetulantpoetess.com, no longer efiction, URLs like OTW but different
+- www.potterfics.com, "Potterfics.com has closed its doors forever"
+- fanfic.castletv.net, DNS there, no server, last successful 2018-10-21
+- deandamage.com, site there, efiction broken, last successful 2018-12-04
+- www.deepinmysoul.net, moved to deepinmysoul.nl and changed software--not eFiction anymore, <100 stories, all old
 
 ## Sites not supported
 
