@@ -150,7 +150,8 @@ replace_metadata:
  category=>Starsky and Hutch=>Starsky &amp; Hutch
 ```
 
-Another wrinkle is that you can split one list item into multiple list entries by using \, in the replacement string.  Example:
+## Splitting / Adding Items to a List
+Another wrinkle is that you can split one list item into multiple list entries by using `\,` in the replacement string.  Or add new items depending on what's already there.  Example:
 
 ```
 replace_metadata:
