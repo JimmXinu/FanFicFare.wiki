@@ -3,7 +3,6 @@
 
 - [INI File Location](#ini-file-location)
     - [Command Line Interface(CLI)](#command-line-interfacecli)
-    - [Web Service](#web-service)
     - [Calibre Plugin](#calibre-plugin)
     - [Calibre Plugin CLI](#calibre-plugin-cli)
 - [INI File Sections](#ini-file-sections)
@@ -35,10 +34,6 @@
 The CLI loads `personal.ini` files from the present working directory (`./personal.ini`), 
 `~/.fanficfare/personal.ini`, `$XDG_CONFIG_HOME/fanficfare/personal.ini` and `~/.fanficdownloader/personal.ini` (for backward compatibility), in that order of precedence.  IE, if you have both `~/.fanficfare/personal.ini` and `./personal.ini` both are read and used, but the contents of `./personal.ini` take precedence.
 
-### Web Service
-
-Once logged in, click the _User Configuration_ link.
-
 ### Calibre Plugin
 
 The `personal.ini` 'file' is stored in each Calibre library's database and can accessed from the FanFicFare plugin configuration dialog:
@@ -55,7 +50,7 @@ When invoked by CLI, the plugin version will use the copy of CLI `defaults.ini` 
 
 The `personal.ini` settings control many FanFicFare features and give you control over many of the details of how FanFicFare works.  But the different keyword settings will or will not apply depending on what section they appear in and when.
 
-This document is intended to explain how the precedence of different sections and keywords work.  As of this writing (April 2016), the `defaults.ini` file is still the best reference of all FanFicFare INI settings ([Webservice/CLI](https://github.com/JimmXinu/FanFicFare/blob/master/fanficfare/defaults.ini) and [Calibre Plugin](https://github.com/JimmXinu/FanFicFare/blob/master/calibre-plugin/plugin-defaults.ini) have slightly different versions).
+This document is intended to explain how the precedence of different sections and keywords work.  As of this writing (April 2016), the `defaults.ini` file is still the best reference of all FanFicFare INI settings ([CLI](https://github.com/JimmXinu/FanFicFare/blob/master/fanficfare/defaults.ini) and [Calibre Plugin](https://github.com/JimmXinu/FanFicFare/blob/master/calibre-plugin/plugin-defaults.ini) have slightly different versions).
 
 ## Section Precedence
 The basic precedence order for sections (using an epub format download from the non-existent site test1.com as an example) from least to most is:
