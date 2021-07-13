@@ -107,6 +107,11 @@ Example URLs:
 Example URLs:
   * https://fastnovel.net/a-story-name-id
 
+#### ficbook.net
+Example URLs:
+  * https://ficbook.net/readfic/12345
+  * https://ficbook.net/readfic/93626/246417#part_content
+
 #### fiction.live
 Example URLs:
   * https://fiction.live/stories/Example-Story-Title/17CharacterIDhere/home
@@ -365,6 +370,11 @@ Example URLs:
 Example URLs:
   * https://voracity2.e-fic.com/viewstory.php?sid=1234
 
+#### worldofx.de
+Example URLs:
+  * http://worldofx.de/viewstory.php?sid=1234
+  * http://worldofx.de/viewstory.php?sid=1234&chapter=2
+
 #### wuxiaworld.site
 Example URLs:
   * https://wuxiaworld.site/novel/story-name
@@ -478,11 +488,6 @@ Example URLs:
   * https://www.fanfiktion.de/s/46ccbef30000616306614050
   * https://www.fanfiktion.de/s/46ccbef30000616306614050/1
   * https://www.fanfiktion.de/s/46ccbef30000616306614050/1/story-name
-
-#### www.ficbook.net
-Example URLs:
-  * https://www.ficbook.net/readfic/12345
-  * https://www.ficbook.net/readfic/93626/246417#part_content
 
 #### www.fictionalley.org
 Example URLs:
