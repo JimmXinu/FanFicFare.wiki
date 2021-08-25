@@ -126,7 +126,7 @@ Example URLs:
 
 #### fictionmania.tv
 Example URLs:
-  * https://fictionmania.tv/stories/readtextstory.html?storyID=1234
+  * http://fictionmania.tv/stories/readtextstory.html?storyID=1234
 
 #### ficwad.com
 Example URLs:
@@ -158,10 +158,6 @@ Example URLs:
 Example URLs:
   * http://gluttonyfiction.com/viewstory.php?sid=1234
   * http://gluttonyfiction.com/viewstory.php?sid=1234&chapter=2
-
-#### harrypotterfanfiction.com
-Example URLs:
-  * https://harrypotterfanfiction.com/viewstory.php?psid=1234
 
 #### hlfiction.net
 Example URLs:
@@ -786,6 +782,9 @@ Removed Apr 2021:
 - fanfic.castletv.net, DNS there, no server, last successful 2018-10-21
 - deandamage.com, site there, efiction broken, last successful 2018-12-04
 - www.deepinmysoul.net, moved to deepinmysoul.nl and changed software--not eFiction anymore, <100 stories, all old
+
+Removed Aut 2021:
+- harrypotterfanfiction.com, site closed
 
 ## Sites not supported
 
