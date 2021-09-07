@@ -1,10 +1,12 @@
 # Browser Cache Feature
 
-FanFicFare now has the ability to read your Firefox, Chrome or Chromium based browser cache for _**fanfiction.net stories only**_ instead of (or in addition to) going out to the fanfiction.net servers for them.
+FanFicFare now has the ability to read your Firefox, Chrome or Chromium based browser cache for _**fanfiction.net, fictionpress.com or ficbook.net stories only**_ instead of (or in addition to) going out to the servers for them.
 
 The reason to do this is for when FFF is failing due to CloudFlare, but you can still see the story pages manually in your browser.
 
 This feature has been tested on Firefox and Chrome browsers on Windows, Mac and Linux.  Users report it works with Chromium-based browsers Vivaldi and Microsoft Edge and Firefox-based browser Waterfox.
+
+It has also been shown to work with the cache created by [the FanFictionDownloader program](https://www.fanfictiondownloader.net) on Windows and Mac.  See [[FanFictionDownloader section below|BrowserCacheFeature#fanfictiondownloader]] for more details, including finding the cache location.
 
 To use this: 
 1. Figure out where your browser cache directory is and in `personal.ini` (see [INI File page](https://github.com/JimmXinu/FanFicFare/wiki/INI-File#ini-file-location]) for location) set `browser_cache_path` under `[defaults]`.  Many browsers will tell you your cache location if you enter `about:cache` into the address bar.  There are additional suggestions listed below.
@@ -124,3 +126,14 @@ The WebToEpub ([Chrome](https://chrome.google.com/webstore/detail/webtoepub/akil
 WebToEpub can also be used to spin through the chapters for you to load them into the browser can while it generates it's epub (the button is 'Pack EPUB').
 
 If WebToEpub gets 'stuck' while downloading chapters, you can manually click through few fanfiction.net pages in another tab (likely seeing a Captcha) and that will frequently allow it to continue.
+
+## FanFictionDownloader
+[FanFictionDownloader](https://www.fanfictiondownloader.net) is a long standing tool for downloading fanfiction stories for different sites, including fanfiction.net and fictionpress.com, that runs on Windows, Mac and Linux (I couldn't get 0.9.4 to run on Ubuntu 21.04 or 20.04, but I honestly didn't try very hard).
+
+FanFictionDownloader includes a Chromium browser engine that it uses to fetch pages, which writes the same kind of cache as Chrome.  This lets FanFicFare use that cache exactly the same as normal browsers as described above.
+
+For me, FanFictionDownloader kept its cache at the following locations (replacing YourUser with your user name):
+- Windows: `C:\Users\YourUser\AppData\Local\fanficdownloader\cache\QtWebEngine\Default\Cache`
+- Mac: `/Users/YourUser/Library/Caches/fanficdownloader/QtWebEngine/Default/Cache`
+
+FYI, FanFicFare used to _also_ be named FanFictionDownLoader or fanficdownloader before being renamed. FanFictionDownloader.net had that name first. There's never been any relation but similarity of purpose between the two.
