@@ -40,7 +40,7 @@ obtained from within calibre itself, or in the Mobile Read
 
 ### Important Notice about Web Service Version
 
-Starting Nov 30, Google will only allow me to update the web service if I give them a way to bill me for 'building' the app.
+Starting Nov 30 2019, Google would only allow me to update the web service if I give them a way to bill me for 'building' the app.
 
 And once they have a way to bill me, they will charge when the service goes past the free limit unless manually turned off each time or more draconian scaling settings are used:
 
