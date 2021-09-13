@@ -21,6 +21,7 @@ Before proceeding, you need to edit Personal.Ini in FFF to use FFD's cache. You 
 **To edit personal.ini:**
 
 1. Select Configure FanFicFare:
+
 [[images/FanFictionDownloader-FanFicFare-Batch/image0001.png]]
 
 2. Go to the second tab, "personal.ini" 
@@ -66,13 +67,13 @@ use_browser_cache:true
 
 2. Populate the FFF Download from URL window using _one_ of the following methods:
 
- a. Open Fanfiction.net and navigate to a page containing stories you would like to download or update. Highlight the Drag and drop from there into the FFF URL window:
+    a. Open Fanfiction.net and navigate to a page containing stories you would like to download or update. Highlight the Drag and drop from there into the FFF URL window:
 
 [[images/FanFictionDownloader-FanFicFare-Batch/image0005.png]]
 
- b. Copy & paste one or more URLs you received via email notification into the window.
+    b. Copy & paste one or more URLs you received via email notification into the window.
 
- c. Get an entire web page's worth of links.
+    c. Get an entire web page's worth of links.
 
 First select Get Story URLs from Web Page
 
@@ -98,9 +99,9 @@ Open any text editor, such as Notepad, copy/paste the contents of the FFF Downlo
 
 4. Use FFD to download the stories.
 
- a. First, open FFD if it isn't already open 
+    a. First, open FFD if it isn't already open 
 
- b. Check and update your configuration, if necessary;
+    b. Check and update your configuration, if necessary;
 
 [[images/FanFictionDownloader-FanFicFare-Batch/image0010.png]]
 
@@ -110,7 +111,7 @@ Make sure you know where your downloads will go, and update (click the button wi
 
 The remaining options can be set however you like.
 
- c. Now use the menu to select Read links from file:
+    c. Now use the menu to select Read links from file:
 
 [[images/FanFictionDownloader-FanFicFare-Batch/image0012.png]]
 
