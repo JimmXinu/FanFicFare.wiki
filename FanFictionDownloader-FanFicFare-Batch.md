@@ -48,7 +48,7 @@ If you've already configured [Browser Cache Feature], you'll see a block of text
 Note that each line that starts with "#" is commented out and so will not be executed. Comment out (don't delete) any references to your Chrome or Firefox cache (so you can easily restore them later, if desired) and insert the following (replacing "yourusername" with your actual username):
 `browser_cache_path:C:\Users\YourUserName\AppData\Local\fanficdownloader\cache\QtWebEngine\Default\Cache`
 
-Also, if you weren't using the browser cache feature previously, make sure the entry under www.fanciction.net is set as follows (the lines starting with "##" aren't essential - they're comments.
+Also, if you weren't using the browser cache feature previously, make sure the entry under www.fanfiction.net is set as follows (the lines starting with "##" aren't essential - they're comments.
 
 ```
 [www.fanfiction.net]
