@@ -73,10 +73,6 @@ Example URLs:
 Example URLs:
   * http://erosnsappho.sycophanthex.com/viewstory.php?sid=1234
 
-#### faerie-archive.com
-Example URLs:
-  * http://faerie-archive.com/viewstory.php?sid=1234
-
 #### fanfic.hu
 Example URLs:
   * https://fanfic.hu/merengo/viewstory.php?sid=1234
@@ -98,10 +94,6 @@ Example URLs:
 #### fanfictalk.com
 Example URLs:
   * https://fanfictalk.com/archive/viewstory.php?sid=1234
-
-#### fanfiction-junkies.de
-Example URLs:
-  * http://fanfiction-junkies.de/efiction/viewstory.php?sid=1234
 
 #### fastnovel.net
 Example URLs:
@@ -175,11 +167,6 @@ Example URLs:
 Example URLs:
   * https://inkbunny.net/s/1234567
 
-#### it-could-happen.net
-Example URLs:
-  * http://it-could-happen.net/viewstory.php?sid=1234
-  * http://it-could-happen.net/viewstory.php?sid=1234&chapter=2
-
 #### ksarchive.com
 Example URLs:
   * https://ksarchive.com/viewstory.php?sid=1234
@@ -219,11 +206,6 @@ Example URLs:
 Example URLs:
   * https://ncisfiction.com/viewstory.php?sid=1234
   * https://ncisfiction.com/viewstory.php?sid=1234&chapter=2
-
-#### nha.magical-worlds.us
-Example URLs:
-  * http://nha.magical-worlds.us/viewstory.php?sid=1234
-  * http://nha.magical-worlds.us/viewstory.php?sid=1234&chapter=2
 
 #### ninelivesarchive.com
 Example URLs:
@@ -266,11 +248,6 @@ Example URLs:
   * http://scifistories.com/s/1234:4010
   * https://scifistories.com/s/1234
   * https://scifistories.com/s/1234:4010
-
-#### sebklaine.net
-Example URLs:
-  * http://sebklaine.net/viewstory.php?sid=1234
-  * http://sebklaine.net/viewstory.php?sid=1234&chapter=2
 
 #### sheppardweir.com
 Example URLs:
@@ -374,6 +351,7 @@ Example URLs:
 #### wuxiaworld.site
 Example URLs:
   * https://wuxiaworld.site/novel/story-name
+  * https://wuxiaworldsite.com/novel/story-name
 
 #### www.adastrafanfic.com
 Example URLs:
@@ -612,10 +590,6 @@ Example URLs:
 Example URLs:
   * https://www.siye.co.uk/siye/viewstory.php?sid=1234
 
-#### www.squidge.org/peja
-Example URLs:
-  * https://www.squidge.org/peja/cgi-bin/viewstory.php?sid=1234
-
 #### www.starskyhutcharchive.net
 Example URLs:
   * http://www.starskyhutcharchive.net/viewstory.php?sid=1234
@@ -783,8 +757,16 @@ Removed Apr 2021:
 - deandamage.com, site there, efiction broken, last successful 2018-12-04
 - www.deepinmysoul.net, moved to deepinmysoul.nl and changed software--not eFiction anymore, <100 stories, all old
 
-Removed Aut 2021:
+Removed Aug 2021:
 - harrypotterfanfiction.com, site closed
+
+Removed Sep 2021:
+-  www.squidge.org/peja (now hosted on squidgeworld.org)
+- faerie-archive.com
+- fanfiction-junkies.de
+- it-could-happen.net
+- sebklaine.net
+- nha.magical-worlds.us
 
 ## Sites not supported
 
