@@ -463,10 +463,10 @@ Example URLs:
   * https://www.fanfiktion.de/s/46ccbef30000616306614050/1
   * https://www.fanfiktion.de/s/46ccbef30000616306614050/1/story-name
 
-#### www.fictionalley.org
+#### www.fictionalley-archive.org
 Example URLs:
-  * http://www.fictionalley.org/authors/drt/DA.html
-  * http://www.fictionalley.org/authors/drt/JOTP01a.html
+  * https://www.fictionalley-archive.org/authors/drt/DA.html
+  * https://www.fictionalley-archive.org/authors/drt/JOTP01a.html
 
 #### www.fictionpress.com
 Example URLs:
@@ -761,12 +761,15 @@ Removed Aug 2021:
 - harrypotterfanfiction.com, site closed
 
 Removed Sep 2021:
--  www.squidge.org/peja (now hosted on squidgeworld.org)
+- www.squidge.org/peja (now hosted on squidgeworld.org)
 - faerie-archive.com
 - fanfiction-junkies.de
 - it-could-happen.net
 - sebklaine.net
 - nha.magical-worlds.us
+
+Replaced Nov 2021:
+- www.fictionalley.org replaced with www.fictionalley-archive.org
 
 ## Sites not supported
 
