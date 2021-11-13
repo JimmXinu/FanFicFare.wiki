@@ -94,7 +94,7 @@ background_color: ffffff
 ## background_color to be in the same section, if included in CSS.
 ## 'adobe-text-layout: optimizeSpeed;' prevents hyphenation on newer Nooks
 ## Only ini substs, like background_color are done.
-output_css: 
+output_css:
  body { background-color: #%(background_color)s;
         text-align: justify;
         margin: 2%%;
@@ -280,6 +280,14 @@ Three values are passed to each, `number` (the chapter number),
 `chapter` (the chapter name), and `index04`, (the chapter number padded
 with 0's to four digits).  That's the way each chapter file/section is
 named.
+
+When an epub chapter is read back in during update, everything outside
+the `<body>` tag is discarded, as well as the first `<h3>`, the first
+`<h2>` tag (for historical reasons), and any tag with `class`
+`skip_on_ffdl_update`.  That way you can include additional items in
+`chapter_start` inside the `<body>` tag that will be replaced each
+update.  This is useful for sites that have additional chapter info,
+like chapter word counts or chapter dates.
 
 ```
 [epub]
@@ -674,10 +682,10 @@ is define a `newline` parameter and include it in other parameters as
 
 ```
 [txt]
-# make sure to keep a single space on the line after this--it's 
+# make sure to keep a single space on the line after this--it's
 # one, empty newline for inclusion below.
 newline:
- 
+
 # You can't see it, but there's a space on the line above.
 ```
 
@@ -697,7 +705,7 @@ file_start:
  by ${author}
  %(newline)s
  %(newline)s
- 
+
 # metadata
 file_end:
 ```
