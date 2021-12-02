@@ -413,6 +413,10 @@ Example URLs:
 Example URLs:
   * http://www.destinysgateway.com/viewstory.php?sid=1234
 
+#### www.deviantart.com
+Example URLs:
+  * https://www.deviantart.com/<author>/art/<work-name>
+
 #### www.dokuga.com
 Example URLs:
   * http://www.dokuga.com/fanfiction/story/1234/1
@@ -565,6 +569,10 @@ Example URLs:
 #### www.pretendercentre.com
 Example URLs:
   * https://www.pretendercentre.com/missingpieces/viewstory.php?sid=1234
+
+#### www.psychfic.com
+Example URLs:
+  * http://www.psychfic.com/viewstory.php?sid=1234
 
 #### www.qaf-fic.com
 Example URLs:
