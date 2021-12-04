@@ -32,9 +32,15 @@ See the [FlareSolverr] project page for how to install and run the proxy.
 
 **Note**: FlareSolverr v2 and newer are better able to handle newer Cloudflare challenges, but remove the ability to download binary image files.  At the time of this writing (Nov 2021), you need to use Flaresolverr [v1.2.9](https://github.com/FlareSolverr/FlareSolverr/releases/tag/v1.2.9) to get images through FlareSolverr.
 
-FlareSolverr proxy has been seen to work with FanFicFare on several sites that block FFF directly, including: fanfiction.net, fictionpress.com, novelfull.com and wuxiaworld.site.
+FlareSolverr proxy has been seen to work with FanFicFare on several sites that block FFF directly, including: 
+- fanfiction.net 
+- fictionpress.com
+- novelfull.com
+- wuxiaworld.site
 
 It has also been seen to **not** work with login on XenForoForum sites, including: forums.spacebattles.com, forums.sufficientvelocity.com, forum.questionablequesting.com, etc.
+
+**NOTE: I have found it helps with FlareSolverr for fanfiction.net if you first visit a story URL in browser and wait for the CloudFlare verification to finish _before_ trying to use FFF and FlareSolverr.**
 
 You configure the proxy in `personal.ini` like this, changing the site section as desired:
 ```
