@@ -30,7 +30,6 @@ To use this:
 ### defaults.ini settings:
 Copy what you need from `defaults.ini` to `personal.ini`.
 ```
-[defaults]
 ## As a work around for certain sites blocking automated downloads,
 ## FFF now offers the ability to look for pages in your Chrome(or
 ## Chromium-derived) or Firefox browser's cache.  Requires both
@@ -40,7 +39,9 @@ Copy what you need from `defaults.ini` to `personal.ini`.
 ## cache.  Here are a few examples for different OS.  Note that all
 ## have YOUR user name in them somewhere as well as a Profile name,
 ## frequently Default.  Make sure you have personalized (and
-## uncommented) ONE browser_cache_path setting.  
+## uncommented) ONE browser_cache_path setting.  Also note that Chrome
+## browsers added an additional directory level, 'Cache_Data', in
+## early 2022.
 
 ## Note also that browser_cache_path goes under [defaults] because
 ## browser cache is read once and shared between all downloads for
@@ -51,22 +52,22 @@ Copy what you need from `defaults.ini` to `personal.ini`.
 
 ## windows:
 ### Chrome:
-#browser_cache_path:C:\Users\YourUser\AppData\Local\Google\Chrome\User Data\Default\Cache
-#browser_cache_path:C:\Users\YourUser\AppData\Local\Google\Chrome\User Data\Profile 1\Cache
+#browser_cache_path:C:\Users\YourUser\AppData\Local\Google\Chrome\User Data\Default\Cache\Cache_Data
+#browser_cache_path:C:\Users\YourUser\AppData\Local\Google\Chrome\User Data\Profile 1\Cache\Cache_Data
 ### Firefox
 #browser_cache_path:C:\Users\YourUser\AppData\Local\Mozilla\Firefox\Profiles\ZjwI7Fo4.default\cache2
 
 ## mac:
 ### Chrome:
-#browser_cache_path:/Users/your.user/Library/Caches/Google/Chrome/Default/Cache
-#browser_cache_path:/Users/your.user/Library/Caches/Google/Chrome/Profile 2/Cache
+#browser_cache_path:/Users/your.user/Library/Caches/Google/Chrome/Default/Cache/Cache_Data
+#browser_cache_path:/Users/your.user/Library/Caches/Google/Chrome/Profile 2/Cache/Cache_Data
 ### Firefox
 #browser_cache_path:/Users/your.user/Library/Caches/Firefox/Profiles/43fkezvc.default-release/cache2
 
 ## linux:
 ### Chrome:
-#browser_cache_path:/home/youruser/.cache/google-chrome/Default/Cache
-#browser_cache_path:/home/youruser/.cache/google-chrome/Profile 1/Cache
+#browser_cache_path:/home/youruser/.cache/google-chrome/Default/Cache/Cache_Data
+#browser_cache_path:/home/youruser/.cache/google-chrome/Profile 1/Cache/Cache_Data
 ### Firefox
 #browser_cache_path:/home/youruser/.cache/mozilla/firefox/dk4o1y83.default-release/cache2
 
@@ -133,7 +134,7 @@ If WebToEpub gets 'stuck' while downloading chapters, you can manually click thr
 FanFictionDownloader includes a Chromium browser engine that it uses to fetch pages, which writes the same kind of cache as Chrome.  This lets FanFicFare use that cache exactly the same as normal browsers as described above.
 
 For me, FanFictionDownloader kept its cache at the following locations (replacing YourUser with your user name):
-- Windows: `C:\Users\YourUser\AppData\Local\fanficdownloader\cache\QtWebEngine\Default\Cache`
-- Mac: `/Users/YourUser/Library/Caches/fanficdownloader/QtWebEngine/Default/Cache`
+- Windows: `C:\Users\YourUser\AppData\Local\fanficdownloader\cache\QtWebEngine\Default\Cache\Cache_Data`
+- Mac: `/Users/YourUser/Library/Caches/fanficdownloader/QtWebEngine/Default/Cache/Cache_Data`
 
 FYI, FanFicFare used to _also_ be named FanFictionDownLoader or fanficdownloader before being renamed. FanFictionDownloader.net had that name first. There's never been any relation but similarity of purpose between the two.
