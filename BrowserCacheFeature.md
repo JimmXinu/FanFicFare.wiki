@@ -134,7 +134,9 @@ If WebToEpub gets 'stuck' while downloading chapters, you can manually click thr
 FanFictionDownloader includes a Chromium browser engine that it uses to fetch pages, which writes the same kind of cache as Chrome.  This lets FanFicFare use that cache exactly the same as normal browsers as described above.
 
 For me, FanFictionDownloader kept its cache at the following locations (replacing YourUser with your user name):
-- Windows: `C:\Users\YourUser\AppData\Local\fanficdownloader\cache\QtWebEngine\Default\Cache\Cache_Data`
-- Mac: `/Users/YourUser/Library/Caches/fanficdownloader/QtWebEngine/Default/Cache/Cache_Data`
+- Windows: `C:\Users\YourUser\AppData\Local\fanficdownloader\cache\QtWebEngine\Default\Cache`
+- Mac: `/Users/YourUser/Library/Caches/fanficdownloader/QtWebEngine/Default/Cache`
+
+   Note: Newer versions of FanFictionDownLoader might also add `/Cache_Data` to the cache directory.  As of Jan 2022, there wasn't a new FanFictionDownLoader version yet.
 
 FYI, FanFicFare used to _also_ be named FanFictionDownLoader or fanficdownloader before being renamed. FanFictionDownloader.net had that name first. There's never been any relation but similarity of purpose between the two.
