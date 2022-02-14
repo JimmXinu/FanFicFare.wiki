@@ -73,10 +73,6 @@ Example URLs:
 Example URLs:
   * http://erosnsappho.sycophanthex.com/viewstory.php?sid=1234
 
-#### fanfic.hu
-Example URLs:
-  * https://fanfic.hu/merengo/viewstory.php?sid=1234
-
 #### fanfic.potterheadsanonymous.com
 Example URLs:
   * http://fanfic.potterheadsanonymous.com/viewstory.php?sid=1234
@@ -155,10 +151,6 @@ Example URLs:
 Example URLs:
   * https://hlfiction.net/viewstory.php?sid=1234
 
-#### hpfanficarchive.com
-Example URLs:
-  * http://hpfanficarchive.com/stories/viewstory.php?sid=1234
-
 #### imagine.e-fic.com
 Example URLs:
   * https://imagine.e-fic.com/viewstory.php?sid=1234
@@ -192,6 +184,11 @@ Example URLs:
   * https://mcstories.com/StoryTitle/
   * https://mcstories.com/StoryTitle/index.html
   * https://mcstories.com/StoryTitle/StoryTitle1.html
+
+#### merengo.hu
+Example URLs:
+  * https://merengo.hu/viewstory.php?sid=1234
+  * https://merengo.hu/viewstory.php?sid=1234&chapter=2
 
 #### merlinfic.dtwins.co.uk
 Example URLs:
@@ -237,6 +234,10 @@ Example URLs:
 #### quotev.com
 Example URLs:
   * https://www.quotev.com/story/1234
+
+#### readonlymind.com
+Example URLs:
+  * https://readonlymind.com/@AnAuthor/A_Story_Name/
 
 #### samandjack.net
 Example URLs:
