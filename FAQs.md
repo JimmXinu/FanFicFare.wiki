@@ -759,7 +759,7 @@ FanFicFare, by default, strips out style attributes, ignores site/story specific
 
 You can get part of the story formatting back, depending on how it was implemented in the story.
 
-You can add `keep_style_attr:true` to your personal.ini to enable HTML like `<span style="color:green;">` to be preserved.
+You can add `add_to_keep_html_attrs:,style` to your personal.ini to enable HTML like `<span style="color:green;">` to be preserved.  You can put under section `[defaults]` for all stories on all sites, or under the section for specific sites or stories.
 
 On the other hand, if the story uses CSS styles, such as `<span class="red">`, you would need to add those styles to FanFicFare's `output_css`.  For example (and it's only an example, not a panacea):
 ```
