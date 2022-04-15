@@ -125,21 +125,23 @@ Cloudflare service for protection from automated attackers.
 Unfortunately, the distinction between 'automated attacker' and
 'automated download tool' (such as FanFicFare) is a fine one.
 
-FanFicFare uses the public version of `cloudscraper` to help work with
-Cloudflare, and for some users that is sufficient.  (Note that the
-versions of OpenSSL bundled in Calibre prior to Calibre v5 are too old
-for Cloudflare and `cloudscraper` _will not_ work.)
-
-However, for many users (especially heavy users or those on
-'untrusted' networks), Cloudflare blocks more aggressively than can be
+For most users, Cloudflare blocks more aggressively than can be
 easily automated around.  That's not surprising--it is their
 intention, after all.
 
-To side-step the issue of automated download while still allowing
-users the benefits of FanFicFare, I've implemented the [Browser Cache
-Feature](BrowserCacheFeature) in FanFicFare v4 (for fanfiction.net
-only at this time).  See the [Browser Cache Feature wiki
-page](BrowserCacheFeature) for further details.
+There are two features in FanFicFare to side-step the issue of
+Cloudflare.
+
+The first is the [Browser Cache Feature](BrowserCacheFeature), which,
+once configured, will look in your browser's cache for story chapter
+pages.  See the [Browser Cache Feature wiki page](BrowserCacheFeature)
+for further details.
+
+The second is the [Proxy Feature](ProxyFeatures), which, once you have
+setup and run a separate proxy process and configured FanFicFare to
+use it, will run your requests through a proxy that has some ability
+to by-pass Cloudflare.  See the [Proxy Features wiki
+page](ProxyFeatures) for further details.
 
 I still strongly recommend using email notifications for updates
 rather than using FanFicFare update to check for new chapters on lots
@@ -1083,6 +1085,8 @@ mobile URLs instead. Change the www to m. Examples:
 [Supportedsites]: Supportedsites
 [InExcludeMetadataFeature]: InExcludeMetadataFeature
 [ReplaceMetadata]: ReplaceMetadata
+[BrowserCacheFeature]: BrowserCacheFeature
+[ProxyFeatures]: ProxyFeatures
 
 [user group]: https://groups.google.com/forum/#!forum/fanfic-downloader
 
