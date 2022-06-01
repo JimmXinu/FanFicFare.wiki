@@ -36,10 +36,6 @@ Example URLs:
 Example URLs:
   * https://bloodshedverse.com/stories.php?go=read&no=1234
 
-#### bloodties-fans.com
-Example URLs:
-  * http://bloodties-fans.com/fiction/viewstory.php?sid=1234
-
 #### buffygiles.velocitygrass.com
 Example URLs:
   * http://buffygiles.velocitygrass.com/efiction/viewstory.php?sid=1234
@@ -54,7 +50,7 @@ Example URLs:
 
 #### chosentwofanfic.com
 Example URLs:
-  * http://chosentwofanfic.com/viewstory.php?sid=1234
+  * https://chosentwofanfic.com/viewstory.php?sid=1234
 
 #### csi-forensics.com
 Example URLs:
@@ -91,9 +87,9 @@ Example URLs:
 Example URLs:
   * https://fanfictalk.com/archive/viewstory.php?sid=1234
 
-#### fastnovel.net
+#### fastnovels.net
 Example URLs:
-  * https://fastnovel.net/a-story-name-id
+  * https://fastnovels.net/a-story-name-id
 
 #### ficbook.net
 Example URLs:
@@ -178,6 +174,10 @@ Example URLs:
 #### lumos.sycophanthex.com
 Example URLs:
   * http://lumos.sycophanthex.com/viewstory.php?sid=1234
+
+#### m.wuxiaworld.co
+Example URLs:
+  * https://m.wuxiaworld.co/story-name
 
 #### mcstories.com
 Example URLs:
@@ -348,11 +348,6 @@ Example URLs:
 Example URLs:
   * http://worldofx.de/viewstory.php?sid=1234
   * http://worldofx.de/viewstory.php?sid=1234&chapter=2
-
-#### wuxiaworld.site
-Example URLs:
-  * https://wuxiaworld.site/novel/story-name
-  * https://wuxiaworldsite.com/novel/story-name
 
 #### www.adastrafanfic.com
 Example URLs:
@@ -627,10 +622,6 @@ Example URLs:
   * https://www.thedelphicexpanse.com/archive/viewstory.php?sid=1234
   * https://www.thedelphicexpanse.com/archive/viewstory.php?sid=1234&chapter=2
 
-#### www.tomparisdorm.com
-Example URLs:
-  * http://www.tomparisdorm.com/viewstory.php?sid=1234
-
 #### www.tthfanfic.org
 Example URLs:
   * https://www.tthfanfic.org/Story-1234
@@ -644,7 +635,7 @@ Example URLs:
 
 #### www.utopiastories.com
 Example URLs:
-  * http://www.utopiastories.com/code/show_story.asp/recid/1234
+  * http://www.utopiastories.com/code/show_story/recid/1234.html
 
 #### www.walkingtheplank.org
 Example URLs:
@@ -672,14 +663,6 @@ Example URLs:
 #### www.wraithbait.com
 Example URLs:
   * https://www.wraithbait.com/viewstory.php?sid=1234
-
-#### www.wuxiaworld.co
-Example URLs:
-  * https://www.wuxiaworld.co/story-name
-
-#### www.wuxiaworld.com
-Example URLs:
-  * https://www.wuxiaworld.com/novel/story-name
 
 ## Sites removed
 ...due to their disappearance or closing
@@ -779,6 +762,12 @@ Removed Sep 2021:
 
 Replaced Nov 2021:
 - www.fictionalley.org replaced with www.fictionalley-archive.org
+
+Removed Jun 2022:
+- tomparisdorm.com - Moved to AO3
+- bloodties-fans.com - Moved to AO3.
+- wuxiaworld.com Closes #796
+- wuxiaworld.site Closes #758 
 
 ## Sites not supported
 
