@@ -3,10 +3,12 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
+
 - [Please add site XYZ to FanFicFare?](#please-add-site-xyz-to-fanficfare)
 - [How do I get the latest _released_ version of FanFicFare?](#how-do-i-get-the-latest-_released_-version-of-fanficfare)
 - [How do I get the latest _test_ version of FanFicFare?](#how-do-i-get-the-latest-_test_-version-of-fanficfare)
 - [Why am I having errors downloading from fanfiction.net? / Why am I getting 'Cloudflare' errors downloading from fanfiction.net?](#why-am-i-having-errors-downloading-from-fanfictionnet--why-am-i-getting-cloudflare-errors-downloading-from-fanfictionnet)
+- [I've followed all the instructions in Browser Cache Feature and it isn't working / I'm getting errors--help?](#ive-followed-all-the-instructions-in-browser-cache-feature-and-it-isnt-working--im-getting-errors--help)
 - [I'm having SSL/TLS certificate errors--help?](#im-having-ssltls-certificate-errors--help)
 - [Why rename the project?  What was wrong with FanFictionDownLoader(FFDL)?](#why-rename-the-project--what-was-wrong-with-fanfictiondownloaderffdl)
 - [What is FanFicFare supposted to mean?](#what-is-fanficfare-supposted-to-mean)
