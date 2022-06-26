@@ -147,6 +147,21 @@ I still strongly recommend using email notifications for updates
 rather than using FanFicFare update to check for new chapters on lots
 of books.
 
+## I've followed all the instructions in [Browser Cache Feature](BrowserCacheFeature) and it isn't working / I'm getting errors--help?
+
+Browser caches can sometimes become (mildly) corrupted and/or FFF's
+cache reading code is less than perfect. I suspect the answer is
+probably both.
+
+Your best bet in such a case is to clear your browser cache before
+trying again with all steps, including visiting the pages in
+browser.
+
+If that doesn't help, some users have reported success manually
+deleting the contents of their browser cache directory; then the
+browser should recreate it entirely. I'd quit the browser and back up
+first before trying again.
+
 ## I'm having SSL/TLS certificate errors--help?
 
 SSL(/TLS, indicated by URLs starting with `https:`) is becoming more
