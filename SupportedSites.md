@@ -323,8 +323,8 @@ Example URLs:
 
 #### themasque.net
 Example URLs:
-  * http://themasque.net/wiktt/efiction/viewstory.php?sid=1234
-  * http://themasque.net/efiction/viewstory.php?sid=1234
+  * https://themasque.net/wiktt/efiction/viewstory.php?sid=1234
+  * https://themasque.net/efiction/viewstory.php?sid=1234
 
 #### trekfanfiction.net
 Example URLs:
@@ -355,28 +355,28 @@ Example URLs:
 
 #### www.adult-fanfiction.org
 Example URLs:
-  * http://anime.adult-fanfiction.org/story.php?no=123456789
-  * http://anime2.adult-fanfiction.org/story.php?no=123456789
-  * http://bleach.adult-fanfiction.org/story.php?no=123456789
-  * http://books.adult-fanfiction.org/story.php?no=123456789
-  * http://buffy.adult-fanfiction.org/story.php?no=123456789
-  * http://cartoon.adult-fanfiction.org/story.php?no=123456789
-  * http://celeb.adult-fanfiction.org/story.php?no=123456789
-  * http://comics.adult-fanfiction.org/story.php?no=123456789
-  * http://ff.adult-fanfiction.org/story.php?no=123456789
-  * http://games.adult-fanfiction.org/story.php?no=123456789
-  * http://hp.adult-fanfiction.org/story.php?no=123456789
-  * http://inu.adult-fanfiction.org/story.php?no=123456789
-  * http://lotr.adult-fanfiction.org/story.php?no=123456789
-  * http://manga.adult-fanfiction.org/story.php?no=123456789
-  * http://movies.adult-fanfiction.org/story.php?no=123456789
-  * http://naruto.adult-fanfiction.org/story.php?no=123456789
-  * http://ne.adult-fanfiction.org/story.php?no=123456789
-  * http://original.adult-fanfiction.org/story.php?no=123456789
-  * http://tv.adult-fanfiction.org/story.php?no=123456789
-  * http://xmen.adult-fanfiction.org/story.php?no=123456789
-  * http://ygo.adult-fanfiction.org/story.php?no=123456789
-  * http://yuyu.adult-fanfiction.org/story.php?no=123456789
+  * https://anime.adult-fanfiction.org/story.php?no=123456789
+  * https://anime2.adult-fanfiction.org/story.php?no=123456789
+  * https://bleach.adult-fanfiction.org/story.php?no=123456789
+  * https://books.adult-fanfiction.org/story.php?no=123456789
+  * https://buffy.adult-fanfiction.org/story.php?no=123456789
+  * https://cartoon.adult-fanfiction.org/story.php?no=123456789
+  * https://celeb.adult-fanfiction.org/story.php?no=123456789
+  * https://comics.adult-fanfiction.org/story.php?no=123456789
+  * https://ff.adult-fanfiction.org/story.php?no=123456789
+  * https://games.adult-fanfiction.org/story.php?no=123456789
+  * https://hp.adult-fanfiction.org/story.php?no=123456789
+  * https://inu.adult-fanfiction.org/story.php?no=123456789
+  * https://lotr.adult-fanfiction.org/story.php?no=123456789
+  * https://manga.adult-fanfiction.org/story.php?no=123456789
+  * https://movies.adult-fanfiction.org/story.php?no=123456789
+  * https://naruto.adult-fanfiction.org/story.php?no=123456789
+  * https://ne.adult-fanfiction.org/story.php?no=123456789
+  * https://original.adult-fanfiction.org/story.php?no=123456789
+  * https://tv.adult-fanfiction.org/story.php?no=123456789
+  * https://xmen.adult-fanfiction.org/story.php?no=123456789
+  * https://ygo.adult-fanfiction.org/story.php?no=123456789
+  * https://yuyu.adult-fanfiction.org/story.php?no=123456789
 
 #### www.alternatehistory.com
 Example URLs:
@@ -647,11 +647,6 @@ Example URLs:
   * https://www.wattpad.com/story/9999999
   * https://www.wattpad.com/9999999-chapter-is-ok-too
 
-#### www.webnovel.com
-Example URLs:
-  * https://www.webnovel.com/book/story-title_123456789012345
-  * https://www.webnovel.com/book/123456789012345
-
 #### www.whofic.com
 Example URLs:
   * https://www.whofic.com/viewstory.php?sid=1234
@@ -768,6 +763,9 @@ Removed Jun 2022:
 - bloodties-fans.com - Moved to AO3.
 - wuxiaworld.com Closes #796
 - wuxiaworld.site Closes #758 
+
+Removed Jul 2022:
+- www.webnovel.com Closes #796
 
 ## Sites not supported
 
