@@ -4,13 +4,18 @@ This document is not complete and does not apply prior to FanFicFare v4.16.
 # Calibre Cover Settings in the FanFicFare Plugin
 Starting in FanFicFare v4.16, the settings used to control Calibre Covers for downloaded books are somewhat changed.  [Issue 878](878) details why the **Update EPUB Cover?** checkbox was removed.
 
-As with so many things in FanFicFare, some parts are controlled in the Plugin's GUI Config dialog while other parts are controlled by settings in `personal.ini`.  This document will try to explain how to use both, staring with some common use cases and then covering [the Gritty Details](#the-gritty-details).
+As with so many things in FanFicFare, some parts are controlled in the Plugin's GUI Config dialog while other parts are controlled by settings in `personal.ini`.  This document will try to explain how to use both, with some common use cases, then covering [the Gritty Details](#the-gritty-details) and finally the more [Advanced and Esoteric Use Cases](#advanced-and-esoteric-use-cases).
 
-The short version is that the FanFicFare basically has two parts, the **Downloader** and the **Plugin**.  
+#### The Short Version
+FanFicFare basically has two parts, the **Downloader** and the **Plugin**.  
 
-The **Downloader** gets a cover image for a story from the site (generally) and writes it into the EPUB.  The **Downloader** is controlled by `personal.ini` settings.
+The **Downloader** does all of the communication with fanfiction sites and downloading of stories.  
+The **Downloader** gets a cover image for a story from the site (generally) and writes it into the EPUB.  
+The **Downloader** is controlled by `personal.ini` settings.  
 
-The **Plugin** can take the cover image from the EPUB and set Calibre's Cover with, and/or generate new covers.  The **Plugin** is controlled by the GUI FanFicFare > Configuration > Calibre Cover.
+The **Plugin** provides all of the integration between the **Downloader** and Calibre.  
+The **Plugin** can take the cover image from the EPUB to set Calibre's Cover and/or generate new covers.  
+The **Plugin** is controlled by the GUI FanFicFare > Configuration > Calibre Cover.  [Mostly](#personalini-settings-that-affect-plugin-generated-covers).
 
 ### FanFicFare > Config > Calibre Cover
 
@@ -54,7 +59,7 @@ Existing users may have different settings--the defaults were different before F
    - But only when new, because Calibre's Generate Cover is random every time.
 1. Use Calibre's builtin Generate Cover by default because the Generate Cover plugin is optional.
 
-A typical example of a Calibre generated cover (shrunk to 25% for page placement purposes):
+A typical example of a Calibre generated cover (shrunk for page placement purposes):
 
 [[images/Cover-Settings-Calibre-Plugin/calibre-generated-cover.jpeg]]
 
@@ -90,7 +95,7 @@ Now two more different options for when the story doesn't have a cover image:
 add_to_output_css:
  body.fff_titlepage {font-size: 3vmax; margin: 1vmax;}
 ```
-A typical example (shrunk to 25% for page placement purposes):
+A typical example (shrunk page placement purposes):
 
 [[images/Cover-Settings-Calibre-Plugin/rendered-titlepage.jpeg]]
 
@@ -161,6 +166,10 @@ To use this configuration, you will need to:
    - No cover will be generated if there isn't a site or Default GC setting selected.
    - GC will run every update, because GC covers are much more likely to include changes, like if you put chapters, word count, etc, in the GC setting.
 
+A typical example of a GC generated cover using the default settings (shrunk for page placement purposes):
+
+[[images/Cover-Settings-Calibre-Plugin/plugin-generated-cover.jpeg]]
+
 #### Some basic changes you could make from this setup are:
 - Set _Set Calibre Cover Only for New Books_: **On** to only get the cover from the story the first time you download a it.
   - Useful if you like making custom covers and don't want them changed.
@@ -194,7 +203,6 @@ To use this configuration, you will need to:
   - Generate Cover(Plugin) Settings:
      - _Default_: **(Your GC setting name)**
      - You can also create and select GC settings for specific fanfiction sites.
-
 - In `personal.ini` add a `default_cover_image` setting or settings:
 ```
 [defaults]
@@ -221,7 +229,6 @@ default_cover_image:file:///C:/Users/YourUser/Documents/fff covers/ao3.jpeg
 - Set _Generate Covers Only for New Books_: **On** to only generate the cover once.
   - Also need to set _Set Calibre Cover Only for New Books_: **On**, otherwise the GC cover will be replaced on update.
   - A minor performance improvement if you don't include anything that changes in your GC setting.
-
 - Set _Inject/update the generated cover inside EPUB_: **On**, the GC generated cover will also be put inside the EPUB.  
   - Typically, I do not recommend this--it complicates matters with more involved setups.  But some users like it.  
 
@@ -251,7 +258,6 @@ To use this configuration, you will need to:
   - _Allow generate_cover_settings from personal.ini to override_: **On**
      - At the bottom of the dialog, under the list of sites.
      - On by default, only matters if you do have `generate_cover_settings` in `personal.ini`.
-
 - In `personal.ini` add a `generate_cover_settings` setting:
 ```
 [defaults]
@@ -290,25 +296,22 @@ generate_cover_settings:
 - Remove (or comment out) `${cover_image}=>^(|old)$=>No Image Found` and instead use the FFF Config GUI to choose Default and Site GC settings.
    - Helpful if you want to have different GC settings per site and to not have to remember the exact GC settings names to type in `personal.ini`. 
 
-
-
-
-# Locking in 'Custom' covers with inject and `old` goes here
-
-
-
-
-
-
 # The Gritty Details
-## Where do Covers Come from?
-Where does FanFicFare get cover images from and how are they chosen?  There are currently five different sources cover images can come from:
+As mentioned in [the Short Version](#the-short-version), FanFicFare really has two parts, the **Downloader** which does all the downloading and EPUB formatting, and the **Plugin** which provides the integration between the **Downloader** and Calibre.
+
+The **Downloader** is responsible for getting cover images from sites and all is controlled from `personal.ini` settings.
+
+How `personal.ini` works and how different site, story, etc sections interact is documented in the [INI-File wiki page](../INI-File).
+
+## Where do EPUB Covers Come from?
+Where does FanFicFare **Downloader** get cover images from and how are they chosen?  There are currently five different sources cover images can come from:
 - `specific` - Many stories have a specifically designated cover image.  
    - Not all sites support cover images.
    - Not all stories have cover images even when the site supports it.
 - `first` - On many sites and in many stories, it is the convention to put a cover image in the story description (aka summary) or early in the story text.  
     - When there is no specific cover image, the first image found in the story will be used.
-- `default` - When there is no `specific` or `first` cover image, a default will be used: 
+    - While on by default, `first` covers can be disabled by setting `make_firstimage_cover:false` in `personal.ini`.
+- `default` - When there is no `specific` or `first` cover image, a default can be used: 
     - `default_cover_image` in `personal.ini`, if it has been set.
 - `old` - When updating an existing EPUB that already had a cover image, and:
     - No `specific`, `first` or `default` image was found, the pre-existing cover image will be used;  
@@ -317,29 +320,81 @@ Where does FanFicFare get cover images from and how are they chosen?  There are 
     - The image URL referenced by `force_cover_image` will be used, 
     - Regardless of all other cover types above.
 
-But of course, it's still not that easy, now we come to:
+`specific`, `first`, `default`, `old` & `force` (plus the empty value for when FanFicFare **Downloader** finds no cover) are not just convenient labels, but also values set into the FanFicFare metadata entry `cover_image`.  This is most useful with the `generate_cover_settings` setting mention in examples above and in [more detail below](#personalini-settings-that-affect-plugin-generated-covers).
 
-### `personal.ini` Settings that Affect Covers
-There are several `personal.ini` settings that affect where FFF gets cover images from.  Some were mentioned above.  Some weren't but can still affect things.
+### `personal.ini` Settings that Affect **Downloader** Covers
+There are several `personal.ini` settings that affect where the FanFicFare **Downloader** gets cover images from.  Some were mentioned above.  Some weren't but can still affect things.
 
-- `include_images` - Default: `true` - Controls whether FanFicFare includes any images at all in a download, including cover images.  
+#### Common Cover Settings
+These are the more commonly used cover affecting `personal.ini` settings:
+- `default_cover_image` - Default: None - A URL or file path to an image to use for cover when no `specific` or `first` cover is found.
+- `force_cover_image` - Default: None - A URL or file path to an image to use for cover _ignoring all other cover types_.
+   - New in FanFicFare v4.16.
+   - Useful if you use a cover scheme that uses the EPUB cover, but you don't like the cover for a particular story.
+   - Similar to `default_cover_image`, but highest precedence instead of least.
+   - A more logical replacement for using `never_make_cover:true` and `default_cover_image` on particular stories.
+- `use_old_cover` - Default: `false` - Makes `old` cover, aka a pre-existing EPUB cover, take precedence over `specific`, `first` and `default`, but not `force`.
+   - New in FanFicFare v4.16.
+   - Useful if you like to inject/update cover images into your EPUB and don't want FanFicFare to overwrite them.
+   - A partial replacement for the deprecated **Update EPUB Cover?** checkbox.
+- `make_firstimage_cover` - Default: `true` - Whether or not to make a `first` type cover.  
+    - Most useful to set `false` for sites or stories that have images without having a suitable cover as the first image.
+#### Uncommon Cover Settings
+These also affect covers, but are less likely for most users to touch:
+- `include_images` - Default: `true` - Controls whether FanFicFare downloads images at all, including cover images.  
     - The one exception is a pre-existing EPUB cover, aka `old` cover image during EPUB update.  
     - **Note**: Updating with `include_images:false` will not just prevent image download, it will *remove* images except `old` cover from an EPUB.  Do not experiment with any EPUB you care about.
-- `make_firstimage_cover` - Default: `true` - Prevents a `first` type cover.  
-    - Useful for sites/stories that have images without routinely having a suitable cover as the first image.
 - `cover_exclusion_regexp` - Default: Varies by site - A Regular Expression to match and exclude image URLs as covers.  
     - Some sites have common emojis, awards, or their own default cover image that should never be used as covers.
     - Only applies to `specific` and `first` cover types.
-- `default_cover_image` - Default: None - A URL or file path to an image file to use when no `specific` or `first` cover is found
-- `use_old_cover` - Default: `false` - Makes `old` cover, aka a pre-existing EPUB cover, take precedence over `specific`, `first` and `default`.  
-   - New in FanFicFare v4.16.
-- `force_cover_image` - Default: None - An image URL to use for cover ignoring all other cover types.  
-   - New in FanFicFare v4.16.
-
 - `keep_summary_html` - Default: `true` - FanFicFare used to routinely strip the HTML from description aka summary.  
     - If set `false`, images in the description aka summary will not be found by `make_firstimage_cover`.
 - `never_make_cover` - Default: `false` - Prevents `specific` and `first` cover types, but not `default`, `old` or `force` types.
-    - Use `use_old_cover` or `force_cover_image` instead starting in FanFicFare v4.16.
+    - Better to use `use_old_cover` or `force_cover_image` instead starting in FanFicFare v4.16.
+    - Not quite deprecated, but almost.  
+- `cover_min_size` - Default: `10,10` - `specfic` and `first` cover images will only be used if both x & y dimensions exceed those set in `cover_min_size`.
+
+### `personal.ini` Settings that Affect **Plugin** Generated Covers
+There are a few violations to the general rule that **Downloader** options are in `personal.ini` and **Plugin** options are in the plugin's Configuration GUI.  
+
+For this discussion, the important one is `generate_cover_settings`, already show in [one example](#settings-to-use-generate-cover-plugin-with-story-cover-image-and-without) above.
+
+`generate_cover_settings` is a very generalized feature that lets you choose between Generate Cover plugin settings based on almost anything in the story metadata.
+
+For our examples, the most important is `cover_image` indicating where the **Downloader** got the EPUB cover from.
+
+Copied from plugin's `defaults.ini`:
+```
+## If you have the Generate Cover plugin installed, you can use the
+## generate_cover_settings parameter to intelligently decide which GC
+## setting to run.  There are three parts 1) a template of which
+## metadata part(s) to look at, 2) a regular expression to match the
+## template, and 3) the name of the GC setting to use, which must
+## match exactly.  Use this parameter in [defaults], or by site eg,
+## [ficwad.com]
+## Make sure to keep at least one space at the start of each line and
+## to escape % to %%, if used.
+## template => regexp to match => GC Setting to use.
+## To use this, make sure you go to the Generate Cover tab in FanFicFare
+## config and check 'Allow generate_cover_settings from personal.ini
+## to override'
+## You can check for an existing cover image in the metadata
+## cover_image.  cover_image can be:
+## specific -- The site has an image that is specifically this story's cover
+## first -- The first image in the story or story desc is used as cover
+## default -- A default_cover_image was used
+## old -- There was already a cover image in the epub.
+## This is useful because GC plugin can use the existing image.
+#generate_cover_settings:
+# ${category} => Buffy:? [tT]he Vampire Slayer => BuffyCover
+# ${category} => Star Trek => StarTrekCover
+# ${cover_image} => ^$ => CompleteCover
+# ${cover_image} => (specific|first|default) => CoverWithOrigImage
+```
+
+# Advanced and Esoteric Use Cases
+This section will include more about _Inject/update the generated cover inside EPUB_: **On** as well as discussion of using `use_old_cover:true` and cover inject/update to customize covers.
+
 
 
 [878]:https://github.com/JimmXinu/FanFicFare/issues/878
