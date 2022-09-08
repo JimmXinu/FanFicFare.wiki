@@ -50,9 +50,11 @@ Summarized in a smaller form that I will use for later examples:
 
 Some settings may be left out of specific examples if they aren't needed or don't matter.
 
------
 ## Default Settings for New Users
 This is what new users will have when they first install FanFicFare plugin.
+
+<details>
+  <summary>Expand</summary>
 
 Existing users may have different settings--the defaults were different before FanFicFare v4.16.
  
@@ -87,10 +89,12 @@ A typical example of a Calibre generated cover (shrunk for page placement purpos
      - So if you inject a generated cover, then manually set or generate a different cover without also manually updating it in the EPUB, it will revert to the previously generated and inject cover on story update.
 
 Now two more different options for when the story doesn't have a cover image:
+</details>
 
------
 ## Settings to Render Title Page when No Cover Image
 (This is a simplified version of the setup JimmXinu uses.)
+<details>
+  <summary>Expand</summary>
 
 #### Settings:
 - _Update Calibre Cover (from EPUB)_: **Yes, Always**
@@ -115,10 +119,12 @@ A typical example (shrunk for page placement purposes):
 - Set _Set Calibre Cover Only for New Books_: **On** to only get the cover from the story the first time you download a it.
   - Useful if you like making custom covers and don't want them changed.
   - However, you will miss out if the author changes the story cover, keeping rendered title pages forever.
+</details>
 
------
 ## Settings for a Default Image when No Cover Image
 You will need to have at least one default cover image saved to use.  However, you can also easily use different images for different sites.
+<details>
+  <summary>Expand</summary>
 
 #### Settings:
 - _Update Calibre Cover (from EPUB)_: **Yes, Always**
@@ -147,9 +153,12 @@ default_cover_image:file:///C:/Users/YourUser/Documents/fff covers/ao3.jpeg
   - Useful if you like making custom covers and don't want them changed.
   - However, you will miss out if the author changes the story cover, keeping the default image forever.
 
------
+</details>
+
 ## Settings to Use Generate Cover Plugin when No Cover Image
 The [Generate Cover] plugin (sometimes just GC) is highly configurable and lets you control many aspects of the resulting cover.  For example, you can include the values of various Calibre columns in the generated cover.
+<details>
+  <summary>Expand</summary>
 
 For this example, we assume you are using GC basic settings without an image or with a static image, but not {Current Cover}.
 
@@ -192,10 +201,13 @@ A typical example of a GC generated cover using the default settings (shrunk for
 - Set _Inject/update the generated cover inside EPUB_: **On**, the GC generated cover will also be put inside the EPUB.  
   - Typically, I do not recommend this--it complicates matters with more involved setups.  But some users like it.
 
------
+</details>
+
 ## Settings to use Generate Cover Plugin WITH Story Cover Image
 The [Generate Cover] plugin (sometimes just GC) is highly configurable and lets you control many aspects of the resulting cover.  For example, you can include the values of various Calibre columns in the generated cover.
 
+<details>
+  <summary>Expand</summary>
 For this example, we assume you are using GC settings that **do** use {Current Cover}.
 
 This example depends on having `default_cover_image` settings so that _all_ EPUBs downloaded have a cover image.
@@ -244,9 +256,12 @@ default_cover_image:file:///C:/Users/YourUser/Documents/fff covers/ao3.jpeg
 - Set _Inject/update the generated cover inside EPUB_: **On**, the GC generated cover will also be put inside the EPUB.  
   - Typically, I do not recommend this--it complicates matters with more involved setups.  But some users like it.  
 
------
+</details>
+
 ## Settings to use Generate Cover Plugin WITH Story Cover Image and WITHOUT
 The [Generate Cover] plugin (sometimes just GC) is highly configurable and lets you control many aspects of the resulting cover.  For example, you can include the values of various Calibre columns in the generated cover.
+<details>
+  <summary>Expand</summary>
 
 For this example, we assume you have at least _two_ GC settings, one that **does** use {Current Cover} and one that **does not**.
 
@@ -307,6 +322,8 @@ generate_cover_settings:
    - Useful if instead of a static image, your 'no cover found' GC setting doesn't have an image at all, but you want some stories or sites still have an image.
 - Remove (or comment out) `${cover_image}=>^(|old)$=>No Image Found` and instead use the FFF Config GUI to choose Default and Site GC settings.
    - Helpful if you want to have different GC settings per site and to not have to remember the exact GC settings names to type in `personal.ini`. 
+
+</details>
 
 -----
 # The Gritty Details
@@ -411,9 +428,11 @@ Copied from plugin's `defaults.ini`:
 -----
 # Advanced Details and Use Cases
 
------
 ## I want to make all custom covers in my Calibre Library
 ...but I don't care about what's in the EPUB.
+
+<details>
+  <summary>Expand</summary>
 
 Recommended settings are:
 
@@ -425,12 +444,14 @@ Recommended settings are:
 With these settings, FanFicFare will give you a cover image only for new stories.  You may make any changes to Calibre Covers in your library and FanFicFare will not overwrite them.
 
 The EPUB cover, however, will still be the story cover from the site and will be updated on story update if it changes.  I tend to view that as a feature, because then you still have the original story cover image easily available.  In Calibre Edit metadata, select the EPUB format and click the 'Cover' button to get the EPUB cover back in Calibre.
+</details>
 
------
 ## I want my Custom Covers inside my EPUBs
 If you have reviewed [EPUB Cover vs Calibre Cover](#epub-cover-vs-calibre-cover) and [Calibre Cover vs E-Reader Device Cover](https://github.com/JimmXinu/FanFicFare/wiki/Cover-Settings-Calibre-Plugin/_edit#calibre-cover-vs-e-reader-device-cover) and decided you want to put your own custom covers inside your FanFicFare download EPUBs, it's possible, but slightly more complicated.
 
 (Putting automatically _Generated Covers_ inside your EPUBs with _Inject/update the generated cover inside EPUB_: **On** is described in the various cases above.)
+<details>
+  <summary>Expand</summary>
 
 First, recommended settings are:
 
@@ -476,12 +497,14 @@ The Modify ePUB plugin can also perform a number of tasks, the Remove existing c
 
 ### ORIGINAL_EPUB Caveat: 
 Both **Polish books** and **Modify ePub**, like several other Calibre features, will leave a backup format of the EPUB called ORIGINAL_EPUB.  The problem is that if you call Polish again--**or Convert**--Calibre will use ORIGINAL_EPUB instead of EPUB as the source.  If you then Convert to another format, it doesn't matter because Convert also uses the Calibre Cover.  But if you Polish a cover in, then Edit the EPUB, _then_ Convert, your edits will not appear in the target format because it used ORIGINAL_EPUB as the source.
+</details>
 
------
 ## I want a Different Cover Image for Only A Certain Story
 ...but I want automatic covers most of the time.
 
 The `force_cover_image` is specifically for this case.  For example, if a story has multiple images in it, and you prefer the second or third as the cover instead of the first.  Or you like a reader contributed cover image better than the one the author used.
+<details>
+  <summary>Expand</summary>
 
 1. Note the story URL.
 1. Note the URL of the image you want to be the cover.  Many browsers have a right-click 'Copy image link' option.
@@ -493,8 +516,8 @@ force_cover_image:https://imgur.com/zu3CR4D.png
 ```
 
 In past, some users combined  `never_make_cover:true` and `default_cover_image` to get basically the same effect.  This is a cleaner way to do it.
+</details>
 
------
 ## What about FanFicFare Anthology Books?
 Cover handling gets a bit more complicated again when dealing with the FanFicFare **Plugin** Anthology feature.  
 
@@ -504,9 +527,13 @@ But the **Plugin** settings apply to the Anthology book and *not* the individual
 
 By default, the cover of the first story in the Anthology will be the Anthology cover.  You can use the `force_cover_image` setting as [described above](#i-want-a-different-cover-image-for-only-a-certain-story) to set the cover for the first story in the Anthology using the first story URL to effectively set the Anthology cover image.
 
+</details>
+
 Another option is:
 ### I want to Generate Covers for Anthologies Only.
 (This is the setup JimmXinu uses.)
+<details>
+  <summary>Expand</summary>
 
 To use this configuration, you will need to:
 1. Install the [Generate Cover] plugin
@@ -537,7 +564,7 @@ generate_cover_settings:
    - When there isn't a cover image, the Title Page will be rendered.  See [Settings to Render Title Page when No Cover Image](#settings-to-render-title-page-when-no-cover-image) above.
 1. GC is run on updates, using `generate_cover_settings` to select which GC setting.
    - But because there aren't any Default or Site GC settings selected, the *only* time GC will run is when `anthology`==`true`.
-
+</details>
 
 
 [878]:https://github.com/JimmXinu/FanFicFare/issues/878
