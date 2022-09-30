@@ -518,7 +518,7 @@ In past, some users combined  `never_make_cover:true` and `default_cover_image` 
 ## What about FanFicFare Anthology Books?
 Cover handling gets a bit more complicated again when dealing with the FanFicFare **Plugin** Anthology feature.  
 
-For a start, the FanFicFare **Download** doesn't know anything about Anthologies.  So all of the [`personal.ini` Settings that Affect Downloader Covers](#personalini-settings-that-affect-downloader-covers) apply to the individual stories in the Anthology, not the Anthology book itself.
+For a start, the FanFicFare **Downloader** doesn't know anything about Anthologies, it all happens in the **Plugin**.  So all of the [`personal.ini` Settings that Affect Downloader Covers](#personalini-settings-that-affect-downloader-covers) apply to the individual stories in the Anthology, not the Anthology book itself.
 
 But the **Plugin** settings apply to the Anthology book and *not* the individual stories inside.  Including `generate_cover_settings`--and there's a FanFicFare metadata entry especially for this: `anthology`==`true` only for Anthology books.
 
