@@ -1,6 +1,3 @@
-# Work In Progress
-This document is not complete and does not apply prior to FanFicFare v4.16.
-
 # Calibre Cover Settings in the FanFicFare Plugin
 Starting in FanFicFare v4.16, the settings used to control Calibre Covers for downloaded books are somewhat changed.  [Issue 878](878) details why the **Update EPUB Cover?** checkbox was removed.
 
