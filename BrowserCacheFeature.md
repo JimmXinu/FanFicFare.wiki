@@ -30,6 +30,7 @@ To use this:
 ### defaults.ini settings:
 Copy what you need from `defaults.ini` to `personal.ini`.
 ```
+[defaults]
 ## As a work around for certain sites blocking automated downloads,
 ## FFF now offers the ability to look for pages in your Chrome(or
 ## Chromium-derived) or Firefox browser's cache.  Requires both
