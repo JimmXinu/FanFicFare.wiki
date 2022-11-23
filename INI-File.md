@@ -123,7 +123,7 @@ Python's INI parser is actually perfectly happy to have the same section duplica
 # Works fine because not included in later section
 check_next_chapter:true
 
-# FAILS because replaced by add_to_replace_metadata in later section.  You can spend hours
+# FAILS because replaced by replace_metadata in later section.  You can spend hours
 # trying different things and they'll never work here.
 replace_metadata:
  author=>Bobmin356=>Bobmin
