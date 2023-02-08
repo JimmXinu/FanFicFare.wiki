@@ -144,7 +144,7 @@ Some fandoms have characters of indeterminate gender (e.g. player characters in 
 
 ### Cleaner comments
 
-For some reason this does not seem to work for Fanfiction.net. I am working on figuring out why.
+This does not seem to work for Fanfiction.net.
 
     [defaults]
     add_to_replace_metadata:
@@ -152,3 +152,13 @@ For some reason this does not seem to work for Fanfiction.net. I am working on f
      description=><br/>=></p><p>
     ## Applies justified alignment to paragraphs
      description=><p>=><p align="justify">
+
+## More selective chapterslashtotal
+For Archive of Our Own, this will display '5/10' in its entirety, but only '5' for '5/5' or '5/?'. Replaces the default 'Chapters' on the titlepage.
+
+    [archiveofourown.org]
+    chapterslashtotal_label: Chapters
+    titlepage_entries: seriesHTML,category,genre,language,characters,ships,status,datePublished,dateUpdated,dateCreated,rating,warnings,chapterslashtotal,numWords,publisher,description
+    add_to_replace_metadata:
+     chapterslashtotal=>^(\d+)/\1$=>\1
+     chapterslashtotal=>/\?$=>
