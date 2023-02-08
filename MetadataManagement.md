@@ -153,7 +153,7 @@ This does not seem to work for Fanfiction.net.
     ## Applies justified alignment to paragraphs
      description=><p>=><p align="justify">
 
-## More selective chapterslashtotal
+### More selective chapterslashtotal [Archive of Our Own]
 For Archive of Our Own, this will display '5/10' in its entirety, but only '5' for '5/5' or '5/?'. Replaces the default 'Chapters' on the titlepage.
 
     [archiveofourown.org]
