@@ -1,12 +1,14 @@
 # Browser Cache Feature
 
-FanFicFare now has the ability to read your Firefox, Chrome or Chromium based browser cache for _**fanfiction.net, fictionpress.com or ficbook.net stories only**_ instead of (or in addition to) going out to the servers for them.
+Updated as of FanFicFare v4.20.  Earlier versions, refer to [this version](https://github.com/JimmXinu/FanFicFare/wiki/BrowserCacheFeature/3e1a8a2898a7dca651925270f2b422efa92f5e3a).
+
+FanFicFare has the ability to read your Firefox, Chrome or Chromium based browser cache instead of (or in addition to) going out to the servers for them.  Primary focus is on _**fanfiction.net, fictionpress.com or ficbook.net**_ sites, but it may work on some additional sites now.  Sites that require HTTP POST for login or don't allow caching of pages will not work with this feature.
 
 The reason to do this is for when FFF is failing due to CloudFlare, but you can still see the story pages manually in your browser.
 
 This feature has been tested on Firefox and Chrome browsers on Windows, Mac and Linux.  Users report it works with Chromium-based browsers Vivaldi and Microsoft Edge and Firefox-based browser Waterfox.
 
-It has also been shown to work with the cache created by [the FanFictionDownloader program](https://www.fanfictiondownloader.net) on Windows and Mac.  See [[FanFictionDownloader section below|BrowserCacheFeature#fanfictiondownloader]] for more details, including finding the cache location.
+As of v4.20, this features does _**not**_ work with [the FanFictionDownloader program](https://www.fanfictiondownloader.net).
 
 To use this: 
 1. Figure out where your browser cache directory is and in `personal.ini` (see [INI File page](https://github.com/JimmXinu/FanFicFare/wiki/INI-File#ini-file-location]) for location) set `browser_cache_path` under `[defaults]`.  Many browsers will tell you your cache location if you enter `about:cache` into the address bar.  There are additional suggestions listed below.
@@ -17,13 +19,15 @@ To use this:
 1. Click through all the chapters of the story.  Or, if you are updating an existing story, click the first and last chapters (or all new chapters).  Also see the section below about [WebToEpub](#WebToEpub).
 1. Download story in FanFicFare as normal.  There will be a delay as FFF starts to read your browser cache.
 
+Alternatively, starting with v4.20, you can skip steps 3-6 and instead set `open_pages_in_browser:true` in `personal.ini`.  FFF will open pages it doesn't already find in browser cache in your default browser to populate the browser cache.  This requires that you use your default browser with `browser_cache_path`.
+
 ### Notes:
 - It has been common lately (writing in Feb 2021) for fanfiction.net update emails to arrive _before_ the update has been processed on all fanfiction.net's servers.  I recommend waiting an hour or so after receiving an update email before trying to update the story in FFF, even with Browser Cache.  
-- Browser Cache reads _what is in your browser's cache_ and uses `browser_cache_age_limit` to determine when a page is too old (default: 4 hours)--_not_ the cache max-age given by the server (typically 15 minutes).  If you viewed a story recently, but before an update, your cache may well contain an out-dated version.
+- As of v4.20, Browser Cache looks up and reads URLs in your browser's cache real time instead of scanning all cache entries.  This is fast, but requires matching the **exact** URL.
+- Still uses `browser_cache_age_limit` to determine when a page is too old (default: 4 hours)--_not_ the cache max-age given by the server (typically 15 minutes).  If you viewed a story recently, but before an update, your cache may well contain an out-dated version.
 - Most browsers allow you to 'force reload' a page by holding the shift or control key while clicking or pressing reload(aka refresh).  Which exactly varies by browser--Google will be able to tell you.  This will update the browser cache for that page.
-- FanFicFare reads your browser cache _once_ when it starts downloading.  Trying to click through chapters in your browser after starting the download won't help.
 - You _can_ use this with multiple stories at a time, just remember that `browser_cache_age_limit` applies.
-- If you are a fan of the `check_next_chapter` feature, you can view a chapter one number higher by manually editing the address in the address bar.
+- If you are a fan of the `check_next_chapter` feature, you can view a chapter one number higher by manually editing the address in the address bar.  But if it _isn't_ found and you have `open_pages_in_browser:true`, FFF may pop open that page several times as ffnet doesn't allow Not Found pages to cache.
 
 ## Browser Cache Settings
 
@@ -94,6 +98,14 @@ use_browser_cache:true
 ## cache.
 #use_browser_cache_only:false
 
+## If browser_cache_path is set *and* use_browser_cache:true *and*
+## use_browser_cache_only:true, then you can also set
+## open_pages_in_browser:true then FFF to attempt to open each page it
+## can't already find in browser cache in your default browser, then
+## check for it in the cache again.  Note that your browser_cache_path
+## setting *must* use your default browser for this to work.
+#open_pages_in_browser:false
+
 ## Pre-existing ffnet INI settings you might want to think about
 ## changing with use_browser_cache:
 
@@ -132,12 +144,6 @@ If WebToEpub gets 'stuck' while downloading chapters, you can manually click thr
 ## FanFictionDownloader
 [FanFictionDownloader](https://www.fanfictiondownloader.net) is a long standing tool for downloading fanfiction stories for different sites, including fanfiction.net and fictionpress.com, that runs on Windows, Mac and Linux (I couldn't get 0.9.4 to run on Ubuntu 21.04 or 20.04, but I honestly didn't try very hard).
 
-FanFictionDownloader includes a Chromium browser engine that it uses to fetch pages, which writes the same kind of cache as Chrome.  This lets FanFicFare use that cache exactly the same as normal browsers as described above.
-
-For me, FanFictionDownloader kept its cache at the following locations (replacing YourUser with your user name):
-- Windows: `C:\Users\YourUser\AppData\Local\fanficdownloader\cache\QtWebEngine\Default\Cache`
-- Mac: `/Users/YourUser/Library/Caches/fanficdownloader/QtWebEngine/Default/Cache`
-
-   Note: Newer versions of FanFictionDownLoader might also add `/Cache_Data` to the cache directory.  As of Jan 2022, there wasn't a new FanFictionDownLoader version yet.
+As of FanFicFare v4.20, the Browser Cache feature does not work with FanFictionDownloader and fanfiction.net anymore.  FanFictionDownloader downloads chapters by `.../99999/1/`,  `.../99999/2/` etc.  FanFicFare now downloads ffnet chapters by `.../99999/1/Story-Title`,  `.../99999/2/Story-Title` which is how ffnet themselves link to chapters.
 
 FYI, FanFicFare used to _also_ be named FanFictionDownLoader or fanficdownloader before being renamed. FanFictionDownloader.net had that name first. There's never been any relation but similarity of purpose between the two.
