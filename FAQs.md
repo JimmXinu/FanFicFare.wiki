@@ -1098,6 +1098,10 @@ mobile URLs instead. Change the www to m. Examples:
 - https://m.fanfiction.net/u/00000/Author-Name  (Author's stories)
 - https://m.fanfiction.net/u/00000/Author-Name?a=fs  (User's favorites)
 
+## I'm getting errors when I use a percentage sign in personal.ini!
+
+Percentage signs are a special character and need to be 'escaped.' To do this, simply double it ('%%' rather than '%'). 
+
 [Home]: Home
 [Supportedsites]: Supportedsites
 [InExcludeMetadataFeature]: InExcludeMetadataFeature
