@@ -62,7 +62,7 @@
 - [Is there a way to add a tag 'Oneshot' to 1 chapter completed stories?](#is-there-a-way-to-add-a-tag-oneshot-to-1-chapter-completed-stories)
 - [How do I fix the error `'utf8' codec can't decode byte 0xXX in position XX: invalid start byte`?](#how-do-i-fix-the-error-utf8-codec-cant-decode-byte-0xxx-in-position-xx-invalid-start-byte)
 - [How do I download a list of all of an author's stories or a user's Favorites list on fanfiction.net?](#how-do-i-download-a-list-of-all-of-an-authors-stories-or-a-users-favorites-list-on-fanfictionnet)
-- [How do I use a percentage(%) sign in personal.ini?](#how-do-i-use-a-percentage%25-sign-in-personalini)
+- [How do I use a percent sign in personal.ini?](#how-do-i-use-a-percent-sign-in-personalini)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -1099,9 +1099,9 @@ mobile URLs instead. Change the www to m. Examples:
 - https://m.fanfiction.net/u/00000/Author-Name  (Author's stories)
 - https://m.fanfiction.net/u/00000/Author-Name?a=fs  (User's favorites)
 
-## How do I use a percentage(%) sign in personal.ini?
+## How do I use a percent sign in personal.ini?
 
-Percentage signs are special in INI and need to be 'escaped'.  To do
+Percent signs are special in INI and need to be 'escaped'.  To do
 this, double it ('%%' rather than '%').  The second one will be
 ignored.
 
