@@ -147,3 +147,6 @@ If WebToEpub gets 'stuck' while downloading chapters, you can manually click thr
 As of FanFicFare v4.20, the Browser Cache feature does not work with FanFictionDownloader and fanfiction.net anymore.  FanFictionDownloader downloads chapters by `.../99999/1/`,  `.../99999/2/` etc.  FanFicFare now downloads ffnet chapters by `.../99999/1/Story-Title`,  `.../99999/2/Story-Title` which is how ffnet themselves link to chapters.
 
 FYI, FanFicFare used to _also_ be named FanFictionDownLoader or fanficdownloader before being renamed. FanFictionDownloader.net had that name first. There's never been any relation but similarity of purpose between the two.
+
+##  VPN
+Some VPNs prevent FFF's Browser Cache Feature from working.  Rather than operating at the network level, they operate as a proxy, changing all the cached URLs unrecognizably.  Try with no VPN running.
