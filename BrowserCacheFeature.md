@@ -2,7 +2,7 @@
 
 Updated as of FanFicFare v4.20.  Earlier versions, refer to [this version](https://github.com/JimmXinu/FanFicFare/wiki/BrowserCacheFeature/3e1a8a2898a7dca651925270f2b422efa92f5e3a).
 
-FanFicFare has the ability to read your Firefox, Chrome or Chromium based browser cache instead of (or in addition to) going out to the servers for them.  Primary focus is on _**fanfiction.net, fictionpress.com or ficbook.net**_ sites, but it may work on some additional sites now.  Sites that require HTTP POST for login or don't allow caching of pages will not work with this feature.
+FanFicFare has the ability to read your Firefox, Chrome or Chromium based browser cache instead of (or in addition to) going out to the servers for them.  Primary focus is on _**fanfiction.net, fictionpress.com or ~ficbook.net~**_ sites, but it may work on some additional sites now.  Sites that require HTTP POST for login or don't allow caching of pages will not work with this feature.  **As of March 2023, ficbook.net isn't allowing caching of story pages anymore.**
 
 The reason to do this is for when FFF is failing due to CloudFlare, but you can still see the story pages manually in your browser.
 
