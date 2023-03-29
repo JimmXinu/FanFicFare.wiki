@@ -22,7 +22,6 @@
 - [How can I keep FanFicFare from asking me if I am an adult all the time?](#how-can-i-keep-fanficfare-from-asking-me-if-i-am-an-adult-all-the-time)
 - [Can FanFicFare remember my username and password for different sites?](#can-fanficfare-remember-my-username-and-password-for-different-sites)
 - [How can I edit stories after they are downloaded?](#how-can-i-edit-stories-after-they-are-downloaded)
-- [Why can't I use Sigil to edit Anthology EPUBs?](#why-cant-i-use-sigil-to-edit-anthology-epubs)
 - [How do I add a URL to an Calibre existing book?](#how-do-i-add-a-url-to-an-calibre-existing-book)
 - [How do I backup FanFicFare settings?](#how-do-i-backup-fanficfare-settings)
 - [Why does the book Summary have strange HTML in it?](#why-does-the-book-summary-have-strange-html-in-it)
@@ -438,10 +437,6 @@ structured EPUBs.  To see the full path file names in Edit Book, go into Edit
 Book's Preferences, Main Window, and enable 'Show full file paths in the Files
 Browser'.
 
-[Sigil] is still reported to have problems with Anthology EPUBs.  See
-[Why can't I use Sigil to edit Anthology
-EPUBs?](#why-cant-i-use-sigil-to-edit-anthology-epubs)
-
 Another approach is:
 
 Use Calibre to convert the eBook to RTF format
@@ -458,28 +453,6 @@ create a new book in Calibre.
 Copy the modified story back into Calibre (or use Calibre's add books
 option), delete the original eBook, and convert the newly imported
 story to your desired eBook format.
-
-## Why can't I use Sigil to edit Anthology EPUBs?
-
-FanFicFare essentially downloads each story separately and uses the
-EpubMerge plugin to merge them together.  On Anthology update, it
-splits the stories back out again, updates each, and merges them
-again.
-
-EpubMerge, in order to touch the contents of each merged book as
-little as possible, stores each in a separate directory inside the
-EPUB zip file.  This is perfectly valid by the EPUB standard.
-
-[Sigil] makes the assumption that all files in the EPUB zip are
-uniquely named, and that the directory structure can be flattened
-without harm.  This is not true of EpubMerged EPUBs (and therefore
-FanFicFare Anthologies).
-
-This was reported to the Sigil team in 2013; they elected not to fix
-it as it would require too many changes to the way Sigil works.
-
-As of Apr 2015, there are reports that the problem persists, but I
-haven't tested it for myself.
 
 ## How do I add a URL to an Calibre existing book?
 
@@ -1130,5 +1103,4 @@ add_to_output_css: .full { width: 100%%; }
 [editconfig]: http://fanficfare.appspot.com/editconfig
 [code.google project]: https://code.google.com/p/fanficdownloader/
 
-[Sigil]: http://sigil-ebook.com/
 [eFiction]: http://www.efiction.org/
