@@ -12,10 +12,6 @@ For other questions, see [Frequently Asked Questions (FAQs)][FAQs].
 
 ## Supported sites
 
-#### archive.shriftweb.org
-Example URLs:
-  * http://archive.shriftweb.org/archive/123/astoryname.html
-
 #### archive.skyehawke.com
 Example URLs:
   * http://archive.skyehawke.com/story.php?no=1234
@@ -36,10 +32,6 @@ Example URLs:
 Example URLs:
   * https://bloodshedverse.com/stories.php?go=read&no=1234
 
-#### buffygiles.velocitygrass.com
-Example URLs:
-  * http://buffygiles.velocitygrass.com/efiction/viewstory.php?sid=1234
-
 #### chaos.sycophanthex.com
 Example URLs:
   * http://chaos.sycophanthex.com/viewstory.php?sid=1234
@@ -51,10 +43,6 @@ Example URLs:
 #### chosentwofanfic.com
 Example URLs:
   * https://chosentwofanfic.com/viewstory.php?sid=1234
-
-#### csi-forensics.com
-Example URLs:
-  * https://csi-forensics.com/viewstory.php?sid=1234
 
 #### dark-solace.org
 Example URLs:
@@ -68,14 +56,6 @@ Example URLs:
 #### erosnsappho.sycophanthex.com
 Example URLs:
   * http://erosnsappho.sycophanthex.com/viewstory.php?sid=1234
-
-#### fanfic.potterheadsanonymous.com
-Example URLs:
-  * http://fanfic.potterheadsanonymous.com/viewstory.php?sid=1234
-
-#### fanfic.tenhawkpresents.ink
-Example URLs:
-  * http://fanfic.tenhawkpresents.ink/viewstory.php?sid=1234
 
 #### fanfics.me
 Example URLs:
@@ -190,10 +170,6 @@ Example URLs:
   * https://merengo.hu/viewstory.php?sid=1234
   * https://merengo.hu/viewstory.php?sid=1234&chapter=2
 
-#### merlinfic.dtwins.co.uk
-Example URLs:
-  * http://merlinfic.dtwins.co.uk/viewstory.php?sid=1234
-
 #### mtt.just-once.net
 Example URLs:
   * http://mtt.just-once.net/fanfiction/viewstory.php?sid=1234
@@ -292,15 +268,9 @@ Example URLs:
   * https://storiesonline.net/s/1234
   * https://storiesonline.net/s/1234:4010
 
-#### sword.borderline-angel.com
+#### t.evancurrie.ca
 Example URLs:
-  * http://sword.borderline-angel.com/viewstory.php?sid=1234
-  * http://sword.borderline-angel.com/viewstory.php?sid=1234&chapter=2
-
-#### tasteofpoison.inkubation.net
-Example URLs:
-  * http://tasteofpoison.inkubation.net/viewstory.php?sid=1234
-  * http://tasteofpoison.inkubation.net/viewstory.php?sid=1234&chapter=2
+  * http://t.evancurrie.ca/viewstory.php?sid=1234
 
 #### test1.com
 Example URLs:
@@ -316,11 +286,6 @@ Example URLs:
   * http://thehookupzone.net/CriminalMinds/viewstory.php?sid=1234
   * http://thehookupzone.net/CriminalMinds/viewstory.php?sid=1234&chapter=2
 
-#### themaplebookshelf.com
-Example URLs:
-  * http://themaplebookshelf.com/Literati/viewstory.php?sid=1234
-  * http://themaplebookshelf.com/Literati/viewstory.php?sid=1234&chapter=2
-
 #### themasque.net
 Example URLs:
   * https://themasque.net/wiktt/efiction/viewstory.php?sid=1234
@@ -329,11 +294,6 @@ Example URLs:
 #### trekfanfiction.net
 Example URLs:
   * https://trekfanfiction.net/author/a-story-name/
-
-#### trekiverse.org
-Example URLs:
-  * https://trekiverse.org/efiction/viewstory.php?sid=1234
-  * https://efiction.trekiverse.org/viewstory.php?sid=1234
 
 #### valentchamber.com
 Example URLs:
@@ -382,10 +342,6 @@ Example URLs:
 Example URLs:
   * https://www.alternatehistory.com/forum/threads/some-story-name.123456/
   * https://www.alternatehistory.com/forum/posts/123456/
-
-#### www.andromeda-web.com
-Example URLs:
-  * http://www.andromeda-web.com/fiction/viewstory.php?sid=1234
 
 #### www.aneroticstory.com
 Example URLs:
@@ -495,19 +451,10 @@ Example URLs:
 Example URLs:
   * https://www.hentai-foundry.com/stories/user/Author/12345/Story-Title
 
-#### www.ik-eternal.net
-Example URLs:
-  * http://www.ik-eternal.net/viewstory.php?sid=1234
-
 #### www.libraryofmoria.com
 Example URLs:
   * http://www.libraryofmoria.com/a/viewstory.php?sid=1234
   * http://www.libraryofmoria.com/a/viewstory.php?sid=1234&chapter=2
-
-#### www.looselugs.com
-Example URLs:
-  * http://www.looselugs.com/viewstory.php?sid=1234
-  * http://www.looselugs.com/viewstory.php?sid=1234&chapter=2
 
 #### www.lotrgfic.com
 Example URLs:
@@ -570,10 +517,6 @@ Example URLs:
 Example URLs:
   * http://www.psychfic.com/viewstory.php?sid=1234
 
-#### www.qaf-fic.com
-Example URLs:
-  * https://www.qaf-fic.com/atp/viewstory.php?sid=1234
-
 #### www.royalroad.com
 Example URLs:
   * https://www.royalroad.com/fiction/3056
@@ -602,10 +545,6 @@ Example URLs:
 #### www.storiesofarda.com
 Example URLs:
   * http://www.storiesofarda.com/chapterlistview.asp?SID=1234
-
-#### www.sugarquill.net
-Example URLs:
-  * http://www.sugarquill.net/read.php?storyid=1234
 
 #### www.swi.org.ru
 Example URLs:
@@ -654,10 +593,6 @@ Example URLs:
 #### www.wolverineandrogue.com
 Example URLs:
   * https://www.wolverineandrogue.com/wrfa/viewstory.php?sid=1234
-
-#### www.wraithbait.com
-Example URLs:
-  * https://www.wraithbait.com/viewstory.php?sid=1234
 
 ## Sites removed
 ...due to their disappearance or closing
@@ -766,6 +701,23 @@ Removed Jun 2022:
 
 Removed Jul 2022:
 - www.webnovel.com Closes #796
+
+Removed Apr 2023:
+- Remove site: sugarquill.net - Site retired
+- Remove site: fanfic.potterheadsanonymous.com - No DNS, broken ~3 years
+- Remove site: www.looselugs.com - No DNS, broken ~3 years
+- Remove site: themaplebookshelf.com - No DNS, broken ~18 months
+- Remove site: www.ik-eternal.net - No DNS, broken ~18 months
+- Remove site: www.wraithbait.com - SSL expired +1yr, broken ~3 years
+- Remove site: csi-forensics.com - SSL expired +1yr, broken ~3 years
+- Remove site: archive.shriftweb.org broken ~4 years
+- Remove site: trekiverse.org broken ~3 years
+- Remove site: buffygiles.velocitygrass.com broken ~3 years
+- Remove site: www.qaf-fic.com broken ~3 years
+- Remove site: sword.borderline-angel.com broken ~3 years
+- Remove site: www.andromeda-web.com broken ~3 years
+- Remove site: tasteofpoison.inkubation.net broken ~3 years
+- Remove site: merlinfic.dtwins.co.uk 'This site has been removed due to PHP compatibility issues.'
 
 ## Sites not supported
 
