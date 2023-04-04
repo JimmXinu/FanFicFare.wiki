@@ -198,9 +198,9 @@ I like to include specific gift/exchange collections in my Series column rather 
     ## I apply transformations to 'collections' but applying them to 'series' should also work
      collections=>ficexchange=>Fic Exchange
 
-To also include collection URLs for use on the titlepage and with the 'Set Calibre Series URL' option, add these lines. 
+To also include collection URLs for use on the titlepage and with the 'Set Calibre Series URL' option, add these lines. (Be careful to merge the sections instead of creating [duplicate ones](https://github.com/JimmXinu/FanFicFare/wiki/INI-File#duplicated-sections).)
 
-Collection URL requires a version of FanFicFare released after April 4, 2023, which added the static include_in_* required for the placeholder. Be careful to merge the sections instead of creating [duplicate ones](https://github.com/JimmXinu/FanFicFare/wiki/INI-File#duplicated-sections).
+Collection URL requires a version of FanFicFare released after April 4, 2023, which added the static include_in_* required for the placeholder (as FanFicFare cannot replace an empty entry). 
 
     [archiveofourown.org]
     ## This creates an 'collectionUrl' entry and adds a placeholder. I chose to use 'abc' for easy replacement (no escapes!).
