@@ -2,7 +2,7 @@
 
 This page is for users to share their metadata settings with others.
 
-Some users spend considerable time normalizing metadata using [`replace_metadata`](https://github.com/JimmXinu/FanFicFare/wiki/ReplaceMetadata) and [`include/exclude_metadata_pre/post`](https://github.com/JimmXinu/FanFicFare/wiki/InExcludeMetadataFeature) ini settings.
+Some users spend considerable time normalizing metadata using [`replace_metadata`](https://github.com/JimmXinu/FanFicFare/wiki/ReplaceMetadata) and [`include/exclude_metadata_pre/post`](https://github.com/JimmXinu/FanFicFare/wiki/InExcludeMetadataFeature) ini settings to do things such as:
 
 - [Removing Japanese Characters](https://github.com/JimmXinu/FanFicFare/wiki/MetadataManagement#removing-japanese-characters)
 - [Removing AO3 'No Warnings', 'Tags To Be Added'](https://github.com/JimmXinu/FanFicFare/wiki/MetadataManagement#removing-ao3-no-warnings-tags-to-be-added)
