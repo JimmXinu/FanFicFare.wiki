@@ -211,7 +211,8 @@ Collection URL requires a version of FanFicFare released after April 4, 2023, wh
     include_in_seriesUrl:seriesUrl,collectionUrl
 
     add_to_replace_metadata:
-    ## Here, change the placeholder 'abc' urls to the collection URLs based on a conditional. 
+    ## Change the placeholder 'abc' urls to the collection URLs based on a conditional. 
+    ## If you are using a collection name that has been modified by replace_metadata, make sure this goes below it.
      collectionUrl=>abc=>https://archiveofourown.org/collections/FicExchangeLink&&collections==Fic Exchange 2023
 
     add_to_exclude_metadata_post:
