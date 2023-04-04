@@ -4,6 +4,16 @@ This page is for users to share their metadata settings with others.
 
 Some users spend considerable time normalizing metadata using [`replace_metadata`](https://github.com/JimmXinu/FanFicFare/wiki/ReplaceMetadata) and [`include/exclude_metadata_pre/post`](https://github.com/JimmXinu/FanFicFare/wiki/InExcludeMetadataFeature) ini settings.
 
+- [Removing Japanese Characters](https://github.com/JimmXinu/FanFicFare/wiki/MetadataManagement#removing-japanese-characters)
+- [Removing AO3 'No Warnings', 'Tags To Be Added'](https://github.com/JimmXinu/FanFicFare/wiki/MetadataManagement#removing-ao3-no-warnings-tags-to-be-added)
+- [Generic cleanup](https://github.com/JimmXinu/FanFicFare/wiki/MetadataManagement#generic-cleanup)
+- [Normalizing content ratings](https://github.com/JimmXinu/FanFicFare/wiki/MetadataManagement#normalizing-content-ratings)
+- [Removing redundant character entries](https://github.com/JimmXinu/FanFicFare/wiki/MetadataManagement#removing-redundant-character-entries)
+- [Cleaner comments](https://github.com/JimmXinu/FanFicFare/wiki/MetadataManagement#cleaner-comments)
+- [More selective chapterslashtotal [Archive of Our Own]](https://github.com/JimmXinu/FanFicFare/wiki/MetadataManagement#more-selective-chapterslashtotal-archive-of-our-own)
+- [Copy collections to series [Archive of Our Own]](https://github.com/JimmXinu/FanFicFare/wiki/MetadataManagement#copy-collections-to-series-archive-of-our-own)
+
+
 ## For Contributors
 
 When adding content to this page, please start with a level 3 header (### Title), a description and then use a code block (indent each line with spaces or one tab) for the ini settings.  If those settings are for a specific site, include the appropriate `[section]` to indicate that.
