@@ -205,10 +205,8 @@ To also include collection URLs for use on the titlepage and with the 'Set Calib
 Collection URL requires a version of FanFicFare released after April 4, 2023, which added the static include_in_* required for the placeholder. Be careful to merge the sections instead of creating [duplicate ones](https://github.com/JimmXinu/FanFicFare/wiki/INI-File#duplicated-sections).
 
     [archiveofourown.org]
-    ## This creates an additional 'collectionUrl' entry.
+    ## This creates an 'collectionUrl' entry and adds a placeholder. I chose to use 'abc' for easy replacement (no escapes!).
     add_to_extra_valid_entries:,collectionUrl
-
-    ## Creates a placeholder collectionUrl. I chose to use 'abc' for easy replacement (no escapes!).
     include_in_collectionUrl:"abc"
 
     ## Adds collectionURL to series.
