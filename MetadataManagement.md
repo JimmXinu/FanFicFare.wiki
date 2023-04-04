@@ -162,3 +162,53 @@ For Archive of Our Own, this will display '5/10' in its entirety, but only '5' f
     add_to_replace_metadata:
      chapterslashtotal=>^(\d+)/\1$=>\1
      chapterslashtotal=>/\?$=>
+
+
+### Copy collections to series [Archive of Our Own]
+
+I like to include specific gift/collection collections in my Series column. This copies the collection.
+
+If the fic also contains a series, you will need to choose between series and collection. Use an `exclude_metadata_pre` with a storyUrl conditional on the undesired entry.
+
+    [archiveofourown.org]
+
+    ## Copies collections to series
+    include_in_series:series,collections
+
+    include_metadata_pre:
+    ## Include specific collections as series. Here, I've included both an exact version (==) and regex (=~). 
+     collections==Fic Exchange 2023
+     collections=~(Fic Exchange \d{4})
+
+    exclude_metadata_pre:
+    ## If a fic also contains a series, you may want to remove it. I suggest using exclude_metadata_pre with a storyUrl conditional.
+     series==Unwanted Series&&storyUrl==https://archiveofourown.org/works/xxxx
+
+    ## Alternately, you may want to keep the series instead.
+     collections==Fic Exchange 2023&&storyUrl==https://archiveofourown.org/works/xxxx
+
+    add_to_replace_metadata:
+    ## I apply transformations to 'collections' but applying them to 'series' should also work
+     collections=>ficexchange=>Fic Exchange
+
+To also include collection URLs for use on the titlepage and with the 'Set Calibre Series URL' option, add these lines. 
+
+Collection URL requires a version of FanFicFare released after April 4, 2023, which added the static include_in_* required for the placeholder. Be careful to merge the sections instead of creating [duplicate ones](https://github.com/JimmXinu/FanFicFare/wiki/INI-File#duplicated-sections).
+
+    [archiveofourown.org]
+    ## This creates an additional 'collectionUrl' entry.
+    add_to_extra_valid_entries:,collectionUrl
+
+    ## Creates a placeholder collectionUrl. I chose to use 'abc' for easy replacement (no escapes!).
+    include_in_collectionUrl:"abc"
+
+    ## Adds collectionURL to series.
+    include_in_seriesUrl:seriesUrl,collectionUrl
+
+    add_to_replace_metadata:
+    ## Here, change the placeholder 'abc' urls to the collection URLs based on a conditional. 
+     collectionUrl=>abc=>https://archiveofourown.org/collections/FicExchangeLink&&collections==Fic Exchange 2023
+
+    exclude_metadata_post:
+    ## If the placeholder isn't changed during replace_metadata, this will remove it to prevent general breakage
+     collectionUrl==abc
