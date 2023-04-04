@@ -188,12 +188,12 @@ I like to include specific gift/exchange collections in my Series column rather 
      collections=~(Fic Exchange \d{4})
 
     add_to_exclude_metadata_pre:
-    ## If a fic also has a series, you may want to remove it. I suggest using exclude_metadata_pre with a storyUrl conditional.
+    ## If a fic also has a series, it'll concatenate the entries. To avoid this, use exclude_metadata_pre with a storyUrl conditional.
      series==Unwanted Series&&storyUrl==https://archiveofourown.org/works/xxxx
     ## If you're using collection URLs, you will also want to remove the series URL.
      seriesUrl==https://archiveofourown.org/series/xxxx&&storyUrl==https://archiveofourown.org/works/xxxx
 
-    ## Alternately, you may want to keep the series instead. 
+    ## Alternately, if you prefer to keep the series:
      collections==Fic Exchange 2023&&storyUrl==https://archiveofourown.org/works/xxxx
 
     add_to_replace_metadata:
