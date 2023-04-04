@@ -177,8 +177,6 @@ For Archive of Our Own, this will display '5/10' in its entirety, but only '5' f
 
 I like to include specific gift/exchange collections in my Series column rather than using a separate column.
 
-If the fic also contains a series, you will need to choose between series and collection. Use an `exclude_metadata_pre` with a storyUrl conditional on the undesired entry.
-
     [archiveofourown.org]
 
     ## Copies collections to series
@@ -190,7 +188,7 @@ If the fic also contains a series, you will need to choose between series and co
      collections=~(Fic Exchange \d{4})
 
     exclude_metadata_pre:
-    ## If a fic also contains a series, you may want to remove it. I suggest using exclude_metadata_pre with a storyUrl conditional.
+    ## If a fic also has a series, you may want to remove it. I suggest using exclude_metadata_pre with a storyUrl conditional.
      series==Unwanted Series&&storyUrl==https://archiveofourown.org/works/xxxx
 
     ## Alternately, you may want to keep the series instead.
