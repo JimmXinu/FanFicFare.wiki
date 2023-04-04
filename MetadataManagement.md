@@ -163,10 +163,9 @@ For Archive of Our Own, this will display '5/10' in its entirety, but only '5' f
      chapterslashtotal=>^(\d+)/\1$=>\1
      chapterslashtotal=>/\?$=>
 
-
 ### Copy collections to series [Archive of Our Own]
 
-I like to include specific gift/exchange collections in my Series column. This copies the collection.
+I like to include specific gift/exchange collections in my Series column rather than using a separate column.
 
 If the fic also contains a series, you will need to choose between series and collection. Use an `exclude_metadata_pre` with a storyUrl conditional on the undesired entry.
 
