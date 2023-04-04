@@ -182,12 +182,12 @@ I like to include specific gift/exchange collections in my Series column rather 
     ## Copies collections to series
     include_in_series:series,collections
 
-    include_metadata_pre:
+    add_to_include_metadata_pre:
     ## Include specific collections as series. Here, I've included both an exact version (==) and regex (=~). 
      collections==Fic Exchange 2023
      collections=~(Fic Exchange \d{4})
 
-    exclude_metadata_pre:
+    add_to_exclude_metadata_pre:
     ## If a fic also has a series, you may want to remove it. I suggest using exclude_metadata_pre with a storyUrl conditional.
      series==Unwanted Series&&storyUrl==https://archiveofourown.org/works/xxxx
 
@@ -214,6 +214,6 @@ Collection URL requires a version of FanFicFare released after April 4, 2023, wh
     ## Here, change the placeholder 'abc' urls to the collection URLs based on a conditional. 
      collectionUrl=>abc=>https://archiveofourown.org/collections/FicExchangeLink&&collections==Fic Exchange 2023
 
-    exclude_metadata_post:
+    add_to_exclude_metadata_post:
     ## If the placeholder isn't changed during replace_metadata, this will remove it to prevent general breakage
      collectionUrl==abc
