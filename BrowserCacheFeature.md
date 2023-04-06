@@ -153,8 +153,8 @@ FYI, FanFicFare used to _also_ be named FanFictionDownLoader or fanficdownloader
 ##  VPN
 Some VPNs prevent FFF's Browser Cache Feature from working.  Rather than operating at the network level, they operate as a proxy, changing all the cached URLs unrecognizably.  Try with no VPN running.
 
-## Websites known not to work. 
-If If there is a `no-cache` entry in the cache-control, caching is disabled for that website. This can be checked in the HTTP headers, either through the Inspect Element > Network tool in the browser in Firefox or Chromium-based browsers or by using a third-party tool such as the [this one provided by DNSChecker](https://dnschecker.org/server-headers-check.php). 
+## Websites known not to work
+If If there is a `no-cache` entry in the cache-control, caching is disabled for that website. This can be checked in the HTTP headers, either through the Inspect Element > Network tool in the browser in Firefox or Chromium-based browsers or by using a third-party tool such as [this one provided by DNSChecker](https://dnschecker.org/server-headers-check.php). 
 
 Here are websites known to not work with the browser cache:
 - archiveofourown.org
