@@ -150,6 +150,23 @@ replace_metadata:
  category=>Starsky and Hutch=>Starsky &amp; Hutch
 ```
 
+## Capitalization
+
+Regular expressions are case-sensitive. There are two ways around this. One is to put an [Aa] wherever you may expect varying capitalization:
+
+```replace_metadata:
+## Matches 'mass effect big bang' and 'Mass Effect Big Bang'
+ collections=>[Mm]ass [Ee]ffect [Bb]ig [Bb]ang=>Mass Effect Big Bang
+```
+The other is to add `(?i)` to the beginning of your match. This is a regex flag that ignores casing.
+
+```replace_metadata:
+## Matches 'mass effect big bang' and 'Mass Effect Big Bang' but also 'MASS EFFECT BIG BANG'
+ collections=>(?i)Mass Effect Big Bang=>Mass Effect Big Bang
+```
+
+Note that entries are always case-sensitive. Your replacement will fail if you use `Category=>` instead of `category=>`.
+
 ## Splitting / Adding Items to a List
 Another wrinkle is that you can split one list item into multiple list entries by using `\,` in the replacement string.  Or add new items depending on what's already there.  Example:
 
