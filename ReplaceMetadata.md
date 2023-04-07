@@ -158,7 +158,7 @@ Regular expressions are case-sensitive. There are two ways around this. One is t
 ## Matches 'mass effect big bang' and 'Mass Effect Big Bang'
  collections=>[Mm]ass [Ee]ffect [Bb]ig [Bb]ang=>Mass Effect Big Bang
 ```
-The other is to add `(?i)` to the beginning of your match. This is a regex flag that ignores casing.
+The other is to add `(?i)` (for **i**nsensitive) to the beginning of your match. This is a regex flag that ignores casing.
 
 ```replace_metadata:
 ## Matches 'mass effect big bang' and 'Mass Effect Big Bang' but also 'MASS EFFECT BIG BANG'
