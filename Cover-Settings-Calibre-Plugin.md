@@ -1,5 +1,5 @@
 # Calibre Cover Settings in the FanFicFare Plugin
-Starting in FanFicFare v4.16, the settings used to control Calibre Covers for downloaded books are somewhat changed.  [Issue 878](878) details why the **Update EPUB Cover?** checkbox was removed.
+Starting in FanFicFare v4.16, the settings used to control Calibre Covers for downloaded books are somewhat changed.  [Issue 878](https://github.com/JimmXinu/FanFicFare/issues/878) details why the **Update EPUB Cover?** checkbox was removed.
 
 As with so many things in FanFicFare, some parts are controlled in the Plugin's GUI Config dialog while other parts are controlled by settings in `personal.ini`.  This document will try to explain how to use both, with some common use cases, then covering [the Gritty Details](#the-gritty-details) and finally the more [Advanced and Esoteric Use Cases](#advanced-details-and-use-cases).
 
