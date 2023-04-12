@@ -1,6 +1,6 @@
 ## Kindle
 
-FanFicFare's inbuilt MOBI support is legacy code (predating JimmXinu's involvement with the project) and is generally not recommended for use as it has missing chapter markers, missing images, and occasionally poor HTML. Note that support for the format is also deprecated in the 'Send to Kindle' device. 
+FanFicFare's inbuilt MOBI support is legacy code (predating JimmXinu's involvement with the project) and is generally not recommended for use as it has missing chapter markers, missing images, and occasionally poor HTML. Note that support for the format is also deprecated in the 'Send to Kindle' function. 
 
 If you still wish to have a MOBI version, it is best to download as another format and use calibre's Convert function to change it. [https://www.mobileread.com/forums/showthread.php?p=2266565&postcount=930](This post by Dylan Tomorrow) also describes another solution that uses KindleGen.
 
