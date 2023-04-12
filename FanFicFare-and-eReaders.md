@@ -1,4 +1,4 @@
-### Kindle
+## Kindle
 
 FanFicFare's inbuilt MOBI support is legacy code (predating JimmXinu's involvement with the project) and is generally not recommended for use. Note that support for the format is also deprecated in the 'Send to Kindle' device. 
 
