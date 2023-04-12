@@ -1,3 +1,18 @@
+## General issues
+'Zalgo' text may cause issues with various eReaders (Kobo may display as overlapping notdef characters, and it can outright crash Kindle devices). In this case, use `max_zalgo` in personal.ini:
+
+```## Some authors use 'Zalgo' text--arbitrary and often excessive
+## added/combined unicode markings--to indicate 'noise' of some kind.
+## While a critical part of some languages, when over used it can also
+## cause problems for some ebook readers, such as Kindle.
+## https://stackoverflow.com/questions/6579844/how-does-zalgo-text-work
+## This setting will reduce the number 'Zalgo' characters.  Set to 0
+## to remove all of them, -1 or leave undefined for no limit.
+## Note: This will also remove other 'marked' unicode characters. If
+## set to 0, café will become cafe, déjà -> deja, etc.  1 will keep
+## single marks and is the recommended setting if you use it.
+#max_zalgo:1```
+
 ## Kindle
 
 FanFicFare's inbuilt MOBI support is legacy code (predating JimmXinu's involvement with the project) and is generally not recommended for use as it has missing chapter markers, missing images, and occasionally poor HTML. Note that support for the format is also deprecated for 'Send to Kindle.'
