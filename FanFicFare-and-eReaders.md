@@ -1,6 +1,6 @@
 ## Kindle
 
-FanFicFare's inbuilt MOBI support is legacy code (predating JimmXinu's involvement with the project) and is generally not recommended for use as it has missing chapter markers, missing images, and occasionally poor HTML. Note that support for the format is also deprecated in the 'Send to Kindle' function. 
+FanFicFare's inbuilt MOBI support is legacy code (predating JimmXinu's involvement with the project) and is generally not recommended for use as it has missing chapter markers, missing images, and occasionally poor HTML. Note that support for the format is also deprecated for 'Send to Kindle.'
 
 If you still wish to have a MOBI version, it is best to download as another format and use calibre's Convert function to change it. [https://www.mobileread.com/forums/showthread.php?p=2266565&postcount=930](This post by Dylan Tomorrow) also describes another solution that uses KindleGen.
 
@@ -16,7 +16,7 @@ However, when this is enabled, the Table of Contents will remain out-of-date. Th
 
 After that, simply eject the device and enjoy!
 
-**One Exception:** If you have two ToC entries of the same name (likely to occur when using `strip_chapter_numbers`), this will make an error and glitch the book. (Unfortunately, the original author of the plugin passed; unless someone else takes up maintaining it, this is likely to remain unfixed.) In this case, delete the book from the device, re-send it, and eject the Kobo to let it re-import and re-build the database. You will lose the current reading position, but Kobo Utilities can also be used to store 'reading position' to a custom column and restore it afterwards:
+**One Exception:** If you have two ToC entries of the same name (likely to occur when using `strip_chapter_numbers`), running 'Update ToC' will make an error and glitch the book. (Unfortunately, the original author of the plugin passed; unless someone else takes up maintaining it, this is likely to remain unfixed.) In this case, delete the book from the device, re-send it, and eject the Kobo to let it re-import and re-build the database. You will lose the current reading position, but Kobo Utilities can also be used to store 'reading position' to a custom column and restore it afterwards:
 
 ![KoboUtilitiesCustomize](https://user-images.githubusercontent.com/47759676/231582132-a684515d-a7a4-4810-a92e-629ae8f11af5.png)
 
