@@ -42,9 +42,9 @@ However, when this is enabled, the Table of Contents will remain out-of-date. Th
 
 After that, simply eject the device and enjoy!
 
-**One Exception:** If you have two ToC entries of the same name, running 'Update ToC' will make an error and glitch the book. Unfortunately, the original author of the plugin has passed away, so this is likely to remain unfixed.
+**One Exception:** Two ToC entries with identical names cause 'Update ToC' to throw a 'UNIQUE constraint failed' error and glitches the book on the device. Unfortunately, the original author of the plugin has passed away, so this is likely to remain unfixed.
 
-This may happen if you use `strip_chapter_numbers`. To prevent this, you can selectively restore the ToC numbering for that specific story with a story section:
+This may happen if you use `strip_chapter_numbers`. To prevent this, you can selectively restore the ToC numbering for that specific story with a story section and run 'update always':
 
 ```
 [storyUrl]
