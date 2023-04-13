@@ -62,7 +62,7 @@ There are three ways to deal with this:
 
 1. **Change the send-to-device save template.**
 
-Change this in the KoboTouch(Extended) settings, using [a basic or single-function template](https://manual.calibre-ebook.com/template_lang.html#basic-templates). I suggest using `{id}`, as that will not change unless you move the books to a different library.
+Change this in the KoboTouch(Extended) settings, using [a basic or single-function template](https://manual.calibre-ebook.com/template_lang.html#basic-templates). I suggest using `{id}`, as that will not change unless you move the books to a different Calibre library.
 
 ![KoboTouchSavePath](https://user-images.githubusercontent.com/47759676/231841693-b2c1aa6f-4d23-4715-8ab4-12eedae6f143.png)
 
@@ -85,3 +85,17 @@ There are several mishaps that can result in the reading position being lost, so
 To restore it:
 
 ![KoboUtilitiesRestoreBookmark](https://user-images.githubusercontent.com/47759676/231582275-fb42053f-8511-4623-b720-dce752e452d5.png)
+
+## Showing fanfiction information as subtitle
+
+This one's just for fun!
+
+If FanFicFare is configured to set columns with fanfic information, you can then configure KoboTouch(Extended) to send it so it will display as a subtitle  in the Kobo's book list:
+
+![KoboTouchSubtitle](https://user-images.githubusercontent.com/47759676/231846914-1dd5afc5-76c4-422e-8064-74c65a2bf261.png)
+
+This accepts any type of template, so go ahead and experiment! Here's one to begin with, though obviously replace the fields with your own fandom and status categories:
+
+``{#fanficcat}{#fanficstatus:| - |}``
+
+After first adding a book to device, you will need to eject, let the book import to the Kobo database, then re-connect before the subtitle will appear on device.
