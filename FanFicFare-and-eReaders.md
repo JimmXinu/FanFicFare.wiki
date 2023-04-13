@@ -44,7 +44,7 @@ After that, simply eject the device and enjoy!
 
 **One Exception:** If you have two ToC entries of the same name, running 'Update ToC' will make an error and glitch the book. Unfortunately, the original author of the plugin has passed away, so this is likely to remain unfixed.
 
-This may happen if you use `strip_chapter_numbers.` To prevent this, you can selectively restore the ToC numbering for that specific story:
+This may happen if you use `strip_chapter_numbers.` To prevent this, you can selectively restore the ToC numbering for that specific story with a story section:
 
 ```
 [storyUrl]
