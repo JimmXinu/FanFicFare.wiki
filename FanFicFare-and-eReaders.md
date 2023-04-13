@@ -30,14 +30,6 @@ If you still wish to have a MOBI version, it is best to download as another form
 
 ## Kobo
 
-There are several mishaps that can result in the reading position being post, so it is recommended to use [Kobo Utilities](https://www.mobileread.com/forums/showthread.php?t=215339) to store the reading position in a custom column.
-
-![KoboUtilitiesCustomize](https://user-images.githubusercontent.com/47759676/231582132-a684515d-a7a4-4810-a92e-629ae8f11af5.png)
-
-To restore it:
-
-![KoboUtilitiesRestoreBookmark](https://user-images.githubusercontent.com/47759676/231582275-fb42053f-8511-4623-b720-dce752e452d5.png)
-
 ### Sending updated fics to Kobo
 
 With calibre, it's possible to sideload books onto a Kobo device. However, unless the 'Do not treat replacements as new books' option is enabled in  KoboTouch (or KoboTouchExtended) driver settings, re-sending the book to device will overwrite the existing one, losing the current reading position and any bookmarks or annotations.
@@ -58,4 +50,14 @@ This may happen if you use `strip_chapter_numbers`. To prevent this, you can sel
 [storyUrl]
 add_chapter_numbers:toconly
 ```
-If you fail to notice in time and get the error, delete the book from the device, re-send it, and eject the Kobo to let it re-import to the database. You will lose the current reading position, but hopefully you had it stored in a custom column.
+If you fail to notice in time and get the error, delete the book from the device, re-send it, and eject the Kobo to let it re-import to the database. You will lose the current reading position, but hopefully you had it (#saving-reading-position)[saved to a custom column]!
+
+### Saving reading position
+
+There are several mishaps that can result in the reading position being post, so it is recommended to use [Kobo Utilities](https://www.mobileread.com/forums/showthread.php?t=215339) to store the reading position in a custom column upon connect.
+
+![KoboUtilitiesCustomize](https://user-images.githubusercontent.com/47759676/231582132-a684515d-a7a4-4810-a92e-629ae8f11af5.png)
+
+To restore it:
+
+![KoboUtilitiesRestoreBookmark](https://user-images.githubusercontent.com/47759676/231582275-fb42053f-8511-4623-b720-dce752e452d5.png)
