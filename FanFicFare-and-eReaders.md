@@ -30,13 +30,21 @@ If you still wish to have a MOBI version, it is best to download as another form
 
 ## Kobo
 
+There are several mishaps that can result in the reading position being post, so it is recommended to use [Kobo Utilities](https://www.mobileread.com/forums/showthread.php?t=215339) to store the reading position in a custom column.
+
+![KoboUtilitiesCustomize](https://user-images.githubusercontent.com/47759676/231582132-a684515d-a7a4-4810-a92e-629ae8f11af5.png)
+
+To restore it:
+
+![KoboUtilitiesRestoreBookmark](https://user-images.githubusercontent.com/47759676/231582275-fb42053f-8511-4623-b720-dce752e452d5.png
+
 ### Sending updated fics to Kobo
 
 With calibre, it's possible to sideload books onto a Kobo device. However, unless the 'Do not treat replacements as new books' option is enabled in  KoboTouch (or KoboTouchExtended) driver settings, re-sending the book to device will overwrite the existing one, losing the current reading position and any bookmarks or annotations.
 
 ![KoboTouchSettings](https://user-images.githubusercontent.com/47759676/231577940-c00a4c20-2322-4b13-97a3-b2115dc2e66a.png)
 
-However, when this is enabled, the Table of Contents will remain out-of-date. The Calibre plugin [Kobo Utilities](https://www.mobileread.com/forums/showthread.php?t=215339) has the option to update it, so run the option after sending the updated story to device:
+However, when this is enabled, the Table of Contents will remain out-of-date. The calibre plugin [Kobo Utilities](https://www.mobileread.com/forums/showthread.php?t=215339) has the option to update it, so run the option after sending the updated story to device:
 
 ![KoboUtilitiesUpdateToC](https://user-images.githubusercontent.com/47759676/231581469-18e4c748-f91c-4f31-8c59-ad93a7ebe407.png)
 
@@ -50,10 +58,4 @@ This may happen if you use `strip_chapter_numbers`. To prevent this, you can sel
 [storyUrl]
 add_chapter_numbers:toconly
 ```
-If you fail to notice in time and get the error, delete the book from the device, re-send it, and eject the Kobo to let it re-import to the database. You will lose the current reading position.
-
-To prevent further mishaps, Kobo Utilities can store 'reading position' to a custom column and restore it afterwards:
-
-![KoboUtilitiesCustomize](https://user-images.githubusercontent.com/47759676/231582132-a684515d-a7a4-4810-a92e-629ae8f11af5.png)
-
-![KoboUtilitiesRestoreBookmark](https://user-images.githubusercontent.com/47759676/231582275-fb42053f-8511-4623-b720-dce752e452d5.png)
+If you fail to notice in time and get the error, delete the book from the device, re-send it, and eject the Kobo to let it re-import to the database. You will lose the current reading position, but hopefully you had it stored in a custom column.
