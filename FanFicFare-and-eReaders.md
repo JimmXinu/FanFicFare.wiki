@@ -36,7 +36,7 @@ There are several mishaps that can result in the reading position being post, so
 
 To restore it:
 
-![KoboUtilitiesRestoreBookmark](https://user-images.githubusercontent.com/47759676/231582275-fb42053f-8511-4623-b720-dce752e452d5.png
+![KoboUtilitiesRestoreBookmark](https://user-images.githubusercontent.com/47759676/231582275-fb42053f-8511-4623-b720-dce752e452d5.png)
 
 ### Sending updated fics to Kobo
 
