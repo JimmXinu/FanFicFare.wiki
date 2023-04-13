@@ -26,7 +26,7 @@ max_zalgo:1
 
 FanFicFare's inbuilt MOBI support is legacy code (predating JimmXinu's involvement with the project) and is generally not recommended for use as it has missing chapter markers, missing images, and occasionally poor HTML that breaks indexing. Note that support for the format is also deprecated for 'Send to Kindle' — AZW3 or ePub are recommended instead.
 
-If you still wish to have a MOBI version, it is best to download as another format and use calibre's Convert function to change it. [This post by Dylan Tomorrow](https://www.mobileread.com/forums/showthread.php?p=2266565&postcount=930) also describes another solution that uses KindleGen.
+If you still wish to have a MOBI version, it is best to download as another format such as ePub and use calibre's Convert function to change it. [This post by Dylan Tomorrow](https://www.mobileread.com/forums/showthread.php?p=2266565&postcount=930) also describes another solution that uses KindleGen.
 
 ## Kobo
 
@@ -52,6 +52,8 @@ add_chapter_numbers:toconly
 ```
 If you fail to notice in time and get the error, delete the book from the device, re-send it, and eject the Kobo to let it re-import to the database. You will lose the current reading position, but hopefully you had it [already saved to a custom column!](#saving-and-restoring-reading-position)
 
+***
+
 ### 'Duplicated' books on device 
 
 The default send-to-device save template is `{author_sort}/{title} - {authors}`.
@@ -75,6 +77,8 @@ If you prefer to keep the save template as-is, using a `replace_metadata` to cha
 3. **Delete and restore**
 
 Delete the older version of the book on device, then re-send the book to device and eject to let it import to the Kobo database. Then re-connect to your computer and [use Kobo Utilities to restore the reading position](#saving-and-restoring-reading-position).
+
+***
 
 ### Saving and restoring reading position
 
