@@ -58,7 +58,7 @@ If you fail to notice in time and get the error, delete the book from the device
 
 The default send-to-device save template is `{author_sort}/{title} - {authors}`.
 
-If the title or author of a fanfic is changed, this results the book's save path changing and it being sent as a new file. However, if Calibre Preferences > Sending Book to Device > Metadata Management is set to 'Automatic management', it may also copy that title and author to the old copy of the device, resulting in 'duplicated' books.
+If the title or author of a fanfic is changed, this results the book's save path changing and it being sent as a new file. However, if Calibre Preferences > Sending Book to Device > Metadata Management is set to 'Automatic management', it may also copy that title and author to the old copy on the device, resulting in 'duplicated' books.
 
 There are three ways to deal with this:
 
@@ -72,11 +72,11 @@ Note that any books re-sent to device after changing the template will be 'dupli
 
 2. **Use replace_metadatas.**
 
-If you prefer to keep the save template as-is, using a `replace_metadata` to change the title and author to the old ones should also fix it. Watch the author sort!
+If you prefer to keep the save template as-is (or use a custom one that has {author} or {title}), using a `replace_metadata` to change the title and author to the old ones should also fix it. Watch the author sort!
 
 3. **Delete and restore**
 
-Delete the older version of the book on device, then re-send the book to device and eject to let it import to the Kobo database. Then re-connect to your computer and [use Kobo Utilities to restore the reading position](#saving-and-restoring-reading-position).
+Delete the older version of the book on device, then re-send it and eject to let it import to the Kobo database. Then re-connect to your computer and [use Kobo Utilities to restore the reading position](#saving-and-restoring-reading-position).
 
 ## Saving and restoring reading position
 
