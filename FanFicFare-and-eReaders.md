@@ -1,4 +1,9 @@
 ## General issues
+
+The [calibre FAQ](https://manual.calibre-ebook.com/faq.html#device-integration) covers several issues regarding device integration in general. Here are a few issues more specific to FanFicFare:
+
+### Zalgo text
+
 'Zalgo' text may cause issues with various eReaders (Kobo may display as overlapping notdef characters, and it can outright crash Kindle devices). In this case, use `max_zalgo` in personal.ini:
 
 ```
@@ -17,13 +22,17 @@ max_zalgo:1
 
 ## Kindle
 
-FanFicFare's inbuilt MOBI support is legacy code (predating JimmXinu's involvement with the project) and is generally not recommended for use as it has missing chapter markers, missing images, and occasionally poor HTML. Note that support for the format is also deprecated for 'Send to Kindle.'
+### MOBI Support
+
+FanFicFare's inbuilt MOBI support is legacy code (predating JimmXinu's involvement with the project) and is generally not recommended for use as it has missing chapter markers, missing images, and occasionally poor HTML that breaks indexing. Note that support for the format is also deprecated for 'Send to Kindle' — AZW3 or ePub are recommended instead.
 
 If you still wish to have a MOBI version, it is best to download as another format and use calibre's Convert function to change it. [This post by Dylan Tomorrow](https://www.mobileread.com/forums/showthread.php?p=2266565&postcount=930) also describes another solution that uses KindleGen.
 
 ## Kobo
 
-With calibre, it's possible to 'sideload' books onto a Kobo device. However, unless the 'Do not treat replacements as new books' option is enabled in  KoboTouch (or KoboTouchExtended) driver settings, re-sending the book to device will overwrite the existing one, losing the current reading position and any bookmarks or annotations.
+### Sending updated fics to Kobo
+
+With calibre, it's possible to sideload books onto a Kobo device. However, unless the 'Do not treat replacements as new books' option is enabled in  KoboTouch (or KoboTouchExtended) driver settings, re-sending the book to device will overwrite the existing one, losing the current reading position and any bookmarks or annotations.
 
 ![KoboTouchSettings](https://user-images.githubusercontent.com/47759676/231577940-c00a4c20-2322-4b13-97a3-b2115dc2e66a.png)
 
@@ -33,9 +42,18 @@ However, when this is enabled, the Table of Contents will remain out-of-date. Th
 
 After that, simply eject the device and enjoy!
 
-**One Exception:** If you have two ToC entries of the same name (likely to occur when using `strip_chapter_numbers`), running 'Update ToC' will make an error and glitch the book. (Unfortunately, the original author of the plugin passed; unless someone else takes up maintaining it, this is likely to remain unfixed.) In this case, delete the book from the device, re-send it, and eject the Kobo to let it re-import and re-build the database. You will lose the current reading position, but Kobo Utilities can also be used to store 'reading position' to a custom column and restore it afterwards:
+**One Exception:** If you have two ToC entries of the same name, running 'Update ToC' will make an error and glitch the book. Unfortunately, the original author of the plugin has passed away, so this is likely to remain unfixed.
+
+This may happen if you use `strip_chapter_numbers.` To prevent this, you can selectively restore the ToC numbering for that specific story:
+
+```
+[storyUrl]
+add_chapter_numbers:toconly
+```
+If you fail to notice in time and get the error, delete the book from the device, re-send it, and eject the Kobo to let it re-import to the database. You will lose the current reading position.
+
+To prevent further mishaps, Kobo Utilities can store 'reading position' to a custom column and restore it afterwards:
 
 ![KoboUtilitiesCustomize](https://user-images.githubusercontent.com/47759676/231582132-a684515d-a7a4-4810-a92e-629ae8f11af5.png)
 
 ![KoboUtilitiesRestoreBookmark](https://user-images.githubusercontent.com/47759676/231582275-fb42053f-8511-4623-b720-dce752e452d5.png)
-
