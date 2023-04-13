@@ -50,7 +50,7 @@ This may happen if you use `strip_chapter_numbers`. To prevent this, you can sel
 [storyUrl]
 add_chapter_numbers:toconly
 ```
-If you fail to notice in time and get the error, delete the book from the device, re-send it, and eject the Kobo to let it re-import to the database. You will lose the current reading position, but hopefully you had it (#saving-reading-position)[saved to a custom column]!
+If you fail to notice in time and get the error, delete the book from the device, re-send it, and eject the Kobo to let it re-import to the database. You will lose the current reading position, but hopefully you had it [already saved to a custom column!](https://github.com/JimmXinu/FanFicFare/wiki/FanFicFare-and-eReaders#saving-reading-position)
 
 ### Saving reading position
 
