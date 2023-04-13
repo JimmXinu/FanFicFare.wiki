@@ -1,3 +1,5 @@
+This guide is written by MobileRead user ownedbycats.
+
 # General issues
 
 The [calibre FAQ](https://manual.calibre-ebook.com/faq.html#device-integration) covers several issues regarding device integration in general. Here are a few issues more specific to FanFicFare:
@@ -88,9 +90,7 @@ To restore it:
 
 ## Showing fanfiction information as subtitle
 
-This one's just for fun!
-
-If FanFicFare is configured to set columns with fanfic information, you can then configure KoboTouch(Extended) to send it so it will display as a subtitle  in the Kobo's book list:
+This one's just for fun! If FanFicFare is configured to set columns with fanfic information, you can then configure KoboTouch(Extended) to send it so it will display as a subtitle  in the Kobo's book list:
 
 ![KoboTouchSubtitle](https://user-images.githubusercontent.com/47759676/231846914-1dd5afc5-76c4-422e-8064-74c65a2bf261.png)
 
