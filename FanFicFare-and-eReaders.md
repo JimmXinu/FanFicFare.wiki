@@ -68,10 +68,12 @@ Change this in the KoboTouch(Extended) settings, using [a basic or single-functi
 
 Note that any books re-sent to device after changing the template will be 'duplicated' as well. Use the third method to fix those.
 
-2. **Use replace_metadatas**
+2. **Use replace_metadatas.**
+
 If you prefer to keep the save template as-is, using a `replace_metadata` to change the title and author to the old ones should also fix it. Watch the author sort!
 
 3. **Delete and restore**
+
 Delete the older version of the book on device, then re-send the book to device and eject to let it import to the Kobo database. Then re-connect to your computer and [use Kobo Utilities to restore the reading position](#saving-and-restoring-reading-position).
 
 ### Saving and restoring reading position
