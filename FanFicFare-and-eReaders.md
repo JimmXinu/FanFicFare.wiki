@@ -54,7 +54,7 @@ If you fail to notice in time and get the error, delete the book from the device
 
 ### Saving reading position
 
-There are several mishaps that can result in the reading position being post, so it is recommended to use [Kobo Utilities](https://www.mobileread.com/forums/showthread.php?t=215339) to store the reading position in a custom column upon connect.
+There are several mishaps that can result in the reading position being lost, so it is recommended to use [Kobo Utilities](https://www.mobileread.com/forums/showthread.php?t=215339) to store the reading position in a custom column upon connect.
 
 ![KoboUtilitiesCustomize](https://user-images.githubusercontent.com/47759676/231582132-a684515d-a7a4-4810-a92e-629ae8f11af5.png)
 
