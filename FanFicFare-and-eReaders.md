@@ -50,9 +50,31 @@ This may happen if you use `strip_chapter_numbers`. To prevent this, you can sel
 [storyUrl]
 add_chapter_numbers:toconly
 ```
-If you fail to notice in time and get the error, delete the book from the device, re-send it, and eject the Kobo to let it re-import to the database. You will lose the current reading position, but hopefully you had it [already saved to a custom column!](#saving-reading-position)
+If you fail to notice in time and get the error, delete the book from the device, re-send it, and eject the Kobo to let it re-import to the database. You will lose the current reading position, but hopefully you had it [already saved to a custom column!](#saving-and-restoring-reading-position)
 
-### Saving reading position
+### 'Duplicated' books on device 
+
+The default send-to-device save template is `{author_sort}/{title} - {authors}`.
+
+If the title or author of a fanfic is changed, this results the book's save path changing and it being sent as a new file. However, if Calibre Preferences > Sending Book to Device > Metadata Management is set to 'Automatic management', it may also copy that title and author to the old copy of the device, resulting in 'duplicated' books.
+
+There are three ways to deal with this:
+
+1. **Change the send-to-device save template.**
+
+Change this in the KoboTouch(Extended) settings, using [a basic or single-function template](https://manual.calibre-ebook.com/template_lang.html#basic-templates). I suggest using `{id}`, as that will not change unless you move the books to a different library.
+
+![KoboTouchSavePath](https://user-images.githubusercontent.com/47759676/231841693-b2c1aa6f-4d23-4715-8ab4-12eedae6f143.png)
+
+Note that any books re-sent to device after changing the template will be 'duplicated' as well. Use the third method to fix those.
+
+2. **Use replace_metadatas**
+If you prefer to keep the save template as-is, using a `replace_metadata` to change the title and author to the old ones should also fix it. Watch the author sort!
+
+3. **Delete and restore**
+Delete the older version of the book on device, then re-send the book to device and eject to let it import to the Kobo database. Then re-connect to your computer and [use Kobo Utilities to restore the reading position](#saving-and-restoring-reading-position).
+
+### Saving and restoring reading position
 
 There are several mishaps that can result in the reading position being lost, so it is recommended to use [Kobo Utilities](https://www.mobileread.com/forums/showthread.php?t=215339) to store the reading position in a custom column upon connect.
 
