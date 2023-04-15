@@ -6,7 +6,7 @@ The [calibre FAQ](https://manual.calibre-ebook.com/faq.html#device-integration) 
 
 ## Zalgo text
 
-'Zalgo' text may cause issues with various eReaders (Kobo may display as overlapping notdef characters, and it can outright crash Kindle devices). In this case, use `max_zalgo` in personal.ini:
+'Zalgo' text may cause issues with various eReaders (Kobo devices may display as overlapping .notdef characters depending on font, and it can outright freeze or crash Kindle devices). In this case, use `max_zalgo` in personal.ini:
 
 ```
 ## Some authors use 'Zalgo' text--arbitrary and often excessive
@@ -52,7 +52,8 @@ This may happen if you use `strip_chapter_numbers` or are updating an anthology 
 [storyUrl]
 add_chapter_numbers:toconly
 ```
-If you fail to notice in time and get the error, delete the book from the device, re-send it, and eject the Kobo to let it re-import to the database. You will lose the current reading position, but hopefully you had it [already saved to a custom column!](#saving-and-restoring-reading-position)
+
+If you fail to notice in time and get the error (or are re-sending an anthology to the device), delete the book from the device, re-send it, and eject the Kobo to let it re-import to the database. You will lose the current reading position, but hopefully you had it [already saved to a custom column!](#saving-and-restoring-reading-position)
 
 ## 'Duplicated' books on device 
 
