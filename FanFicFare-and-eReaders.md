@@ -34,7 +34,7 @@ If you still wish to have a MOBI version, it is best to download as another form
 
 ## Sending updated fics to Kobo
 
-With calibre, it's possible to sideload books onto a Kobo device. However, unless the 'Do not treat replacements as new books' option is enabled in  KoboTouch (or KoboTouchExtended) driver settings, re-sending the book to device will overwrite the existing one, losing the current reading position and any bookmarks or annotations.
+With calibre, it's possible to sideload books onto a Kobo device. However, unless the 'Do not treat replacements as new books' option is enabled in  KoboTouch (or KoboTouchExtended) driver settings, re-sending the book to device will overwrite the existing one, losing the current reading position and any bookmarks or annotations. 
 
 ![KoboTouchSettings](https://user-images.githubusercontent.com/47759676/231577940-c00a4c20-2322-4b13-97a3-b2115dc2e66a.png)
 
@@ -44,9 +44,9 @@ However, when this is enabled, the Table of Contents will remain out-of-date. Th
 
 After that, simply eject the device and enjoy!
 
-**One Exception:** Two ToC entries with identical names cause Update ToC to throw a 'UNIQUE constraint failed' error and glitches the book on the device. Unfortunately, the original author of the plugin has passed away, so this is likely to remain unfixed.
+**One Exception:** Two ToC entries with identical names cause Update ToC to throw a 'UNIQUE constraint failed' error and glitches the book on the device.  Unfortunately, the original author of the plugin has passed away, so this is likely to remain unfixed.
 
-This may happen if you use `strip_chapter_numbers`. To prevent this, you can selectively restore the ToC numbering for that specific story with a story section and run 'update always':
+This may happen if you use `strip_chapter_numbers` or are updating an anthology (title page entries). To prevent this, you can selectively restore the ToC numbering for that specific story with a story section and run 'update always':
 
 ```
 [storyUrl]
