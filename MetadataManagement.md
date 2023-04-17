@@ -12,7 +12,7 @@ Some users spend considerable time normalizing metadata using [`replace_metadata
 - [Cleaner comments](https://github.com/JimmXinu/FanFicFare/wiki/MetadataManagement#cleaner-comments)
 - [More selective chapterslashtotal [Archive of Our Own]](https://github.com/JimmXinu/FanFicFare/wiki/MetadataManagement#more-selective-chapterslashtotal-archive-of-our-own)
 - [Copy collections to series [Archive of Our Own]](https://github.com/JimmXinu/FanFicFare/wiki/MetadataManagement#copy-collections-to-series-archive-of-our-own)
-
+- [Add subtitle to a custom column](https://github.com/JimmXinu/FanFicFare/wiki/MetadataManagement#add-subtitle-to-custom-column)
 
 ## For Contributors
 
@@ -220,3 +220,47 @@ Collection URL requires a version of FanFicFare released after April 4, 2023, wh
     add_to_exclude_metadata_post:
     ## If the placeholder isn't changed during replace_metadata, this will remove it to prevent general breakage
      collectionUrl==abc
+
+### Add subtitle to custom column
+
+If your Calibre setup includes a custom column for subtitles, this one is for you! It is done on a story-by-story basis. Requires a version of FanFicFare released after April 4, 2023, which added a static include_in.
+
+    [defaults]
+
+    ## Creates custom subtitle and fulltitle entries
+    add_to_extra_valid_entries:,subtitle
+
+    ## Maps the custom 'subtitle' entry to a custom column.
+    custom_columns_settings: 
+    ## Subtitle (defined in storyUrl sections)
+     subtitle=>#subtitle
+
+    ## For this example, the original title is "Title: Subtitle"
+    [http://test1.com?sid=12345]
+    add_to_replace_metadata:
+     title=>^.*=>Title
+
+    include_in_subtitle:"Subtitle"
+
+Note that this will also modify the title as seen on the cover page. You can either add `subtitle` to the titlepage entries, or replace `title` with this custom `fulltitle` entry:
+
+    [defaults]
+
+    ## Creates custom subtitle and fulltitle entries
+    add_to_extra_valid_entries:,subtitle,fulltitle
+
+    ## fulltitle copies unreplaced title for titlepages
+    include_in_fulltitle:title.NOREPL
+
+    [epub]
+
+    titlepage_start:<?xml version="1.0" encoding="UTF-8"?>
+     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+     <html xmlns="http://www.w3.org/1999/xhtml">
+     <head>
+     <title>${fulltitle} by ${author}</title>
+     <link href="stylesheet.css" type="text/css" charset="UTF-8" rel="stylesheet"/>
+     </head>
+     <body class="fff_titlepage">
+     <h3><a href="${storyUrl}">${fulltitle}</a> by ${authorHTML}</h3>
+     <div>
