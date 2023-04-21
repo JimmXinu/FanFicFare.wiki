@@ -223,7 +223,7 @@ Collection URL requires a version of FanFicFare released after April 4, 2023, wh
 
 ### Add subtitle to custom column
 
-Done on a story-by-story basis, this will move part of the title to a custom column. Requires a version of FanFicFare released after April 4, 2023, which added the static include_in_* which is used to set the subtitle entry.
+Done on a story-by-story basis, this will move part of the title to a custom subtitle column. Requires a version of FanFicFare released after April 4, 2023, which added the static include_in_* which is used to set the subtitle entry.
 
     [defaults]
 
