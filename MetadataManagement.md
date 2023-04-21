@@ -223,7 +223,7 @@ Collection URL requires a version of FanFicFare released after April 4, 2023, wh
 
 ### Add subtitle to custom column
 
-If your Calibre setup includes a custom column for subtitles, this one is for you! It is done on a story-by-story basis. Requires a version of FanFicFare released after April 4, 2023, which added a static include_in.
+Done on a story-by-story basis, this will move part of the title to a custom column. Requires a version of FanFicFare released after April 4, 2023, which added the static include_in_* which is used to set the subtitle entry.
 
     [defaults]
 
