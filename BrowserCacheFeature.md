@@ -143,6 +143,8 @@ WebToEpub can also be used to spin through the chapters for you to load them int
 
 If WebToEpub gets 'stuck' while downloading chapters, you can manually click through few fanfiction.net pages in another tab (likely seeing a Captcha) and that will frequently allow it to continue.
 
+Note that WebToEpub [is known to crash the Vivaldi browser](https://github.com/dteviot/WebToEpub/issues/834). If this happens to you, consider using an alternative browser.
+
 ## FanFictionDownloader
 [FanFictionDownloader](https://www.fanfictiondownloader.net) is a long standing tool for downloading fanfiction stories for different sites, including fanfiction.net and fictionpress.com, that runs on Windows, Mac and Linux (I couldn't get 0.9.4 to run on Ubuntu 21.04 or 20.04, but I honestly didn't try very hard).
 
