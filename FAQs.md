@@ -47,10 +47,7 @@
 - [What is `ApplicationError: 5`?](#what-is-applicationerror-5)
 - [Where do I find the discussion forum for FanFicFare?](#where-do-i-find-the-discussion-forum-for-fanficfare)
 - [Which fan fiction websites are supported by FanFicFare?](#which-fan-fiction-websites-are-supported-by-fanficfare)
-- [Why do I need to login to Google to use the online (web) version of FanFicFare?](#why-do-i-need-to-login-to-google-to-use-the-online-web-version-of-fanficfare)
 - [Why doesn't FanFicFare support LiveJournal and many other popular fan fiction websites?](#why-doesnt-fanficfare-support-livejournal-and-many-other-popular-fan-fiction-websites)
-- [Why has the web service version of FanFicFare stopped working?](#why-has-the-web-service-version-of-fanficfare-stopped-working)
-- [Why don't you take donations to pay for more web service quota?](#why-dont-you-take-donations-to-pay-for-more-web-service-quota)
 - [Is there a GUI version of FanFicFare?](#is-there-a-gui-version-of-fanficfare)
 - [How can I run the CLI version without installing Python?](#how-can-i-run-the-cli-version-without-installing-python)
 - [Why doesn't the MOBI output show chapters markers on the progress bar in Kindle or include images?](#why-doesnt-the-mobi-output-show-chapters-markers-on-the-progress-bar-in-kindle-or-include-images)
@@ -878,19 +875,6 @@ particularly those not interested in Calibre specifics.
 There's a separate [Supportedsites] page dedicated to listing the
 supported, suggested and rejected sites.
 
-## Why do I need to login to Google to use the online (web) version of FanFicFare?
-
-This enables FanFicFare to store your customised [User
-Configuration][editconfig].
-
-FanFicFare will store your retrieved story so that you can then view
-your personal list of [previously downloaded
-fanfics](http://fanficfare.appspot.com/recent).
-
-Note: FanFicFare does not use your Google login and password. In fact,
-all FanFicFare knows about it is your ID - the password is being
-verified by Google and is never passed to FanFicFare.
-
 ## Why doesn't FanFicFare support LiveJournal and many other popular fan fiction websites?
 
 Downloading stories from LiveJournal and several other fan fiction
@@ -901,30 +885,6 @@ etc.
 
 See [Which fan fiction websites are supported by
 FanFicFare?][Supportedsites] for more information.
-
-## Why has the web service version of FanFicFare stopped working?
-
-Starting Nov 30, 2019, Google will only allow me to update the web service if I give them a way to bill me for 'building' the app.
-
-And once they have a way to bill me, they will charge when the service goes past the free limit unless manually turned off each time or more draconian scaling settings are used:
-
-> If you are currently relying on the free tier as a cost control mechanism, you will need to make a configuration change to maintain the current behavior. You must set a Cloud Budget Alert and manually shut off your app, or set the max_instances setting to 1 in app.yaml to never go above the free tier.
-
-On Friday Nov 15, 2019, I uploaded the new version with the _max_instances:1_ setting recommended. The service has been 'Over Quota' every time I've looked since then.
-
-I maintain FanFicFare as a hobby and for my own use. When I inherited the project from the original developer (Roman Kirillov), it already had the web service running on Google App Engine associated with it.
-
-I continued to support the web service in recent years as a legacy for the users who can't run the CLI or Calibre versions. But I'm not interested in spending my money on it, or dealing with the accounting and possible tax implications of collecting donations to run it.
-
-I plan to continue maintaining the Calibre Plugin and Python CLI versions of FanFicFare. But at this point, I'm shutting down the web service.
-
-If you are interested in possibly taking over or creating your own web service, please join the conversation at the [FanFicFare Google Group](https://groups.google.com/group/fanfic-downloader).
-
-## Why don't you take donations to pay for more web service quota?
-
-I(Jim) am not comfortable accepting donations for a service that is
-primarily used for packaging other people's work (the fanfiction) that
-is in turn based on yet other people's work (the original works).
 
 ## Is there a GUI version of FanFicFare?
 
