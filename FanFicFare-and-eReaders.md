@@ -24,7 +24,7 @@ max_zalgo:1
 
 ## 'Duplicated' books on device 
 
-This is known to happen with at least Kobo, so most of the advice will reference that.
+This is known to happen with at least Kobo. Kindles have a [diffferent behaviour](#old-metadata). 
 
 The default send-to-device save template is `{author_sort}/{title} - {authors}`.
 
@@ -63,6 +63,19 @@ If you are using a Kobo, eject to let it import to the Kobo database. Then re-co
 FanFicFare's inbuilt MOBI support is legacy code (predating JimmXinu's involvement with the project) and is generally not recommended for use as it has missing chapter markers, missing images, and occasionally poor HTML that breaks indexing. Note that support for the format is also deprecated for 'Send to Kindle' — AZW3 or ePub are recommended instead.
 
 If you still wish to have a MOBI version, it is best to download as another format such as ePub and use calibre's Convert function to change it. [This post by Dylan Tomorrow](https://www.mobileread.com/forums/showthread.php?p=2266565&postcount=930) also describes another solution that uses KindleGen.
+
+## Missing covers
+Kindle may remove the cover of sideloaded books when connecting to Amazon's servers. Connecting your device to Calibre will update the cover and fix this. (This will also update the cover if you change it in the Calibre library.)
+
+## Old metadata
+
+To update title and/or author, you need to delete the book from your Kindle and re-send it. You will lose reading position and annotation. However, you may be able to restore it:
+
+> The last reading position and annotation information are contained in files within a folder on your Kindle having the same name as the main book file with ".sdr" added to it. You might be able to transfer that information from the old book to the new one by making a copy those files before you delete the old book and transferring them to the equivalent folder for the new book. I don't guarantee that will work.
+
+> In addition if you use "My Clippings" you can edit it manually to change the title there.
+
+(Thanks to [jhowell](https://www.mobileread.com/forums/showpost.php?p=4332721&postcount=4) for allowing me to copy this information.)
 
 # Kobo
 
