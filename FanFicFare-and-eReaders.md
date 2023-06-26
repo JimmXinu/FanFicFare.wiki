@@ -72,7 +72,7 @@ Kindle may remove the cover of sideloaded books when connecting to Amazon's serv
 To update title and/or author, you need to delete the book from your Kindle and re-send it. You will lose reading position and annotation. However, you may be able to restore it:
 
 > The last reading position and annotation information are contained in files within a folder on your Kindle having the same name as the main book file with ".sdr" added to it. You might be able to transfer that information from the old book to the new one by making a copy those files before you delete the old book and transferring them to the equivalent folder for the new book. I don't guarantee that will work.
-
+>
 > In addition if you use "My Clippings" you can edit it manually to change the title there.
 
 (Thanks to [jhowell](https://www.mobileread.com/forums/showpost.php?p=4332721&postcount=4) for allowing me to copy this information.)
