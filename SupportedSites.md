@@ -10,6 +10,24 @@ or the [MobileRead forum for the calibre plugin][plugin forum].
 
 For other questions, see [Frequently Asked Questions (FAQs)][FAQs].
 
+## Limited Support Sites
+
+Unfortunately, it has become difficult or impossible to support some
+sites completely, often due to CloudFlare blocking.
+
+For those sites, FanFicFare has implemented [Browser
+Cache](BrowserCacheFeature) and [Proxy](ProxyFeatures) Features to
+work around the issues.
+
+Notably:
+
+* **fanfiction.net** requires using either the [Browser Cache
+Feature](BrowserCacheFeature) or [Proxy Features](ProxyFeatures) for
+most users.
+* **scribblehub.com** does _not_ work with Browser Cache Feature and
+requires using [Proxy Feature](ProxyFeatures) for most users.
+
+
 ## Supported sites
 
 #### archive.skyehawke.com
@@ -757,3 +775,5 @@ Another suggestion from a user is [Readability.com](http://readability.com/).  S
 [plugin forum]: http://www.mobileread.com/forums/showthread.php?t=259221
 
 [FAQs]: FAQs
+[BrowserCacheFeature]: BrowserCacheFeature
+[ProxyFeatures]: ProxyFeatures
