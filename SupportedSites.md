@@ -173,10 +173,6 @@ Example URLs:
 Example URLs:
   * http://lumos.sycophanthex.com/viewstory.php?sid=1234
 
-#### m.wuxiaworld.co
-Example URLs:
-  * https://m.wuxiaworld.co/story-name
-
 #### mcstories.com
 Example URLs:
   * https://mcstories.com/StoryTitle/
@@ -612,6 +608,9 @@ Example URLs:
 Example URLs:
   * https://www.wolverineandrogue.com/wrfa/viewstory.php?sid=1234
 
+#### www.wuxiaworld.xyz
+Example URLs:
+  * https://www.wuxiaworld.xyz/story-name
 ## Sites removed
 ...due to their disappearance or closing
 
