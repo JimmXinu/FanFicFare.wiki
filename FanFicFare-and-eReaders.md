@@ -91,9 +91,11 @@ However, when this is enabled, the Table of Contents will remain out-of-date. Th
 
 After that, simply eject the device and enjoy!
 
-**One Exception:** Two ToC entries with identical names cause Update ToC to throw a 'UNIQUE constraint failed' error and glitches the book on the device.  Unfortunately, the original author of the plugin has passed away, so this is likely to remain unfixed.
+## Errors when updating ToC
 
-This may happen if you use `strip_chapter_numbers` or are updating an anthology (multiple "Title Page" entries). To prevent this on non-anthologies, you can selectively restore the ToC numbering for that specific story with a story section and run 'update always':
+Two Table of Contents entries with identical names cause 'Update ToC' to throw a `UNIQUE constraint failed` error and glitches the book on the device.  This may happen if you use `strip_chapter_numbers` or are updating an anthology (multiple "Title Page" entries).  Unfortunately, the original author of the plugin has passed away, so this is likely to remain unfixed.
+
+For non-anthologies, you can prevent this by selectively restoring the ToC numbering for specific fics. Run 'Update Always' after changing this:
 
 ```
 [storyUrl]
