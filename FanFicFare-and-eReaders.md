@@ -24,7 +24,7 @@ max_zalgo:1
 
 ## 'Duplicated' books on device 
 
-This is known to happen with at least Kobo. Kindles have a [diffferent behaviour](#old-metadata). 
+This is known to happen with at least Kobo. Kindles have a [diffferent behaviour](#titles-or-authors-not-updating). 
 
 The default send-to-device save template is `{author_sort}/{title} - {authors}`.
 
@@ -67,7 +67,7 @@ If you still wish to have a MOBI version, it is best to download as another form
 ## Missing covers
 Kindle may remove the cover of sideloaded books when connecting to Amazon's servers. Connecting your device to Calibre will update the cover and fix this. (This will also update the cover if you change it in the Calibre library.)
 
-## Old metadata
+## Titles or authors not updating
 
 To update title and/or author, you need to delete the book from your Kindle and re-send it. You will lose reading position and annotation. However, you may be able to restore it:
 
