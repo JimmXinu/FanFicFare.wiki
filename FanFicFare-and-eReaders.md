@@ -1,4 +1,4 @@
-This guide is written by MobileRead user ownedbycats.
+This guide is written and maintained by MobileRead user ownedbycats.
 
 # General issues
 
