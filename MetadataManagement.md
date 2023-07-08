@@ -264,3 +264,10 @@ Note that this will also modify the title as seen on the cover page. You can eit
      <body class="fff_titlepage">
      <h3><a href="${storyUrl}">${fulltitle}</a> by ${authorHTML}</h3>
      <div>
+
+### Fixing Literotica Titles ending in Ch or Pt
+It's apparently become a common thing for Literotica stories to mistakenly have 'Ch' or 'Pt' included in the story title.  This shows how to remove those:
+
+    [literotica.com]
+    add_to_replace_metadata:
+     title=>^(.*?) (Ch|Pt)$=>\1
