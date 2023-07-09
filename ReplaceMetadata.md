@@ -69,7 +69,7 @@ The third form is:
 `metakey[,metakey]=>pattern=>replacement&&conditionalkey=>condregexp`
 
 This essentially says, "For metadata items `metakey`, if metadata item
-`conditionalkey` matches `conditionalkey`, replace `pattern` with
+`conditionalkey` matches `condregexp`, replace `pattern` with
 `replacement`.
 
 Now there are three conditions that must be true before the
