@@ -159,6 +159,7 @@ Some VPNs prevent FFF's Browser Cache Feature from working.  Rather than operati
 If If there is a `no-cache` or `max-age=0` entry in the cache-control of the HTTP headers, caching is disabled for that website. This can be checked either through Inspect Element > Network in the browser or by using a third-party tool such as [this one provided by DNSChecker](https://dnschecker.org/server-headers-check.php). 
 
 Here are websites known to not work with the browser cache:
-- archiveofourown.org (and possibly other OTW archives such as Squidgeworld)
-- ScribbleHub
-- ficbook.net (as of March 2023)
+* archiveofourown.org (and possibly other OTW archives such as Squidgeworld)
+    * Note that after Archive of Our Own implemented Cloudflare in July 2023 to mitigate a DDoS, there have been reports of it working. See [#975](https://github.com/JimmXinu/FanFicFare/issues/975) for more information.
+* ScribbleHub
+* ficbook.net (as of March 2023)
