@@ -13,6 +13,7 @@ Some users spend considerable time normalizing metadata using [`replace_metadata
 - [More selective chapterslashtotal [Archive of Our Own]](https://github.com/JimmXinu/FanFicFare/wiki/MetadataManagement#more-selective-chapterslashtotal-archive-of-our-own)
 - [Copy collections to series [Archive of Our Own]](https://github.com/JimmXinu/FanFicFare/wiki/MetadataManagement#copy-collections-to-series-archive-of-our-own)
 - [Add subtitle to a custom column](https://github.com/JimmXinu/FanFicFare/wiki/MetadataManagement#add-subtitle-to-custom-column)
+- [Fix Literotica titles ending in Ch or Pt](https://github.com/JimmXinu/FanFicFare/wiki/MetadataManagement#fixing-literotica-titles-ending-in-ch-or-pt)
 
 ## For Contributors
 
@@ -265,7 +266,7 @@ Note that this will also modify the title as seen on the cover page. You can eit
      <h3><a href="${storyUrl}">${fulltitle}</a> by ${authorHTML}</h3>
      <div>
 
-### Fixing Literotica Titles ending in Ch or Pt
+### Fix Literotica titles ending in Ch or Pt
 It's apparently become a common thing for Literotica stories to mistakenly have 'Ch' or 'Pt' included in the story title.  This shows how to remove those:
 
     [literotica.com]
