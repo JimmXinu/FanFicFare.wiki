@@ -160,6 +160,6 @@ If If there is a `no-cache` or `max-age=0` entry in the cache-control of the HTT
 
 Here are websites known to not work with the browser cache:
 * archiveofourown.org (and possibly other OTW archives such as Squidgeworld)
-    * Note that after Archive of Our Own implemented Cloudflare in July 2023 to mitigate a DDoS, there have been reports of it working. See [#975](https://github.com/JimmXinu/FanFicFare/issues/975) for more information.
+    * Note that after Archive of Our Own implemented Cloudflare in July 2023, there have been reports of it working. See [#975](https://github.com/JimmXinu/FanFicFare/issues/975) for more information.
 * ScribbleHub
 * ficbook.net (as of March 2023)
