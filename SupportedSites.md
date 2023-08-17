@@ -560,6 +560,11 @@ Example URLs:
 Example URLs:
   * http://www.storiesofarda.com/chapterlistview.asp?SID=1234
 
+#### www.sunnydaleafterdark.com
+Example URLs:
+  * https://www.sunnydaleafterdark.com/viewstory.php?sid=1234
+  * https://www.sunnydaleafterdark.com/viewstory.php?sid=1234&chapter=2
+
 #### www.swi.org.ru
 Example URLs:
   * http://www.swi.org.ru/mlp-fim/story/11341/
@@ -611,6 +616,7 @@ Example URLs:
 #### www.wuxiaworld.xyz
 Example URLs:
   * https://www.wuxiaworld.xyz/story-name
+
 ## Sites removed
 ...due to their disappearance or closing
 
