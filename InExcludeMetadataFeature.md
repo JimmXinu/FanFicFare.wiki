@@ -173,13 +173,6 @@ include_metadata_post:
  characters=~^(Books|Anime|Movies)\.
 ```
 
-**NOTE:** The way it works is that include/exclude\_pre then replace\_metadata 
-then include/exclude\_post are applied to **each metadata entry** as it's used, 
-*not* all metadata as a whole.  When using replace\_metadata conditional clauses (see
-[ReplaceMetadata](https://github.com/JimmXinu/FanFicFare/wiki/ReplaceMetadata)), be 
-aware that the include/exclude\_metadata for _both_ pre _and_ post will already be 
-applied to the metadata entries you are using in the conditional.
-
 Now one more twist.  In addition to == and =~ to match exact strings
 and regex, you can also use != and !~ to **negate** the match.  Much of
 what you can do with negated matches can be done by include/exclude,
@@ -223,3 +216,28 @@ exclude_metadata_pre:
 
 And finally, if you need a trailing space in a string or regex, you can use `\s` and
 FanFicFare will convert it to a space.
+
+### List Entries Note
+The way it works is that include/exclude\_metadata\_pre then
+replace\_metadata then include/exclude\_metadata\_post are applied to
+**each metadata entry** as it's used, *not* all metadata as a whole.
+
+So for `characters`, for example, write each line to match one character 
+entry, not the whole list.  "Harry P." not "Harry P., Sirius B."
+
+### Conditionals Note:
+
+When using conditional clauses (`&&entry==value`) with replace\_metadata (see
+[ReplaceMetadata](https://github.com/JimmXinu/FanFicFare/wiki/ReplaceMetadata))
+or include/exclude\_metadata\_pre/post be aware that
+include/exclude\_metadata\_pre, replace\_metadata, and
+include/exclude\_metadata\_post will all _already be applied_ to the
+metadata entries you are using in the conditional.
+
+If you want to use a conditional with the 'raw' value of an entry, for
+conditionals, you can make a copy without replacements.  Example for
+rating:
+```
+add_to_extra_valid_entries:rating_raw
+include_in_rating_raw:rating.NOREPL
+```
