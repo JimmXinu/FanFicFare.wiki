@@ -12,14 +12,19 @@ This feature has been tested on Firefox and Chrome browsers on Windows, Mac and 
 
 As of v4.20, this features does _**not**_ work with [the FanFictionDownloader program](https://www.fanfictiondownloader.net).
 
-To use this: 
+To use this (with fanfiction.net): 
 1. Figure out where your browser cache directory is and in `personal.ini` (see [INI File page](https://github.com/JimmXinu/FanFicFare/wiki/INI-File#ini-file-location]) for location) set `browser_cache_path` under `[defaults]`.  Many browsers will tell you your cache location if you enter `about:cache` into the address bar.  There are additional suggestions listed below.
 1. Set `use_browser_cache:true` under `[www.fanfiction.net]`.
 1. Navigate in your browser to chapter 1 of the the story you want to download.
 1. Click the cover image thumbnail to see the bigger version--if you care about covers.
 1. Click the author link once if you care about _not_ getting the author image as cover.
-1. Click through all the chapters of the story.  Or, if you are updating an existing story, click the first and last chapters (or all new chapters).  Also see the section below about [WebToEpub](#WebToEpub).
-1. Download story in FanFicFare as normal.  There will be a delay as FFF starts to read your browser cache.
+1. Click through all the chapters of the story.  Or, if you are updating an existing story, click the first and last chapters (or all new chapters).
+   
+    **Note:** If you see a Cloudflare page before you see a story chapter page (usually when you first go to the site), that page is *not* loaded in cache correctly.  You need to load it again by clicking in the address bar and hitting Enter (remove `?__cf...` you may see), or by clicking to a different chapter/page and clicking a link back (*not* your browser back button).  You may also need to hit Ctrl-R or click the reload button--if you see a 'Resend data' dialog on reload, you aren't on the direct page yet.
+   
+    Also see the section below about [WebToEpub](#WebToEpub).
+
+1. Download story in FanFicFare as normal.
 
 Alternatively, starting with v4.20, you can skip steps 3-6 and instead set `open_pages_in_browser:true` in `personal.ini`.  FFF will open pages it doesn't already find in browser cache in your default browser to populate the browser cache.  This requires that you use your default browser with `browser_cache_path`.
 
