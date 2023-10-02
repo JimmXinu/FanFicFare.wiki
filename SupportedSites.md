@@ -30,12 +30,6 @@ requires using [Proxy Feature](ProxyFeatures) for most users.
 
 ## Supported sites
 
-#### archive.skyehawke.com
-Example URLs:
-  * http://archive.skyehawke.com/story.php?no=1234
-  * http://www.skyehawke.com/archive/story.php?no=1234
-  * http://skyehawke.com/archive/story.php?no=1234
-
 #### archiveofourown.org
 Example URLs:
   * https://archiveofourown.org/works/123456
@@ -141,10 +135,6 @@ Example URLs:
   * http://gluttonyfiction.com/viewstory.php?sid=1234
   * http://gluttonyfiction.com/viewstory.php?sid=1234&chapter=2
 
-#### hlfiction.net
-Example URLs:
-  * https://hlfiction.net/viewstory.php?sid=1234
-
 #### imagine.e-fic.com
 Example URLs:
   * https://imagine.e-fic.com/viewstory.php?sid=1234
@@ -179,11 +169,6 @@ Example URLs:
   * https://mcstories.com/StoryTitle/index.html
   * https://mcstories.com/StoryTitle/StoryTitle1.html
 
-#### merengo.hu
-Example URLs:
-  * https://merengo.hu/viewstory.php?sid=1234
-  * https://merengo.hu/viewstory.php?sid=1234&chapter=2
-
 #### mtt.just-once.net
 Example URLs:
   * http://mtt.just-once.net/fanfiction/viewstory.php?sid=1234
@@ -207,10 +192,6 @@ Example URLs:
 #### novelonlinefull.com
 Example URLs:
   * https://novelonlinefull.com/novel/astoryname
-
-#### noveltrove.com
-Example URLs:
-  * https://noveltrove.com/story/12345/astoryname
 
 #### occlumency.sycophanthex.com
 Example URLs:
@@ -318,14 +299,11 @@ Example URLs:
 Example URLs:
   * https://voracity2.e-fic.com/viewstory.php?sid=1234
 
-#### worldofx.de
-Example URLs:
-  * http://worldofx.de/viewstory.php?sid=1234
-  * http://worldofx.de/viewstory.php?sid=1234&chapter=2
-
 #### www.adastrafanfic.com
 Example URLs:
-  * http://www.adastrafanfic.com/viewstory.php?sid=1234
+  * https://www.adastrafanfic.com/works/123456
+  * https://www.adastrafanfic.com/collections/Some_Archive/works/123456
+  * https://www.adastrafanfic.com/works/123456/chapters/78901
 
 #### www.adult-fanfiction.org
 Example URLs:
@@ -374,10 +352,6 @@ Example URLs:
 #### www.bdsmlibrary.com
 Example URLs:
   * https://www.bdsmlibrary.com/stories/story.php?storyid=1234
-
-#### www.destinysgateway.com
-Example URLs:
-  * http://www.destinysgateway.com/viewstory.php?sid=1234
 
 #### www.deviantart.com
 Example URLs:
@@ -470,14 +444,6 @@ Example URLs:
   * http://www.libraryofmoria.com/a/viewstory.php?sid=1234
   * http://www.libraryofmoria.com/a/viewstory.php?sid=1234&chapter=2
 
-#### www.lotrgfic.com
-Example URLs:
-  * https://www.lotrgfic.com/viewstory.php?sid=1234
-
-#### www.lushstories.com
-Example URLs:
-  * https://www.lushstories.com/stories/category/astoryname.aspx
-
 #### www.masseffect2.in
 Example URLs:
   * https://www.masseffect2.in/publ/19-1-0-1234
@@ -535,17 +501,9 @@ Example URLs:
 Example URLs:
   * https://www.royalroad.com/fiction/3056
 
-#### www.scarvesandcoffee.net
-Example URLs:
-  * http://www.scarvesandcoffee.net/viewstory.php?sid=1234
-
 #### www.scribblehub.com
 Example URLs:
   * https://www.scribblehub.com/series/1234/storyname/
-
-#### www.silmarillionwritersguild.org
-Example URLs:
-  * https://www.silmarillionwritersguild.org/archive/home/viewstory.php?sid=123
 
 #### www.siye.co.uk
 Example URLs:
@@ -741,6 +699,18 @@ Removed Apr 2023:
 - Remove site: www.andromeda-web.com broken ~3 years
 - Remove site: tasteofpoison.inkubation.net broken ~3 years
 - Remove site: merlinfic.dtwins.co.uk 'This site has been removed due to PHP compatibility issues.'
+
+Removed Oct 2023:
+- Remove site: www.lotrgfic.com - DNS removed +1year ago
+- Remove site: www.lushstories.com - Changed +2years ago incompatibly Closes #988
+- Remove site: www.silmarillionwritersguild.org - Changed +2years ago incompatibly
+- Remove site: www.scarvesandcoffee.net - Changed +2years ago incompatibly
+- Remove site: merengo.hu - Doesn't serve text in full print +1year
+- Remove site: www.destinysgateway.com - Domain parked +1year
+- Remove site: archive.skyehawke.com - Domain parked, broken ~3years
+- Remove site: worldofx.de - Changed ~2years ago incompatibly, not efiction
+- Remove site: hlfiction.net - Site broken ~3 years (sql errors)
+- Remove site: noveltrove.com - Site broken +1 years, owner unresponsive 3years Closes #998
 
 ## Sites not supported
 
