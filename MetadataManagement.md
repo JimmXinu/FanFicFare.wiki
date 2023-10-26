@@ -14,7 +14,7 @@ Some users spend considerable time normalizing metadata using [`replace_metadata
 - [Copy collections to series [Archive of Our Own]](https://github.com/JimmXinu/FanFicFare/wiki/MetadataManagement#copy-collections-to-series-archive-of-our-own)
 - [Add subtitle to a custom column](https://github.com/JimmXinu/FanFicFare/wiki/MetadataManagement#add-subtitle-to-custom-column)
 - [Fix Literotica titles ending in Ch or Pt](https://github.com/JimmXinu/FanFicFare/wiki/MetadataManagement#fixing-literotica-titles-ending-in-ch-or-pt)
-- [Add AO3 series descriptions](https://github.com/JimmXinu/FanFicFare/wiki/MetadataManagement##add-ao3-series-descriptions)
+- [Add AO3 series descriptions](https://github.com/JimmXinu/FanFicFare/wiki/MetadataManagement#add-ao3-series-descriptions)
 
 ## For Contributors
 
