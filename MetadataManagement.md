@@ -14,6 +14,7 @@ Some users spend considerable time normalizing metadata using [`replace_metadata
 - [Copy collections to series [Archive of Our Own]](https://github.com/JimmXinu/FanFicFare/wiki/MetadataManagement#copy-collections-to-series-archive-of-our-own)
 - [Add subtitle to a custom column](https://github.com/JimmXinu/FanFicFare/wiki/MetadataManagement#add-subtitle-to-custom-column)
 - [Fix Literotica titles ending in Ch or Pt](https://github.com/JimmXinu/FanFicFare/wiki/MetadataManagement#fixing-literotica-titles-ending-in-ch-or-pt)
+- [Add AO3 series descriptions](https://github.com/JimmXinu/FanFicFare/wiki/MetadataManagement##add-ao3-series-descriptions)
 
 ## For Contributors
 
@@ -272,3 +273,13 @@ It's apparently become a common thing for Literotica stories to mistakenly have 
     [literotica.com]
     add_to_replace_metadata:
      title=>^(.*?) (Ch|Pt)$=>\1
+
+### Add AO3 series descriptions
+Archive of Our Own (and other OTW websites) allows the author to include a series description. This is not collected by the adapter, but it's possible to manually insert it to the beginning of the description by using a replace_metadata with a seriesURL conditional. 
+
+If you have `keep_summary_html:true`, it's suggested to use HTML.
+
+    [archiveofourown.org]
+
+    add_to_replace_metadata:
+     description=>^(.*)$=><p style="font-style: italic">This is the series description. This example is italicized to make it distinct from the story description, just remove the style tag if you don't want that.</p> \1&&seriesUrl==https://archiveofourown.org/series/000000
