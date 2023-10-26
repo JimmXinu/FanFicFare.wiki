@@ -277,7 +277,7 @@ It's apparently become a common thing for Literotica stories to mistakenly have 
 ### Add AO3 series descriptions
 Archive of Our Own (and other OTW websites) allows the author to include a series description. This is not collected by the adapter, but it's possible to manually insert it to the beginning of the description by using a replace_metadata with a seriesURL conditional. 
 
-If you have `keep_summary_html:true`, it's suggested to use HTML.
+If you have `keep_summary_html:true` (which is default), it's suggested to use HTML.
 
     [archiveofourown.org]
 
