@@ -140,6 +140,13 @@ skip_author_cover:false
 ## chapter.  It generates another server request and doesn't seem to
 ## be needed lately, so now default it to off.
 check_next_chapter:false
+
+## ffnet sometimes doesn't update the metadata on the first chapter
+## immediately.  meta_from_last_chapter:true will instruct the adapter
+## to take the metadata from the last chapter instead of chapter 1.
+## It can generate another server request and usually isn't necessary,
+## so it defaults to off.
+meta_from_last_chapter:false
 ```
 ## WebToEpub 
 The WebToEpub ([Chrome](https://chrome.google.com/webstore/detail/webtoepub/akiljllkbielkidmammnifcnibaigelm?hl=en) | [FireFox](https://addons.mozilla.org/en-US/firefox/addon/webtoepub-for-baka-tsuki/)) browser add-on is an excellent tool and can be used to download epubs from several sites, albeit without FanFicFare's focus on parsing metadata and Calibre integration.
