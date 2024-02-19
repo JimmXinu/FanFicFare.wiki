@@ -26,3 +26,37 @@ find "$LIBRARY_FOLDER" -name \*.epub -mtime -${DAYS} -print0 | \
 find "$LIBRARY_FOLDER" -daystart -mtime -1 -name \*.epub -print \
     -exec ~/.bin/epubsetdate '{}' \;
 ```
+
+## Japanese metadata labels
+
+These choices were made by an amateur, better translations may exist.
+
+```
+title_label:作品タイトル
+storyUrl_label:作品URL
+description_label:あらすじ
+author_label:作者名
+authorUrl_label:作者URL
+formatname_label:ファイル形式
+formatext_label:拡張子
+category_label:カテゴリ
+genre_label:ジャンル
+language_label:言語
+series_label:シリーズ
+seriesUrl_label:シリーズURL
+seriesHTML_label:シリーズ
+status_label:状態
+datePublished_label:掲載日
+dateUpdated_label:最終更新日
+dateCreated_label:作成日
+rating_label:レイティング
+warnings_label:警告
+numChapters_label:部分数
+numWords_label:文字数
+site_label:掲載サイト
+publisher_label:掲載サイト
+siteabbrev_label:サイト略称
+storyId_label:作品ID
+authorId_label:作者ID
+extratags_label:追加のタグ
+```
