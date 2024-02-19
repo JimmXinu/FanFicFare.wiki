@@ -263,6 +263,13 @@ Example URLs:
   * https://storiesonline.net/s/1234
   * https://storiesonline.net/s/1234:4010
 
+#### syosetu.com
+Example URLs:
+  * https://ncode.syosetu.com/n1234ab/
+  * https://novel18.syosetu.com/n1234a
+  * https://ncode.syosetu.com/novelview/infotop/ncode/n1234ab
+  * https://novel18.syosetu.com/novelview/infotop/ncode/n1234a/
+
 #### t.evancurrie.ca
 Example URLs:
   * http://t.evancurrie.ca/viewstory.php?sid=1234
