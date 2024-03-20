@@ -101,9 +101,13 @@ The interactions between `defaults.ini` and `personal.ini` usually work out pret
 Which _does_ mean that `[epub]` from `defaults.ini` is higher precedence than `[test1.com]` from `personal.ini`.  As mentioned above, site and format sections will rarely use the same keywords.  But they can, which is why there are site:format sections.
 
 ### [www.domain] Sections
-Some sites use domain names beginning with www, some do not.  Most, but not all, will work with either.  So unfortunately, FanFicFare can't just declare that the canonical domains for all sites will (or won't have) www.  
+Some sites use domain names beginning with www, some do not.  Most, but not all, will work with either.  So unfortunately, FanFicFare can't just declare that the canonical domains for all sites will (or won't) have www.  
 
-After a few times when users' settings didn't work because they had/had not included www, FanFicFare was modified to accept [_site_] sections both with and without www for all sites.  With www is lower precedence than without--but it shouldn't ever matter, because you're not going to go adding more than one section for the same site right?
+After a few times when users' settings didn't work because they had/had not included www, FanFicFare was modified to accept [_site_] sections both with and without www for all sites; with www is lower precedence than without, ie a setting under [domain] will override the same setting under [www.domain].  
+
+This also means [domain] in `defaults.ini` will take precedence over [www.domain] in `personal.ini`.  You could use [domain] sections rather than [www.domain] in your `personal.ini` as a general rule and be fine in most cases, but you could see unexpected effects with `add_to_X` if `defaults.ini` uses [www.domain].
+
+In general, it will work best to match the [_section_] name used by that site in `defaults.ini`.
 
 1. [defaults]
 1. [www.test1.com]
