@@ -70,6 +70,8 @@ Most, if not all, of the new sites requested these days are new fiction or trans
 
 These days new sites are mostly added by other people who want to read them. Which is kinda how it should be with an open source project, IMO.
 
+This [issue comment](https://github.com/JimmXinu/FanFicFare/issues/670#issuecomment-797677383) gives a (very) brief guide on getting started adding a site.
+
 ## How do I get the latest _released_ version of FanFicFare?
 
 **Calibre Plugin:**
