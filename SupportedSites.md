@@ -79,6 +79,10 @@ Example URLs:
 Example URLs:
   * https://fanfictalk.com/archive/viewstory.php?sid=1234
 
+#### fanfictions.fr
+Example URLs:
+  * https://fanfictions.fr/fanfictions/category-name/1234_story-name/chapters.html
+
 #### fastnovels.net
 Example URLs:
   * https://fastnovels.net/a-story-name-id
