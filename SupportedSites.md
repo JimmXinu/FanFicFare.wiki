@@ -81,7 +81,7 @@ Example URLs:
 
 #### fanfictions.fr
 Example URLs:
-  * https://fanfictions.fr/fanfictions/category-name/1234_story-name/chapters.html
+  * https://fanfictions.fr/fanfictions/fandom/fanfiction-id/chapters.html
 
 #### fastnovels.net
 Example URLs:
@@ -114,10 +114,8 @@ Example URLs:
 
 #### finestories.com
 Example URLs:
-  * http://finestories.com/s/1234
-  * http://finestories.com/s/1234:4010
-  * https://finestories.com/s/1234
-  * https://finestories.com/s/1234:4010
+  * https://finestories.com/s/1234/story-title
+  * https://finestories.com/n/1234/story-title
 
 #### forum.questionablequesting.com
 Example URLs:
@@ -147,6 +145,10 @@ Example URLs:
 Example URLs:
   * https://inkbunny.net/s/1234567
 
+#### kakuyomu.jp
+Example URLs:
+  * https://kakuyomu.jp/works/12341234123412341234
+
 #### ksarchive.com
 Example URLs:
   * https://ksarchive.com/viewstory.php?sid=1234
@@ -159,7 +161,10 @@ Example URLs:
 #### literotica.com
 Example URLs:
   * http://www.literotica.com/s/story-title
+  * https://www.literotica.com/series/se/9999999
   * https://www.literotica.com/s/story-title
+  * https://www.literotica.com/i/image-or-comic-title
+  * https://www.literotica.com/p/poem-title
   * http://portuguese.literotica.com/s/story-title
   * http://german.literotica.com/s/story-title
 
@@ -220,10 +225,8 @@ Example URLs:
 
 #### scifistories.com
 Example URLs:
-  * http://scifistories.com/s/1234
-  * http://scifistories.com/s/1234:4010
-  * https://scifistories.com/s/1234
-  * https://scifistories.com/s/1234:4010
+  * https://scifistories.com/s/1234/story-title
+  * https://scifistories.com/n/1234/story-title
 
 #### sheppardweir.com
 Example URLs:
@@ -262,10 +265,8 @@ Example URLs:
 
 #### storiesonline.net
 Example URLs:
-  * http://storiesonline.net/s/1234
-  * http://storiesonline.net/s/1234:4010
-  * https://storiesonline.net/s/1234
-  * https://storiesonline.net/s/1234:4010
+  * https://storiesonline.net/s/1234/story-title
+  * https://storiesonline.net/n/1234/story-title
 
 #### syosetu.com
 Example URLs:
@@ -562,7 +563,7 @@ Example URLs:
 
 #### www.utopiastories.com
 Example URLs:
-  * http://www.utopiastories.com/code/show_story/recid/1234.html
+  * https://www.utopiastories.com/code/show_story.asp/recid/1234.html
 
 #### www.walkingtheplank.org
 Example URLs:
