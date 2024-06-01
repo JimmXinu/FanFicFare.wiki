@@ -298,6 +298,10 @@ Example URLs:
   * https://themasque.net/wiktt/efiction/viewstory.php?sid=1234
   * https://themasque.net/efiction/viewstory.php?sid=1234
 
+#### touchfluffytail.org
+Example URLs:
+  * https://touchfluffytail.org/story/title-of-the-book/
+
 #### trekfanfiction.net
 Example URLs:
   * https://trekfanfiction.net/author/a-story-name/
