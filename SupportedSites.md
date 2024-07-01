@@ -91,6 +91,8 @@ Example URLs:
 Example URLs:
   * https://ficbook.net/readfic/12345
   * https://ficbook.net/readfic/93626/246417#part_content
+  * https://ficbook.net/readfic/578de1cd-a8b4-7ff1-aa49-750426508b82
+  * https://ficbook.net/readfic/578de1cd-a8b4-7ff1-aa49-750426508b82/94793742#part_content
 
 #### fiction.live
 Example URLs:
@@ -524,6 +526,11 @@ Example URLs:
 #### www.siye.co.uk
 Example URLs:
   * https://www.siye.co.uk/siye/viewstory.php?sid=1234
+
+#### www.spiritfanfiction.com
+Example URLs:
+  * https://www.spiritfanfiction.com/historia/story-name-1234
+  * https://www.spiritfanfiction.com/historia/1234
 
 #### www.starskyhutcharchive.net
 Example URLs:
