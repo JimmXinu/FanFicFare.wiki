@@ -270,6 +270,12 @@ Example URLs:
   * https://storiesonline.net/s/1234/story-title
   * https://storiesonline.net/n/1234/story-title
 
+#### superlove.sayitditto.net
+Example URLs:
+  * https://superlove.sayitditto.net/works/123456
+  * https://superlove.sayitditto.net/collections/Some_Archive/works/123456
+  * https://superlove.sayitditto.net/works/123456/chapters/78901
+
 #### syosetu.com
 Example URLs:
   * https://ncode.syosetu.com/n1234ab/
@@ -370,6 +376,12 @@ Example URLs:
 #### www.bdsmlibrary.com
 Example URLs:
   * https://www.bdsmlibrary.com/stories/story.php?storyid=1234
+
+#### www.cfaarchive.org
+Example URLs:
+  * https://www.cfaarchive.org/works/123456
+  * https://www.cfaarchive.org/collections/Some_Archive/works/123456
+  * https://www.cfaarchive.org/works/123456/chapters/78901
 
 #### www.deviantart.com
 Example URLs:
