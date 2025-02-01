@@ -30,6 +30,10 @@ requires using [Proxy Feature](ProxyFeatures) for most users.
 
 ## Supported sites
 
+#### archive.fanfictalk.com
+Example URLs:
+  * https://archive.fanfictalk.com/viewstory.php?sid=1234
+
 #### archiveofourown.org
 Example URLs:
   * https://archiveofourown.org/works/123456
@@ -75,17 +79,9 @@ Example URLs:
   * https://fanfics.me/read.php?id=1234
   * https://fanfics.me/read.php?id=1234&chapter=2
 
-#### fanfictalk.com
-Example URLs:
-  * https://fanfictalk.com/archive/viewstory.php?sid=1234
-
 #### fanfictions.fr
 Example URLs:
   * https://fanfictions.fr/fanfictions/fandom/fanfiction-id/chapters.html
-
-#### fastnovels.net
-Example URLs:
-  * https://fastnovels.net/a-story-name-id
 
 #### ficbook.net
 Example URLs:
@@ -108,7 +104,7 @@ Example URLs:
 
 #### fictionmania.tv
 Example URLs:
-  * http://fictionmania.tv/stories/readtextstory.html?storyID=1234
+  * https://fictionmania.tv/stories/readtextstory.html?storyID=1234
 
 #### ficwad.com
 Example URLs:
@@ -207,11 +203,6 @@ Example URLs:
 #### occlumency.sycophanthex.com
 Example URLs:
   * http://occlumency.sycophanthex.com/viewstory.php?sid=1234
-
-#### ponyfictionarchive.net
-Example URLs:
-  * https://ponyfictionarchive.net/viewstory.php?sid=1234
-  * https://explicit.ponyfictionarchive.net/viewstory.php?sid=1234
 
 #### quotev.com
 Example URLs:
@@ -507,10 +498,6 @@ Example URLs:
 Example URLs:
   * https://www.novelall.com/novel/a-story-name.html
 
-#### www.novelupdates.cc
-Example URLs:
-  * https://www.novelupdates.cc/story-name
-
 #### www.phoenixsong.net
 Example URLs:
   * https://www.phoenixsong.net/fanfiction/story/1234/
@@ -543,11 +530,6 @@ Example URLs:
 Example URLs:
   * https://www.spiritfanfiction.com/historia/story-name-1234
   * https://www.spiritfanfiction.com/historia/1234
-
-#### www.starskyhutcharchive.net
-Example URLs:
-  * http://www.starskyhutcharchive.net/viewstory.php?sid=1234
-  * http://www.starskyhutcharchive.net/viewstory.php?sid=1234&chapter=2
 
 #### www.storiesofarda.com
 Example URLs:
@@ -746,6 +728,12 @@ Removed Oct 2023:
 - Remove site: worldofx.de - Changed ~2years ago incompatibly, not efiction
 - Remove site: hlfiction.net - Site broken ~3 years (sql errors)
 - Remove site: noveltrove.com - Site broken +1 years, owner unresponsive 3years Closes #998
+
+Removed Feb 2025:
+- Remove site: ponyfictionarchive.net - Moved to AO3
+- Remove site: starskyhutcharchive.net, moved to starskyandhutcharchive.net, not eFiction. Nobody's missed it.
+- Remove site: fastnovels.net - Blog only now, no stories.
+- Remove site: www.novelupdates.cc - Domain parked somewhere sketchy
 
 ## Sites not supported
 
