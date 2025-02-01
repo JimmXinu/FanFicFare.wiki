@@ -1,3 +1,4 @@
+
 # Proxy Features
 
 FanFicFare has the ability to use two different proxy programs to do
@@ -33,10 +34,13 @@ See the [FlareSolverr] project page for how to install and run the proxy.
 **Note**: FlareSolverr v2 and newer are better able to handle newer Cloudflare challenges, but remove the ability to download binary image files.  At the time of this writing (Nov 2021), you need to use Flaresolverr [v1.2.9](https://github.com/FlareSolverr/FlareSolverr/releases/tag/v1.2.9) to get images through FlareSolverr.
 
 FlareSolverr proxy has been seen to work with FanFicFare on several sites that block FFF directly, including: 
-- fanfiction.net 
-- fictionpress.com
+- fimfiction.net
+- quotev.com
+- scribblehub.com
 - novelfull.com
-- wuxiaworld.site
+- fanfiktion.de
+
+(fanfiction.net and fictionpress.com don't work even with FlareSolverr anymore and need the [Browser Cache Feature] instead.)
 
 It has also been seen to **not** work with login on XenForoForum sites, including: forums.spacebattles.com, forums.sufficientvelocity.com, forum.questionablequesting.com, etc.
 
@@ -54,3 +58,4 @@ use_flaresolverr_proxy:true
 
 [fanfictionnet_ff_proxy]: https://github.com/nsapa/fanfictionnet_ff_proxy
 [FlareSolverr]: https://github.com/FlareSolverr/FlareSolverr
+[Browser Cache Feature]: https://github.com/JimmXinu/FanFicFare/wiki/BrowserCacheFeature
