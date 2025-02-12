@@ -85,7 +85,7 @@ With calibre, it's possible to sideload books onto a Kobo device. However, unles
 
 ![KoboTouchSettings](https://user-images.githubusercontent.com/47759676/231577940-c00a4c20-2322-4b13-97a3-b2115dc2e66a.png)
 
-However, when this is enabled, the Table of Contents will remain out-of-date. The calibre plugin [Kobo Utilities](https://www.mobileread.com/forums/showthread.php?t=215339) has the option to update it, so run the option after sending the updated story to device:
+However, when this is enabled, the Table of Contents will remain out-of-date. The calibre plugin [Kobo Utilities](https://www.mobileread.com/forums/showthread.php?t=366110) has the option to update it, so run the option after sending the updated story to device:
 
 ![KoboUtilitiesUpdateToC](https://user-images.githubusercontent.com/47759676/231581469-18e4c748-f91c-4f31-8c59-ad93a7ebe407.png)
 
@@ -106,7 +106,7 @@ If you fail to notice in time and get the error (or are re-sending an anthology 
 
 ## Saving and restoring reading position
 
-There are several mishaps that can result in the reading position being lost, so it is recommended to use [Kobo Utilities](https://www.mobileread.com/forums/showthread.php?t=215339) to store the reading position in a custom column upon connect.
+There are several mishaps that can result in the reading position being lost, so it is recommended to use [Kobo Utilities](https://www.mobileread.com/forums/showthread.php?t=366110) to store the reading position in a custom column upon connect.
 
 ![KoboUtilitiesCustomize](https://user-images.githubusercontent.com/47759676/231582132-a684515d-a7a4-4810-a92e-629ae8f11af5.png)
 
