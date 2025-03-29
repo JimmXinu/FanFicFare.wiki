@@ -40,7 +40,7 @@ For most devices, change this in Preferences > Sending Books to Device:
 
 ![SendToDevicePath](https://github.com/JimmXinu/FanFicFare/assets/47759676/c4b17712-542a-4bab-ba56-9264e63bbbbf)
 
-For Kobo specifically, you want to change the KoboTouch(Extended) settings: 
+For Kobo specifically, you want to change the KoboTouch settings: 
 
 ![KoboTouchSavePath](https://user-images.githubusercontent.com/47759676/231841693-b2c1aa6f-4d23-4715-8ab4-12eedae6f143.png)
 
@@ -81,7 +81,7 @@ To update title and/or author, you need to delete the book from your Kindle and 
 
 ## Sending updated fics to Kobo
 
-With calibre, it's possible to sideload books onto a Kobo device. However, unless the 'Do not treat replacements as new books' option is enabled in  KoboTouch (or KoboTouchExtended) driver settings, re-sending the book to device will overwrite the existing one, losing the current reading position and any bookmarks or annotations. 
+With calibre, it's possible to sideload books onto a Kobo device. However, unless the 'Do not treat replacements as new books' option is enabled in  KoboTouch driver settings, re-sending the book to device will overwrite the existing one, losing the current reading position and any bookmarks or annotations. 
 
 ![KoboTouchSettings](https://user-images.githubusercontent.com/47759676/231577940-c00a4c20-2322-4b13-97a3-b2115dc2e66a.png)
 
@@ -116,7 +116,7 @@ To restore it:
 
 ## Showing fanfiction information as subtitle
 
-This one's just for fun! If FanFicFare is configured to set columns with fanfic information, you can then configure KoboTouch(Extended) to send it so it will display as a subtitle  in the Kobo's book list:
+This one's just for fun! If FanFicFare is configured to set columns with fanfic information, you can then configure KoboTouch to send it so it will display as a subtitle  in the Kobo's book list:
 
 ![KoboTouchSubtitle](https://user-images.githubusercontent.com/47759676/231846914-1dd5afc5-76c4-422e-8064-74c65a2bf261.png)
 
