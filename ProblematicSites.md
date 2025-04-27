@@ -138,12 +138,12 @@ Sometime later I [learned about archiveofourown.gay](https://groups.google.com/g
 ## request.  This does *not* change the story or chapter URLs saved by
 ## FFF, they will still be archiveofourown.org.
 
-use_archiveofourown_gay_org:true
+use_archiveofourown_gay:true
 
 ```
 archiveofourown.gay _does_ allow login, and therefore downloading of user-restricted stories.
 
-**NOTE:** If you try to set _both_ `use_archive_transformativeworks_org:true` and `use_archiveofourown_gay_org:true`, you will get archive.transformativeworks.org.  Set one or the other, not both.
+**NOTE:** If you try to set _both_ `use_archive_transformativeworks_org:true` and `use_archiveofourown_gay:true`, you will get archive.transformativeworks.org.  Set one or the other, not both.
 
 ### Browser Cache Feature
 FanFicFare's Browser Cache Feature will, with some limitation, work `always_login`with AO3. As mentioned above, if you also have `is_adult:true` set, or the work requires 'adult' permission, it will work better with `open_pages_in_browser:true` to get the cached pages' URLs exactly correct.
