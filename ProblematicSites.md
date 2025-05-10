@@ -143,7 +143,7 @@ use_archiveofourown_gay:true
 ```
 archiveofourown.gay _does_ allow login, and therefore downloading of user-restricted stories.
 
-Note that any images stored on the media.archiveofourown.org (mostly on works archived by [Open Doors](https://opendoors.transformativeworks.org/en/)) will also have the URLs changed to an invalid DNS and fail to load. Use browser cache for these.
+In versions prior to 2025-05-04, any stories with images stored on media.archiveofourown.org (mostly on works archived by [Open Doors](https://opendoors.transformativeworks.org/en/)) will also have the URLs changed to an invalid DNS and fail to load. This was fixed.
 
 **NOTE:** If you try to set _both_ `use_archive_transformativeworks_org:true` and `use_archiveofourown_gay:true`, you will get archive.transformativeworks.org.  Set one or the other, not both.
 
