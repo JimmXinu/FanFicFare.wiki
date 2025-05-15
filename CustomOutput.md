@@ -162,7 +162,8 @@ titlepage_start:<?xml version="1.0" encoding="UTF-8"?>
  <div>
 
 ## ${id}, ${label}, ${value}
-titlepage_entry:<b>${label}:</b> ${value}<br />
+titlepage_entry:
+ <b>${label}:</b> ${value}<br />
 
 ## ${id}, ${label}, ${value}
 ## Used with entries listed in wide_titlepage_entries, typically description, storyUrl, authorUrl
@@ -174,7 +175,8 @@ wide_titlepage_entries: description, storyUrl, author URL
 ## ${id}, ${value}
 ## For example, if you've set description_label:
 ## (that is, nothing)
-titlepage_no_title_entry:${value}<br />
+titlepage_no_title_entry:
+ ${value}<br />
 
 ## metadata
 titlepage_end:
@@ -210,7 +212,8 @@ tocpage_start:<?xml version="1.0" encoding="UTF-8"?>
  <h3>Table of Contents</h3>
 
 ## ${number}, ${index04}("%04d"%${number}), ${chapter}
-tocpage_entry:<a href="file${index04}.xhtml">${chapter}</a><br />
+tocpage_entry:
+ <a href="file${index04}.xhtml">${chapter}</a><br />
 
 ## metadata
 tocpage_end:
@@ -685,7 +688,7 @@ is define a `newline` parameter and include it in other parameters as
 # make sure to keep a single space on the line after this--it's
 # one, empty newline for inclusion below.
 newline:
-
+ 
 # You can't see it, but there's a space on the line above.
 ```
 
