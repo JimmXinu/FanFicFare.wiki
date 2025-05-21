@@ -154,6 +154,7 @@ The biggest limitation is that AO3 allows authors to restrict their works' visib
 
 **NOTE:** While using Browser Cache Feature with AO3, you should comment out `always_login` **and** `username` under `[archiveofourown.org]` in `personal.ini`.  If `username` is set, FanFicFare will attempt to login for Get Story URLs from Web Page.  This was a compromise between needing `always_login` and adding another setting specifically for Get URLs because user-restricted stories don't even appear in series when you're not logged in.
 
+**NOTE:** Use _either_ Browser Cache _or_ a Mirror Site as described above.  It is not recommended to try and use both at the same time.
 
 [fanfictionnet_ff_proxy]: https://github.com/nsapa/fanfictionnet_ff_proxy
 
