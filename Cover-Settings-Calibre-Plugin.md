@@ -89,7 +89,6 @@ Now two more different options for when the story doesn't have a cover image:
 </details>
 
 ## Settings to Render Title Page when No Cover Image
-(This is a simplified version of the setup JimmXinu uses.)
 <details>
   <summary>Expand</summary>
 
@@ -528,7 +527,6 @@ By default, the cover of the first story in the Anthology will be the Anthology 
 
 Another option is:
 ### I want to Generate Covers for Anthologies Only.
-(This is the setup JimmXinu uses.)
 <details>
   <summary>Expand</summary>
 
