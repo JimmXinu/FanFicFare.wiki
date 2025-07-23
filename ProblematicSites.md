@@ -107,9 +107,7 @@ This feature isn't currently documented in `defaults.ini` because I'm _really_ h
 **NOTE:** If you turn on `check_next_chapter:true` _and_ `try_shortened_title_urls:true`, you will get a lot of attempts if there isn't a next chapter to find.  If you have `open_pages_in_browser:true`, you'll see a bunch of attempts pop up in new browser tabs.
 
 ## Archive of Our Own
-In early 2025, AO3 started having issues, first with more Cloudflare blocking, and then with high rates of server errors.  Given that the reported(#1158) server errors occur far more commonly with FanFicFare than to users in web browsers, it's probable that these are also, at least partially, an automated downloader blocking mechanism.
-
-AO3 [publicly reported](https://www.transformativeworks.org/intermittent-site-slowness-and-errors/) they were having server issues in early 2025 with plans to get new servers.  So hopefully, things will improve in future.
+After a [DDoS attack in 2023](https://www.cshub.com/attacks/news/fanfiction-site-targeted-by-ddos-attack), Archive of Our Own implemented Cloudflare. While it's not usually as aggressive as ffnet's, there have been occasions, [such as in the first half of 2025](https://www.transformativeworks.org/intermittent-site-slowness-and-errors/), when it caused problems. 
 
 ### Mirror Sites
 AO3 has a number of [official alternate domains](https://archiveofourown.org/faq/accessing-fanworks?language_id=en#archiveurl).  Most just redirect to archiveofourown.org, which doesn't help us.
