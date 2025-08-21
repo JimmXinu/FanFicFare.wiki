@@ -30,7 +30,7 @@ There are other wiki pages for the details of using [`replace_metadata`](https:/
 
 Using `add_to_replace_metadata` instead of `replace_metadata` lets you do exactly that--*add* to the `replace_metadata` instead of overriding it.  That way you can use `add_to_replace_metadata` in both site sections and `[defaults]` and have both included.  Otherwise `replace_metadata` from `[fanfiction.net]` (for example) will override `replace_metadata` from `[defaults]`  (Using `add_to_` with `include/exclude_metadata_pre/post` is more complex.)
 
-If you have questions, the best place to ask is the [FanFicFare Calibre Plugin Forum](http://www.mobileread.com/forums/showthread.php?t=259221).
+If you have questions, the best place to ask is the [FanFicFare Calibre Plugin Forum](http://www.mobileread.com/forums/showthread.php?t=259221) or the [Metadata Management for Fanfiction](https://www.mobileread.com/forums/showthread.php?p=4301496#post4301496).
 
 ## Contributed Settings
 
