@@ -183,6 +183,7 @@ I like to include specific gift/exchange collections in my Series column rather 
 
     ## Copies collections to series
     include_in_series:series,collections
+
     ## STRONGLY RECOMMEND commenting this out when not downloading/updating fics in updated collections
     ## It'll include urls from collections that haven't been included, and mess up series URLs
     #add_to_include_in_seriesUrl:,collectionsUrl
