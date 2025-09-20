@@ -183,6 +183,9 @@ I like to include specific gift/exchange collections in my Series column rather 
 
     ## Copies collections to series
     include_in_series:series,collections
+    ## STRONGLY RECOMMEND commenting this out when not downloading/updating fics in updated collections
+    ## It'll include urls from collections that haven't been included, and mess up series URLs
+    #add_to_include_in_seriesUrl:,collectionsUrl
 
     add_to_include_metadata_pre:
     ## Include specific collections as series. Here, I've included both an exact version (==) and regex (=~). 
@@ -194,9 +197,6 @@ I like to include specific gift/exchange collections in my Series column rather 
      collections=>ficexchange=>Fic Exchange
 
     [https://archiveofourown.org/works/xxxx]
-    ## I put it here instead of [archiveofourown.org] to prevent URLs from excluded collections from concatenating onto the series links.
-    add_to_include_in_seriesUrl:,collectionsUrl
-
     add_to_exclude_metadata_pre:
     ## If a fic also has a series, it'll concatenate the entries. To avoid this, use exclude_metadata_pre.
      series==Unwanted Series
