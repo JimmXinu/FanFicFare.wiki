@@ -198,7 +198,7 @@ I like to include specific gift/exchange collections in my Series column rather 
 
     [https://archiveofourown.org/works/xxxx]
     add_to_exclude_metadata_pre:
-    ## If a fic also has a series, it'll concatenate the entries. To avoid this, use exclude_metadata_pre.
+    ## If a fic also has a series, it'll concatenate the entries. To avoid this, use exclude_metadata_pre either under a storyUrl section or with a storyURL conditional.
      series==Unwanted Series
      seriesUrl==https://archiveofourown.org/series/xxxx
     ## Alternately, if you prefer to keep the series, remove add_to_include_in_seriesURL and put this:
