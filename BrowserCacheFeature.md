@@ -162,4 +162,6 @@ If there is a `no-cache` or `max-age=0` entry in the cache-control of the HTTP h
 
 Here are websites known to not work with the browser cache:
 * ScribbleHub
-* ficbook.net
+* ~~ficbook.net~~
+
+ficbook.net *does* work with BrowserCacheFeature in 2025.
