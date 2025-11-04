@@ -154,6 +154,8 @@ The biggest limitation is that AO3 allows authors to restrict their works' visib
 
 **NOTE:** Use _either_ Browser Cache _or_ a Mirror Site as described above.  It is not recommended to try and use both at the same time.
 
+If you're still getting Cloudflare-related errors, it may be worth unplugging your modem for a few minutes before reconnecting it; depending on ISP, it may assign you a new IP address, which can help if yours is flagged for some reason.
+
 [fanfictionnet_ff_proxy]: https://github.com/nsapa/fanfictionnet_ff_proxy
 
 [FlareSolverr]: https://github.com/FlareSolverr/FlareSolverr
