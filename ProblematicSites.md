@@ -156,7 +156,7 @@ The biggest limitation is that AO3 allows authors to restrict their works' visib
 
 ### New IP Address
 
-If you're still getting Cloudflare-related errors, it may be worth unplugging your modem for a few minutes before reconnecting it; depending on ISP, it may assign you a new IP address, which can help if yours is flagged for some reason.
+If you're still getting Cloudflare-related errors, it may be worth unplugging your modem for a few minutes before reconnecting it; it may assign you a new IP address, which can help if yours is flagged for some reason. This won't work if you have either a static IP (unlikely unless you request one) or your ISP is behind a [carrier-grade NAT](https://www.theregister.com/2025/11/03/cloudflare_cgnat_bias_research/).
 
 [fanfictionnet_ff_proxy]: https://github.com/nsapa/fanfictionnet_ff_proxy
 
