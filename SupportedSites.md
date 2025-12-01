@@ -30,6 +30,11 @@ requires using [Proxy Feature](ProxyFeatures) for most users.
 
 ## Supported sites
 
+#### althistory.com
+Example URLs:
+  * https://althistory.com/threads/some-story-name.123456/
+  * https://althistory.com/posts/123456/
+
 #### archive.fanfictalk.com
 Example URLs:
   * https://archive.fanfictalk.com/viewstory.php?sid=1234
@@ -42,7 +47,7 @@ Example URLs:
 
 #### ashwinder.sycophanthex.com
 Example URLs:
-  * http://ashwinder.sycophanthex.com/viewstory.php?sid=1234
+  * https://ashwinder.sycophanthex.com/viewstory.php?sid=1234
 
 #### bloodshedverse.com
 Example URLs:
@@ -79,10 +84,6 @@ Example URLs:
   * https://fanfics.me/read.php?id=1234
   * https://fanfics.me/read.php?id=1234&chapter=2
 
-#### fanfictions.fr
-Example URLs:
-  * https://fanfictions.fr/fanfictions/fandom/fanfiction-id/chapters.html
-
 #### ficbook.net
 Example URLs:
   * https://ficbook.net/readfic/12345
@@ -109,11 +110,6 @@ Example URLs:
 #### ficwad.com
 Example URLs:
   * https://ficwad.com/story/1234
-
-#### finestories.com
-Example URLs:
-  * https://finestories.com/s/1234/story-title
-  * https://finestories.com/n/1234/story-title
 
 #### forum.questionablequesting.com
 Example URLs:
@@ -158,13 +154,13 @@ Example URLs:
 
 #### literotica.com
 Example URLs:
-  * http://www.literotica.com/s/story-title
+  * https://www.literotica.com/s/story-title
   * https://www.literotica.com/series/se/9999999
   * https://www.literotica.com/s/story-title
   * https://www.literotica.com/i/image-or-comic-title
   * https://www.literotica.com/p/poem-title
-  * http://portuguese.literotica.com/s/story-title
-  * http://german.literotica.com/s/story-title
+  * https://portuguese.literotica.com/s/story-title
+  * https://german.literotica.com/s/story-title
 
 #### lumos.sycophanthex.com
 Example URLs:
@@ -230,11 +226,6 @@ Example URLs:
   * http://sinful-dreams.com/unicorn/fic/viewstory.php?sid=1234
   * http://sinful-dreams.com/unicorn/fic/viewstory.php?sid=1234&chapter=2
 
-#### sinful-dreams.com/whispered/muse
-Example URLs:
-  * http://sinful-dreams.com/whispered/muse/viewstory.php?sid=1234
-  * http://sinful-dreams.com/whispered/muse/viewstory.php?sid=1234&chapter=2
-
 #### sinful-dreams.com/wicked/temptation
 Example URLs:
   * http://sinful-dreams.com/wicked/temptation/viewstory.php?sid=1234
@@ -261,6 +252,11 @@ Example URLs:
   * https://storiesonline.net/s/1234/story-title
   * https://storiesonline.net/n/1234/story-title
 
+#### storyroom.com
+Example URLs:
+  * https://storyroom.com/s/1234/story-title
+  * https://storyroom.com/n/1234/story-title
+
 #### superlove.sayitditto.net
 Example URLs:
   * https://superlove.sayitditto.net/works/123456
@@ -281,6 +277,18 @@ Example URLs:
 #### test1.com
 Example URLs:
   * http://test1.com?sid=1234
+
+#### test2.com
+Example URLs:
+  * http://test2.com?sid=1234
+
+#### test3.com
+Example URLs:
+  * http://test3.com?sid=1234
+
+#### test4.com
+Example URLs:
+  * http://test4.com?sid=1234
 
 #### tgstorytime.com
 Example URLs:
@@ -421,6 +429,10 @@ Example URLs:
   * https://www.fanfiction.net/s/1234/12/
   * http://www.fanfiction.net/s/1234/1/Story_Title
   * http://m.fanfiction.net/s/1234/1/
+
+#### www.fanfictions.fr
+Example URLs:
+  * https://www.fanfictions.fr/fanfictions/fandom/fanfiction-id/chapters.html
 
 #### www.fanfiktion.de
 Example URLs:
@@ -588,10 +600,6 @@ Example URLs:
 Example URLs:
   * https://www.wolverineandrogue.com/wrfa/viewstory.php?sid=1234
 
-#### www.wuxiaworld.xyz
-Example URLs:
-  * https://www.wuxiaworld.xyz/story-name
-
 ## Sites removed
 ...due to their disappearance or closing
 
@@ -734,6 +742,10 @@ Removed Feb 2025:
 - Remove site: starskyhutcharchive.net, moved to starskyandhutcharchive.net, not eFiction. Nobody's missed it.
 - Remove site: fastnovels.net - Blog only now, no stories.
 - Remove site: www.novelupdates.cc - Domain parked somewhere sketchy
+
+Removed Nov 2025:
+- Remove Site: sinful-dreams.com/whispered/muse - broken for 6+ years even though other two sites on same DN work
+- Remove site: www.wuxiaworld.xyz - DN parked somewhere questionable for +2 years
 
 ## Sites not supported
 
