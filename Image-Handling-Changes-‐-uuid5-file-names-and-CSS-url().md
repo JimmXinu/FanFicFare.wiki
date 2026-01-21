@@ -124,6 +124,36 @@ More commonly seen than `<style>` tags, are `style` _attributes_ on other tags t
   > Example:
   > `<span style="background:url(https://i.ytimg.com/vi/JDLFbGU2vhg/hqdefault.jpg) 50% 50% / cover"></span>`
 
+# Image Download Failures
+When an image download fails, in past, FanFicFare would keep the `<img>` tag, but set both the `src` and `longdesc` attributes to `failedtoload`.  Eg: `<img longdesc='failedtoload' src='failedtoload' />`
+
+This had two effects:
+1. The image in the epub is definitely broken.  Your reader won't spend time and effort trying to download it.
+1. FFF knows not to try that image again on update.
+
+The downside was that the original URL was lost and could only be recovered by forceably re-downloading the chapter or story.
+
+#### Retaining Original URLs
+Now, FFF will prepend `failedtoload ` (note there's a space) to the image URL.
+> For example:
+> ```
+> <img src="http://i.imgur.com/nosuch.png">
+> ```
+> Becomes:
+> ```
+> <img src="failedtoload http://i.imgur.com/bo8eD.png">
+> ```
+> And in CSS:
+> ```
+> .loremipsum { background-image: url("https://nosuch.site/ancient.gif") }
+> ```
+> Becomes:
+> ```
+> .loremipsum { background-image: url("failedtoload https://nosuch.site/ancient.gif") }
+> ```
+1. The image is still definitely broken in epub, and FFF still knows it.  `longdesc` is not set for `<img>` failures.
+1. However, now the user could manually delete the leading `failedtoload ` (including the space) from image URL(s) and FFF would try those images again during the next update.
+
 # XF2 New Setting `link_embedded_media`
 This is only somewhat related to the image handling changes above.  While testing CSS `url()` inclusion I found I had a bunch of stories from XF2 sites (SB/SV/QQ/etc) with inline `style="background-image:url(...)"` tags for embedded YouTube videos that came out empty.  Because they were consistent across several high traffic sites, I deemed it worth special code.
 
