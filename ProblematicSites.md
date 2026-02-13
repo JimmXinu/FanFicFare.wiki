@@ -114,7 +114,18 @@ AO3 has a number of [official alternate domains](https://archiveofourown.org/faq
 
 Two, however, appear to be full mirrors (copies) of archiveofourown.org: archive.transformativeworks.org and archiveofourown.gay.  _And_ don't seem to throw the same server errors as we get on the main site.
 
-That gives us a couple options that **don't** require using Browser Cache.
+There are settings to direct FFF to transparently use these mirrors instead.  That gives us a couple options that **don't** require using Browser Cache.
+
+```
+## When set true, this setting causes the AO3 code in FFF to replace
+## archiveofourown.org with archiveofourown.gay before every network
+## request.  This does *not* change the story or chapter URLs saved by
+## FFF, they will still be archiveofourown.org.
+
+use_archiveofourown_gay:true
+
+```
+archiveofourown.gay allows login, and therefore downloading of user-restricted stories.
 
 I learned about archive.transformativeworks.org first and implemented a workaround feature:
 ```
@@ -127,19 +138,6 @@ use_archive_transformativeworks_org:true
 
 ```
 This, however, still has a problem.  The server for archive.transformativeworks.org appears to be misconfigured because you cannot login on archive.transformativeworks.org, even in your web browser.  So user-restricted stories cannot be downloaded.
-
-Sometime later I [learned about archiveofourown.gay](https://groups.google.com/g/fanfic-downloader/c/Scvh55uKdbo/m/hR79rzyBCwAJ), which is also a mirror, not a redirect.
-
-```
-## When set true, this setting causes the AO3 code in FFF to replace
-## archiveofourown.org with archiveofourown.gay before every network
-## request.  This does *not* change the story or chapter URLs saved by
-## FFF, they will still be archiveofourown.org.
-
-use_archiveofourown_gay:true
-
-```
-archiveofourown.gay _does_ allow login, and therefore downloading of user-restricted stories.
 
 In versions prior to 2025-05-04, any stories with images stored on media.archiveofourown.org (mostly on works archived by [Open Doors](https://opendoors.transformativeworks.org/en/)) will also have the URLs changed to an invalid DNS and fail to load. This was fixed.
 
