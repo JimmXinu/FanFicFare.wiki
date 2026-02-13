@@ -8,6 +8,7 @@
 - [How do I get the latest _released_ version of FanFicFare?](#how-do-i-get-the-latest-_released_-version-of-fanficfare)
 - [How do I get the latest _test_ version of FanFicFare?](#how-do-i-get-the-latest-_test_-version-of-fanficfare)
 - [Why am I having errors downloading from fanfiction.net? / Why am I getting 'Cloudflare' errors downloading from fanfiction.net?](#why-am-i-having-errors-downloading-from-fanfictionnet--why-am-i-getting-cloudflare-errors-downloading-from-fanfictionnet)
+- [Why am I having 525 or 403 errors downloading from archiveofourown.org(AO3)?](#why-am-i-having-525-or-403-errors-downloading-from-archiveofourownorgao3)
 - [I've followed all the instructions in Browser Cache Feature and it isn't working / I'm getting errors--help?](#ive-followed-all-the-instructions-in-browser-cache-feature-and-it-isnt-working--im-getting-errors--help)
 - [I'm having SSL/TLS certificate errors--help?](#im-having-ssltls-certificate-errors--help)
 - [Why rename the project?  What was wrong with FanFictionDownLoader(FFDL)?](#why-rename-the-project--what-was-wrong-with-fanfictiondownloaderffdl)
@@ -147,6 +148,31 @@ page](ProxyFeatures) for further details.
 I still strongly recommend using email notifications for updates
 rather than using FanFicFare update to check for new chapters on lots
 of books.
+
+## Why am I having 525 or 403 errors downloading from archiveofourown.org(AO3)?
+
+After a [DDoS attack in
+2023](https://www.cshub.com/attacks/news/fanfiction-site-targeted-by-ddos-attack),
+Archive of Our Own implemented Cloudflare. While it's not usually as
+aggressive as ffnet's, there have been occasions, [such as in the
+first half of
+2025](https://www.transformativeworks.org/intermittent-site-slowness-and-errors/),
+when it caused problems.
+
+403 errors are (generally) directly attributable to Cloudflare
+blocking.  525 errors are technically server errors, but the effect
+for us is basically the same.
+
+There are several work arounds available.  See the
+[ProblematicSites](https://github.com/JimmXinu/FanFicFare/wiki/ProblematicSites#archive-of-our-own)
+wiki page for more details.
+
+I've had best luck with:
+```
+[archiveofourown.org]
+use_archiveofourown_gay:true
+```
+And worst cases, AO3 has it's own ebook downloads.
 
 ## I've followed all the instructions in [Browser Cache Feature](BrowserCacheFeature) and it isn't working / I'm getting errors--help?
 
