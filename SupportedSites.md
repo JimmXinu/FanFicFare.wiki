@@ -231,6 +231,10 @@ Example URLs:
   * http://sinful-dreams.com/wicked/temptation/viewstory.php?sid=1234
   * http://sinful-dreams.com/wicked/temptation/viewstory.php?sid=1234&chapter=2
 
+#### sofurry.com
+Example URLs:
+  * https://sofurry.com/s/z1V1z3Zn
+
 #### spikeluver.com
 Example URLs:
   * https://spikeluver.com/SpuffyRealm/viewstory.php?sid=1234
@@ -397,7 +401,7 @@ Example URLs:
 
 #### www.fanficauthors.net
 Example URLs:
-  * https://aaran-st-vines.nsns.fanficauthors.net/A_Story_Name/
+  * https://aaran-st-vines-nsns.fanficauthors.net/A_Story_Name/
   * https://abraxan.fanficauthors.net/A_Story_Name/
   * https://bobmin.fanficauthors.net/A_Story_Name/
   * https://canoncansodoff.fanficauthors.net/A_Story_Name/
@@ -412,10 +416,10 @@ Example URLs:
   * https://jbern.fanficauthors.net/A_Story_Name/
   * https://jeconais.fanficauthors.net/A_Story_Name/
   * https://kinsfire.fanficauthors.net/A_Story_Name/
-  * https://kokopelli.nsns.fanficauthors.net/A_Story_Name/
-  * https://ladya.nsns.fanficauthors.net/A_Story_Name/
+  * https://kokopelli-nsns.fanficauthors.net/A_Story_Name/
+  * https://ladya-nsns.fanficauthors.net/A_Story_Name/
   * https://lorddwar.fanficauthors.net/A_Story_Name/
-  * https://mrintel.nsns.fanficauthors.net/A_Story_Name/
+  * https://mrintel-nsns.fanficauthors.net/A_Story_Name/
   * https://musings-of-apathy.fanficauthors.net/A_Story_Name/
   * https://ruskbyte.fanficauthors.net/A_Story_Name/
   * https://seelvor.fanficauthors.net/A_Story_Name/
@@ -514,6 +518,10 @@ Example URLs:
 Example URLs:
   * https://www.phoenixsong.net/fanfiction/story/1234/
 
+#### www.pmdfanfiction.com
+Example URLs:
+  * https://www.pmdfanfiction.com/story/story-title-here
+
 #### www.potionsandsnitches.org
 Example URLs:
   * http://www.potionsandsnitches.org/fanfiction/viewstory.php?sid=1234
@@ -551,11 +559,6 @@ Example URLs:
 Example URLs:
   * https://www.sunnydaleafterdark.com/viewstory.php?sid=1234
   * https://www.sunnydaleafterdark.com/viewstory.php?sid=1234&chapter=2
-
-#### www.swi.org.ru
-Example URLs:
-  * http://www.swi.org.ru/mlp-fim/story/11341/
-  * http://www.swi.org.ru/mlp-fim/story/11341/chapter1.html
 
 #### www.the-sietch.com
 Example URLs:
