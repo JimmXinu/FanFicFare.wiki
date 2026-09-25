@@ -1,16 +1,19 @@
 # base_xenforoforum adapter sites
 
-Three sites are supported using base_xenforoforum adapters:
+Technically, as of this writing, all supported XenForo forum sites are base_xenforo2forum adapters.  The name `base_xenforoforum` is still used in `defaults.ini` for backward compatibility.
 
-[SpaceBattles Creative Writing](https://forums.spacebattles.com/forums/creative-writing.18/)(SB)
+Several sites are supported using base_xenforoforum adapters:
 
-[SufficientVelocity User Fiction](https://forums.sufficientvelocity.com/forums/user-fiction.2/)(SV)
+* [SpaceBattles Creative Writing](https://forums.spacebattles.com/forums/creative-writing.18/)(SB)
+* [SufficientVelocity User Fiction](https://forums.sufficientvelocity.com/forums/user-fiction.2/)(SV)
+* [Questionable Questing](https://forum.questionablequesting.com/forums/creative-writing.19/)(QQ)
+* [alternatehistory](https://www.alternatehistory.com/forum/forums/writers-forum.8/), which is distinct from:
+* [AltHistory](https://althistory.com/forums/stories-and-timelines.9/)
+* [The Sietch](https://www.the-sietch.com/index.php?forums/creative-writing.9/)
 
-[Questionable Questing](https://forum.questionablequesting.com/forums/creative-writing.19/)(QQ)
+Forums are not really designed to host stories, but people use them that way anyway.  When I started reading stories from the Worm fandom ([an original web serial by Wildbow](https://parahumans.wordpress.com/)), the largest collection of stories I found for it was on a couple of near identical forum sites: SB & SV.  QQ and then other sites were added later due to similarity making it easy.
 
-Forums are not really designed to host stories, but people use them that way anyway.  When I started reading stories from the Worm fandom ([an original web serial by Wildbow](https://parahumans.wordpress.com/)), the largest collection of stories I found for it was on a couple of near identical forum sites: SB & SV.  
-
-(QQ was later added by request because it is also nearly identical.  QQ is the only one that supports user/password login to access its NSFW sections.)
+As of this update (2026 Sep), SB and SV at least have embraced stories and added story specific features, such as a 'Stories written' list on each user's profile, and additional tagging and 
 
 The biggest problem with downloading stories posted to a forum is picking out the 'chapter' posts from all the other posts, since most stories on these sites combine chapters and reader comments.  Plus, there's more than one way such stories are organized.
 
@@ -21,7 +24,13 @@ I've identified and supported three different story forms:
      - https://forums.spacebattles.com/threads/323254/
      - https://forums.sufficientvelocity.com/threads/advice-and-trust-nge.8768/ (normalizes to https://forums.sufficientvelocity.com/threads/8768/)
 
- - **First Post Index**  Second, a story thread can have an 'Index' in the first post containing links to chapter posts.  If a thread URL is given (and there are fewer than `minimum_threadmarks` Threadmarks), it's assumed that the first post of the thread is the Index.  As an added complication, sometimes the Index post also contains the first chapter.  The first post/index is included as the first chapter titled 'First Post', unless it's also linked to explicitly in the post itself.  Examples: 
+## Semi-Supported story forms
+As of this update (2026 Sep), SB & SV at least are blocking FFF from directly accessing individual post URLs, but still allowing FFF to use Reader pages.  This means only Threadmarked stories work in general.  I have _sometimes_ seen success using [Flaresolverr](https://github.com/JimmXinu/FanFicFare/wiki/ProxyFeatures#flaresolverr) accessing posts.  So information about non-Threadmarked stories is much less relevant now.
+
+<details> 
+  <summary>Open for details about Stories with Chapter List in Post</summary>
+
+ - **First Post Index**  Second, a story thread can have an 'Index' in the first post containing links to chapter posts.  If a thread URL is given (and there are fewer than `minimum_threadmarks` Threadmarks), it's assumed that the first post of the thread is the Index.  As an added complication, sometimes the Index post also contains the first chapter.  The first post/index is included as the first chapter titled 'First Post', unless it's also linked to explicitly in the post itself.  Examples:
    - https://forums.spacebattles.com/threads/297826/
    - https://forums.spacebattles.com/threads/bug-on-a-wire-worm.272435/
 
@@ -37,7 +46,15 @@ I've identified and supported three different story forms:
 
 In all Index post cases, **an Index post can contain links to chapter posts in other threads**.  Only links to posts on the same site will be included.  Example: https://forums.spacebattles.com/threads/309577/
 
-As of this writing (Oct 2016), SB has reinstated thread length limits, forcing arbitrary thread splits.  I don't believe threadmarks can be used to point to posts in previous threads.  So stories may be forced to abruptly split.  Example: https://forums.spacebattles.com/threads/426988/
+ - **Dates** are a bit uncertain.
+  - `datePublished` is set to oldest Threadmark date, or posted date of the Index post.
+  - `dateUpdated` is set to newest Threadmark date, or updated date of the Index post.
+
+ - **Unknown Metadata** `status` (Completed/In-Progress) and `numWords` are not set from site data.  In the Calibre Plugin version, there are two options for counting words after downloading: FanFicFare Config->Basic->Calculate Word Count (preferred) and FanFicFare Config->Count Pages->Word Count (legacy).  The common metadata `genre` and `category` are also empty.  Instead, `forumtags` and `tagsfromtitle` are included in subject/tags.
+
+ - **In-line Post Index URL** I don't have the example off hand, but I've seen at least one story that included the most up-to-date index in the same post as a later chapter without linking to it.  FanFicFare has no way to detect that, which will place that chapter out of order in First Post.
+
+</details>
 
 ## Unsupported story forms
 In addition to the supported story forms, there are some common, but unsupported story forms:
@@ -50,15 +67,7 @@ In addition to the supported story forms, there are some common, but unsupported
 ## Other details:
  - **Normalized URLs** FanFicFare 'normalizes' both the story URLs and chapter URLs for base_xenforoforum adapter sites.  This is because the URLs as shown in your browser, which are meant to be more human-readable, can change if the thread title is changed or if a post is moved from one thread to another.
 
- - **Update Notices** I have yet to find an effective 'update notice' email mechanism for these sites.  'Watching' a thread works for story threads that have fallen dormant, but it's common for discussion (and derailments) to continue for weeks after the last chapter update.  Email notice on OP update may work for you, depending on the activity of the thread.
-
- - **Dates** are a bit uncertain.
-  - `datePublished` is set to oldest Threadmark date, or posted date of the Index post.
-  - `dateUpdated` is set to newest Threadmark date, or updated date of the Index post.
-
- - **Unknown Metadata** `status` (Completed/In-Progress) and `numWords` are not set from site data.  In the Calibre Plugin version, there are two options for counting words after downloading: FanFicFare Config->Basic->Calculate Word Count (preferred) and FanFicFare Config->Count Pages->Word Count (legacy).  The common metadata `genre` and `category` are also empty.  Instead, `forumtags` and `tagsfromtitle` are included in subject/tags.
-
- - **In-line Post Index URL** I don't have the example off hand, but I've seen at least one story that included the most up-to-date index in the same post as a later chapter without linking to it.  FanFicFare has no way to detect that, which will place that chapter out of order in First Post.
+ - **Update Notices** I 'Watch' threads with 'Email notifications' for 'Threadmarks' on SB and SV, at least.  This works very effectively for me.  Other sites, your 'Watch' options will generate extra notifications.
 
 ## Useful INI Setting for `[base_xenforoforum]`
 There are a number of `[base_xenforoforum]` specific INI settings and changes to common default settings.
@@ -78,7 +87,7 @@ There are a number of `[base_xenforoforum]` specific INI settings and changes to
 
  - The title 'First Post' can be changed with INI parameter `first_post_title`.
 
- - The number of Threadmarks required to use threadmarks for chapters can be adjusted with INI parameter `minimum_threadmarks`.  
+ - The number of Threadmarks required to use threadmarks for chapters can be adjusted with INI parameter `minimum_threadmarks`.  Set to 1 after 2025 Jun.
 
  - Because base_xenforoforum adapters can pull chapter URLs from human written posts, the odds of errors in the chapter URLs are vastly higher than for most sites.  Usually, a bad chapter URL will abort the entire download.  You can set `continue_on_chapter_error:true` to continue after failing to download a chapter and instead record an error message in the ebook for that chapter.
 
@@ -88,12 +97,12 @@ There are a number of `[base_xenforoforum]` specific INI settings and changes to
 
 ## Settings per Individual Story
 
-Given the diversity of forum stories, you may want to use different settings for different stories.  This is possible using [Individual Story URL Sections](https://github.com/JimmXinu/FanFicFare/wiki/INI-File-Sections#individual-story-url-sections).  Note that you should use Normalized URLs and match the thread or post URL exactly.
+Given the diversity of forum stories, you may want to use different settings for different stories.  This is possible using [Individual Story URL Sections](https://github.com/JimmXinu/FanFicFare/wiki/INI-File-Sections#individual-story-url-sections).  (FFF normalizes the story URLs, so it's safe to use full story URLs, even if the thread title later changes.)
 
 Here are some examples:
 ```
 ## Change story title, add categories.
-[https://forums.spacebattles.com/threads/426988/]
+[https://forums.spacebattles.com/threads/belated-battleships-2-the-battleshippening-kancolle.426988/]
 replace_metadata:
  title=>.*=>The Battleshippening
 extracategories:Kancolle, Alternate Universe, Cute Battleships Doing Cute Battlethings
@@ -107,12 +116,12 @@ replace_metadata:
 extracategories:Kancolle, Alternate Universe, Cute Battleships Doing Cute Battlethings
 
 ## Change First Post title, add tags.
-[https://forums.spacebattles.com/threads/346640/]
+[https://forums.spacebattles.com/threads/the-last-angel-ascension.346640/]
 always_include_first_post:true
 first_post_title:Prologue and Chapter 1
 extratags: Original, Sci-Fi, AI
 
 ## replace_br_with_p for this story only.
-[https://forums.spacebattles.com/threads/384594/]
+[https://forums.spacebattles.com/threads/ride-the-lightning-worm-dc-cross-over.384594/]
 replace_br_with_p:true
 ```
