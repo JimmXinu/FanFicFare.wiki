@@ -160,8 +160,13 @@ Some browser features/add-ons add a 'container' parameter of some sort when cach
 ## Websites known not to work
 If there is a `no-cache` or `max-age=0` entry in the cache-control of the HTTP headers, caching is disabled for that website. This can be checked either through Inspect Element > Network in the browser or by using a third-party tool such as [this one provided by DNSChecker](https://dnschecker.org/server-headers-check.php).
 
-Here are websites known to not work with the browser cache:
-* ScribbleHub
-* ~~ficbook.net~~
+Here are some sites known to not work with the Browser Cache feature due to `no-cache` (I'm sure there are more):
+- ScribbleHub
+- SpiritFanfiction
+- hentai-foundry.com
+- forums.spacebattles.com
+- forums.sufficientvelocity.com
+- forum.questionablequesting.com
 
-ficbook.net *does* work with BrowserCacheFeature in 2025.
+There is an **unsupported** workaround.  Only try if you truly understand what you are doing.
+- Overwrite response header with a browser addon (see [#1312](https://github.com/JimmXinu/FanFicFare/issues/1312#issuecomment-3977332099)).
