@@ -282,15 +282,25 @@ header and trailer.
 Three values are passed to each, `number` (the chapter number),
 `chapter` (the chapter name), and `index04`, (the chapter number padded
 with 0's to four digits).  That's the way each chapter file/section is
-named.
+named.  
+
+Some adapters add additional values such as `date`.  These should be 
+documented in `defaults.ini`.  
+
+If using the `update_preserve_deleted_chapters`
+feature, `preserved_chapter_mark` will also be set for preserved chapters.
+See `preserved_chapter_mark` in `defaults.ini`.
 
 When an epub chapter is read back in during update, everything outside
 the `<body>` tag is discarded, as well as the first `<h3>`, the first
-`<h2>` tag (for historical reasons), and any tag with `class`
-`skip_on_ffdl_update`.  That way you can include additional items in
-`chapter_start` inside the `<body>` tag that will be replaced each
-update.  This is useful for sites that have additional chapter info,
-like chapter word counts or chapter dates.
+`<h2>` tag (for historical reasons), 
+
+**Additionally:** Any tag with class `skip_on_ffdl_update` will be 
+discarded on update.   That way you can include additional items in
+`chapter_start` and `chapter_end` inside the `<body>` tag that will 
+be replaced each  update.  This is useful for sites that have additional 
+chapter info, like chapter word counts or chapter dates, or for 
+`preserved_chapter_mark`.
 
 ```
 [epub]
