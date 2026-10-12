@@ -167,6 +167,7 @@ Here are some sites known to not work with the Browser Cache feature due to `no-
 - forums.spacebattles.com
 - forums.sufficientvelocity.com
 - forum.questionablequesting.com
+- royalroad.com
 
 There is an **unsupported** workaround.  Only try if you truly understand what you are doing.
 - Overwrite response header with a browser addon (see [#1312](https://github.com/JimmXinu/FanFicFare/issues/1312#issuecomment-3977332099)).
