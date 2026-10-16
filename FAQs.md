@@ -3,7 +3,6 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
-
 - [Please add site XYZ to FanFicFare?](#please-add-site-xyz-to-fanficfare)
 - [How do I get the latest _released_ version of FanFicFare?](#how-do-i-get-the-latest-_released_-version-of-fanficfare)
 - [How do I get the latest _test_ version of FanFicFare?](#how-do-i-get-the-latest-_test_-version-of-fanficfare)
@@ -60,6 +59,7 @@
 - [How do I fix the error `'utf8' codec can't decode byte 0xXX in position XX: invalid start byte`?](#how-do-i-fix-the-error-utf8-codec-cant-decode-byte-0xxx-in-position-xx-invalid-start-byte)
 - [How do I download a list of all of an author's stories or a user's Favorites list on fanfiction.net?](#how-do-i-download-a-list-of-all-of-an-authors-stories-or-a-users-favorites-list-on-fanfictionnet)
 - [How do I use a percent sign in personal.ini?](#how-do-i-use-a-percent-sign-in-personalini)
+- [How can I get FanFicFare to *not* download all chapters of a story?](#how-can-i-get-fanficfare-to-not-download-all-chapters-of-a-story)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -1073,6 +1073,32 @@ password:ifhn%%ER4
 # ...
 add_to_output_css: .full { width: 100%%; }
 ```
+
+## How can I get FanFicFare to *not* download all chapters of a story?
+
+- Put a chapter range on end of a story URL, example:
+  https://www.royalroad.com/fiction/104434/[45-65] You can also do [5]
+  (single chapter 5) [-5] (all before and chapter 5) and [5-] (chapter
+  5 and all after). The down side is it isn't remembered if you want
+  to update the book.  The CLI also offers `-b`/`--begin` and
+  `-e`/`--end` options that are equivalent.
+
+- Use the `first_chapter` and/or `last_chapter` settings in
+  personal.ini in that story's [section]. This is equivalent to the
+  [x-y] range, but saved so it is applied on updates.
+
+- Use the `ignore_chapter_url_list` setting in personal.ini in that
+  story's [section] to **not** include specific chapters.
+
+  Example:
+  ```
+  [https://forums.spacebattles.com/threads/lengthy-thread-name.100849/]
+  ignore_chapter_url_list:
+   https://forums.spacebattles.com/posts/10157294/
+   https://forums.spacebattles.com/posts/10157297/
+   https://forums.spacebattles.com/posts/10157299/
+   https://forums.spacebattles.com/threads/lengthy-thread-name.100849/#post-10157400
+  ```
 
 [Home]: Home
 [Supportedsites]: Supportedsites
