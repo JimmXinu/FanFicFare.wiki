@@ -1,7 +1,4 @@
-
-# Proxy Features
-
-FanFicFare has the ability to use two different proxy programs to do
+FanFicFare has the ability to use different proxy programs to do
 web requests.  These proxies use headless browser instances to work
 around certain blocking and browser verification issues, primarily
 Cloudflare.
@@ -10,7 +7,7 @@ Proxy settings overrides `use_cloudscraper`, but `use_browser_cache` (and `use_b
 
 **Note**: I consider installing and running the proxy programs outside the scope of what I, personally, support.  Please address such questions and issues in the respective proxy project.
 
-## nsapa's fanfictionnet_ff_proxy
+# nsapa's fanfictionnet_ff_proxy
 
 The first is [fanfictionnet_ff_proxy], made by @nsapa.  It was specifically made for FanFicFare and fanfiction.net, but there has been at least one report of it working with other story sites.
 
@@ -25,7 +22,7 @@ use_nsapa_proxy:true
 #nsapa_proxy_port:8888
 ```
 
-## FlareSolverr
+# FlareSolverr
 
 FlareSolverr is a general purpose proxy server to bypass Cloudflare protection.
 
@@ -56,6 +53,39 @@ use_flaresolverr_proxy:true
 #flaresolverr_proxy_protocol:http
 ```
 
+# Camoufox
+
+Starting in Calibre v9.16, Calibre itself uses [Camoufox] to fetch pages for certain new feed and metadata downloads.  Calibre automatically downloads, installs and runs Camoufox as needed.
+
+FanFicFare can take advantage of that Calibre functionality to use Camoufox to fetch pages.  First implemented as a way to access RoyalRoad, see [#1444](https://github.com/JimmXinu/FanFicFare/issues/1444).
+
+Camoufox has been see to work with:
+- RoyalRoad (albeit with occasional errors)
+- fanfiction.net
+- AO3 (limited testing due to site outage)
+
+It has also been seen to **not** work with XenForoForum sites, including: forums.spacebattles.com, forums.sufficientvelocity.com, forum.questionablequesting.com, etc.
+
+```
+[www.royalroad.com]
+use_camoufox:true
+# Or, if you have trouble downloading images, instead try:
+#use_camoufox:directimages
+
+# and optionally:
+#do_camoufox_warmup:true
+```
+
+**Not currently available in FanFicFare Python CLI.**
+
+Depending on how well this works, I may add it later.  But right now, we rely on a lot of Calibre code for Camoufox.
+
+It can be used via Calibre's CLI to run the FFF plugin as a CLI:
+`calibre-debug -r FanFicFare -- <FFF options, urls, etc>`
+
+
 [fanfictionnet_ff_proxy]: https://github.com/nsapa/fanfictionnet_ff_proxy
 [FlareSolverr]: https://github.com/FlareSolverr/FlareSolverr
+[Camoufox]: https://camoufox.com/
 [Browser Cache Feature]: https://github.com/JimmXinu/FanFicFare/wiki/BrowserCacheFeature
+
