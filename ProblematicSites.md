@@ -36,6 +36,7 @@ FanFicFare has code to allow it to call two different proxy servers:
 
 - [fanfictionnet_ff_proxy] was created specifically for use with FanFicFare and fanfiction.net, but hasn't been updated in some time.
 - [FlareSolverr] is a more generic proxy that sees more regular updates, but doesn't allow for image downloads.
+- [Camoufox] is another headless browser proxy that Calibre itself uses start in v9.16.  FanFicFare is taking advantage of Calibre's workk to use it.
 
 In practice, I believe more people use Browser Cache now than Proxies.  See the [ProxyFeatures] wiki page for more details.
 
@@ -84,7 +85,7 @@ meta_from_last_chapter:true
 ```
 
 ### Random Story Chapters Fail
-Very recently (2025), ffnet has had tendency for random story chapters to fail to load.
+At various times, ffnet has had tendency for random story chapters to fail to load.
 
 FanFicFare implements the somewhat kludgey `try_shortened_title_urls` workaround feature to address it.
 
@@ -102,9 +103,10 @@ FanFicFare implements the somewhat kludgey `try_shortened_title_urls` workaround
 try_shortened_title_urls:true
 
 ```
-This feature isn't currently documented in `defaults.ini` because I'm _really_ hoping ffnet get their servers fixed.
 
 **NOTE:** If you turn on `check_next_chapter:true` _and_ `try_shortened_title_urls:true`, you will get a lot of attempts if there isn't a next chapter to find.  If you have `open_pages_in_browser:true`, you'll see a bunch of attempts pop up in new browser tabs.
+
+**UPDATE:** As of late 2026, Camoufox (see [ProxyFeatures]) also works with ffnet.
 
 ## Archive of Our Own
 After a [DDoS attack in 2023](https://www.cshub.com/attacks/news/fanfiction-site-targeted-by-ddos-attack), Archive of Our Own implemented Cloudflare. While it's not usually as aggressive as ffnet's, there have been occasions, [such as in the first half of 2025](https://www.transformativeworks.org/intermittent-site-slowness-and-errors/), when it caused problems. 
@@ -156,9 +158,19 @@ The biggest limitation is that AO3 allows authors to restrict their works' visib
 
 If you're still getting Cloudflare-related errors, it may be worth unplugging your modem for a few minutes before reconnecting it; depending on ISP, it may assign you a new IP address, which can help if yours is flagged for some reason. 
 
+## RoyalRoad
+
+As of late 2026, royalroad.com implemented additional blocking, including (at least briefly) a 'proof-of-work' javascript system (Anubis).
+
+As a result, FanFicFare (Calibre plugin only) added `use_camoufox` option take advantage Calibre v9.16+'s Camoufox support.
+
+See Camoufox in [ProxyFeatures]) and [#1444](https://github.com/JimmXinu/FanFicFare/issues/1444)
+
 [fanfictionnet_ff_proxy]: https://github.com/nsapa/fanfictionnet_ff_proxy
 
 [FlareSolverr]: https://github.com/FlareSolverr/FlareSolverr
+
+[Camoufox]: https://camoufox.com/
 
 [BrowserCacheFeature]: BrowserCacheFeature
 
