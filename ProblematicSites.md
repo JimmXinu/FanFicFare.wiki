@@ -164,7 +164,7 @@ As of late 2026, royalroad.com implemented additional blocking, including (at le
 
 As a result, FanFicFare (Calibre plugin only) added `use_camoufox` option take advantage Calibre v9.16+'s Camoufox support.
 
-See Camoufox in [ProxyFeatures]) and [#1444](https://github.com/JimmXinu/FanFicFare/issues/1444)
+See Camoufox in [ProxyFeatures] and [#1444](https://github.com/JimmXinu/FanFicFare/issues/1444)
 
 [fanfictionnet_ff_proxy]: https://github.com/nsapa/fanfictionnet_ff_proxy
 
