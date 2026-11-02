@@ -59,6 +59,8 @@ Starting in Calibre v9.16, Calibre itself uses [Camoufox] to fetch pages for cer
 
 FanFicFare can take advantage of that Calibre functionality to use Camoufox to fetch pages.  First implemented as a way to access RoyalRoad, see [#1444](https://github.com/JimmXinu/FanFicFare/issues/1444).
 
+Camoufox (in FFF plugin) has the big advantage not needing the user to do anything but change their `personal.ini` settings.
+
 Camoufox has been see to work with:
 - RoyalRoad (albeit with occasional errors)
 - fanfiction.net
